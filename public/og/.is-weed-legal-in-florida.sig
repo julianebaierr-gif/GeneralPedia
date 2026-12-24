@@ -1,0 +1,1 @@
+Is Weed Legal in Florida? Medical Marijuana, Recreational Use and the Lawfinance

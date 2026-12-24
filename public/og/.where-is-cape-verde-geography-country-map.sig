@@ -1,0 +1,1 @@
+Where Is Cape Verde (Cabo Verde)? Location, Islands and Key Factsculture

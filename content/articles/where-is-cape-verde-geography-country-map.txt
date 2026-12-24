@@ -1,0 +1,53 @@
+title: Where Is Cape Verde? Location, Islands, Language and Facts
+h1: Where Is Cape Verde (Cabo Verde)? Location, Islands and Key Facts
+desc: Cape Verde (Cabo Verde) is an island country in the Atlantic Ocean off West Africa. Where it is, its islands, capital, language, climate, history and travel basics.
+category: culture
+excerpt: Cabo Verde is a nation of ten volcanic islands in the Atlantic Ocean, about 570 km (350 miles) off the coast of Senegal in West Africa. Here are the key facts about its geography, people and history.
+sources: CIA World Factbook: Cabo Verde|https://www.cia.gov/the-world-factbook/countries/cabo-verde/;; Encyclopaedia Britannica: Cabo Verde|https://www.britannica.com/place/Cabo-Verde;; UNESCO: Cidade Velha|https://whc.unesco.org/en/list/1310
+related: 2026-winter-olympics-location-schedule-sports-updates, things-to-do-in-los-angeles
+---
+<div class="keyfacts"><h2>Quick facts</h2><ul>
+<li><strong>Official name:</strong> Republic of Cabo Verde (the government asked in 2013 that "Cabo Verde" be used in all languages)</li>
+<li><strong>Location:</strong> Atlantic Ocean, about 570 km (350 miles) west of Senegal</li>
+<li><strong>Capital:</strong> Praia, on the island of Santiago</li>
+<li><strong>Official language:</strong> Portuguese; Cape Verdean Creole (Kriolu) is widely spoken</li>
+<li><strong>Currency:</strong> Cape Verdean escudo</li>
+<li><strong>Population:</strong> roughly half a million people, with a larger diaspora abroad</li>
+<li><strong>Independence:</strong> from Portugal on July 5, 1975</li>
+</ul></div>
+
+<h2>Where it is</h2>
+<p>Cabo Verde lies in the central Atlantic, west of Senegal, Mauritania and The Gambia, roughly level with the southern Sahara. It is part of the group of Atlantic islands called Macaronesia, along with the Azores, Madeira and the Canary Islands. Flights from Western Europe take around five to six hours.</p>
+
+<h2>The islands</h2>
+<p>There are ten main islands, nine of them inhabited, in two groups:</p>
+<ul>
+<li><strong>Barlavento (windward) islands</strong> in the north: Santo Antão, São Vicente, Santa Luzia (uninhabited), São Nicolau, Sal and Boa Vista.</li>
+<li><strong>Sotavento (leeward) islands</strong> in the south: Maio, Santiago, Fogo and Brava.</li>
+</ul>
+<p>Sal and Boa Vista are flat, with long sandy beaches and most of the beach resorts. Santo Antão is mountainous and green, popular for hiking. Fogo is dominated by Pico do Fogo, an active volcano and the country's highest point at about 2,829 m, which last erupted in 2014 to 2015. São Vicente's city of Mindelo is known for its music and its February Carnival.</p>
+
+<h2>Climate</h2>
+<p>The climate is warm and dry most of the year, with little rain and steady trade winds. The short rainy season, when rain does come, is usually around August to October. Droughts have shaped the islands' history, and many Cape Verdeans have emigrated, particularly to the United States (especially New England), Portugal and other European countries.</p>
+
+<h2>History in brief</h2>
+<p>The islands were uninhabited when Portuguese navigators arrived around 1456 to 1462. Cidade Velha, on Santiago, was the first European colonial town in the tropics and became a hub in the transatlantic slave trade; it is now a UNESCO World Heritage Site. Cabo Verde won independence from Portugal in 1975 and has since become known as one of Africa's more stable multiparty democracies.</p>
+
+<h2>Culture</h2>
+<p>Cape Verdean culture blends African and Portuguese influences. Its best-known music is <strong>morna</strong>, a melancholy song style recognized by UNESCO as intangible cultural heritage and made world-famous by singer Cesária Évora. The national dish is <strong>cachupa</strong>, a slow-cooked stew of corn, beans and fish or meat.</p>
+
+<h2>Travel basics</h2>
+<ul>
+<li>Entry rules differ by nationality and change, so check the official government or embassy websites before you travel.</li>
+<li>Domestic flights and ferries connect the islands, though schedules can be limited.</li>
+<li>The escudo is pegged to the euro, and euros are often accepted in tourist areas.</li>
+</ul>
+===FAQ===
+Q: Where is Cape Verde located?
+A: In the Atlantic Ocean, about 570 km (350 miles) off the coast of Senegal in West Africa.
+Q: Is Cape Verde part of Africa?
+A: Yes. Cabo Verde is an African country and a member of the African Union.
+Q: What language is spoken in Cape Verde?
+A: Portuguese is the official language, and Cape Verdean Creole is spoken by most people in daily life.
+Q: What is the capital of Cape Verde?
+A: Praia, on the island of Santiago.

@@ -1,0 +1,49 @@
+title: 2025 Toyota Camry: Hybrid Powertrain, Trims and Fuel Economy
+h1: 2025 Toyota Camry: Hybrid-Only Powertrain, Trims and Fuel Economy
+desc: The 2025 Toyota Camry overview: the new hybrid-only powertrain, front- or all-wheel drive, the LE, SE, XLE and XSE trims, fuel economy and what changed.
+category: automotive
+excerpt: The 2025 Camry started a new generation and is sold only as a hybrid in the US. Here is what changed, how the trims differ, and what to check when buying new or used.
+sources: Toyota: Camry|https://www.toyota.com/camry/;; fueleconomy.gov: Compare cars|https://www.fueleconomy.gov/;; NHTSA: Ratings and recalls|https://www.nhtsa.gov/ratings
+related: honda-civic-sport, used-cars-for-sale-real-specs-performance
+---
+<h2>What changed for 2025</h2>
+<p>The 2025 model year brought the ninth-generation Camry. The biggest change is under the hood: in the US every Camry is now a <strong>hybrid</strong>. The previous non-hybrid four-cylinder and V6 engines were dropped. Styling inside and out was updated, with a larger touchscreen available, and <strong>all-wheel drive</strong> became available on every trim.</p>
+
+<h2>Powertrain</h2>
+<ul>
+<li>2.5-liter four-cylinder gas engine paired with Toyota's fifth-generation hybrid system.</li>
+<li>About <strong>225 horsepower</strong> combined with front-wheel drive, or about <strong>232 hp</strong> with all-wheel drive, which adds an electric motor at the rear.</li>
+<li>A continuously variable-style hybrid transmission (eCVT).</li>
+<li>It is a regular hybrid, not a plug-in: you never need to charge it.</li>
+</ul>
+
+<h2>Trims</h2>
+<table><thead><tr><th>Trim</th><th>Character</th></tr></thead><tbody>
+<tr><td>LE</td><td>Entry model, focused on comfort and economy. Usually the most fuel-efficient version.</td></tr>
+<tr><td>SE</td><td>Sportier styling and tuning.</td></tr>
+<tr><td>XLE</td><td>More comfort and luxury features.</td></tr>
+<tr><td>XSE</td><td>Top sporty trim with the most equipment.</td></tr>
+</tbody></table>
+<p>All trims include Toyota Safety Sense driver-assistance features such as automatic emergency braking and lane-keeping assistance. Equipment and options vary by year and market, so check the current build-and-price tool.</p>
+
+<h2>Fuel economy</h2>
+<p>EPA ratings depend on trim and drivetrain. The front-wheel-drive LE is the most efficient, rated at around 51 mpg combined, while other trims are rated in the high 40s mpg combined. Look up the exact version on fueleconomy.gov, which also lets you compare it with rivals such as the Honda Accord Hybrid and Hyundai Sonata Hybrid.</p>
+
+<h2>Practical points</h2>
+<ul>
+<li>The hybrid battery sits under the rear seat, so trunk space is not reduced compared with earlier gas models.</li>
+<li>Toyota hybrids have a strong reliability record, and the hybrid components carry a longer warranty than the basic warranty in the US. Check the current warranty booklet for the terms.</li>
+<li>Insurance and servicing costs are broadly similar to other mid-size sedans.</li>
+</ul>
+
+<h2>Buying used</h2>
+<p>For a used 2025 Camry, check the vehicle history report, confirm any open recalls with the VIN on NHTSA's recall lookup, and get a pre-purchase inspection. Our guide to <a href="/used-cars-for-sale-real-specs-performance">buying a used car</a> covers the checklist. If you prefer a smaller car, compare it with the <a href="/honda-civic-sport">Honda Civic Sport</a>.</p>
+===FAQ===
+Q: Is the 2025 Toyota Camry only a hybrid?
+A: Yes, in the US every 2025 Camry uses a 2.5-liter hybrid powertrain. The non-hybrid four-cylinder and V6 were discontinued.
+Q: Does the 2025 Camry have all-wheel drive?
+A: Yes. All-wheel drive is available on all trims and raises output to about 232 horsepower.
+Q: What mpg does the 2025 Camry get?
+A: The front-wheel-drive LE is rated around 51 mpg combined; other trims are in the high 40s. Check fueleconomy.gov for the exact version.
+Q: Do you need to plug in the Camry hybrid?
+A: No. It is a self-charging hybrid that recharges its battery from the engine and braking.

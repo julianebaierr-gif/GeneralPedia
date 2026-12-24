@@ -1,0 +1,65 @@
+title: Dryer Vent Cleaning: Why It Matters and How to Do It
+h1: Dryer Vent Cleaning: Why It Matters, Warning Signs and How to Do It
+desc: Why clothes dryer vents need cleaning, the warning signs of a blocked vent, how to clean the lint trap and vent duct yourself, and when to call a professional.
+category: lifestyle
+excerpt: Lint build-up in a dryer vent makes drying slower and is a leading cause of home dryer fires. Cleaning the lint screen every load and the vent duct about once a year keeps your dryer safe and efficient.
+sources: US Fire Administration|https://www.usfa.fema.gov/;; National Fire Protection Association|https://www.nfpa.org/;; US Consumer Product Safety Commission|https://www.cpsc.gov/
+related: how-to-clean-a-dishwasher, air-conditioning-installation-what-means-key-facts
+---
+<h2>Why it matters</h2>
+<p>Every load of laundry leaves lint behind. Most is caught by the lint screen, but some gets past it and builds up inside the vent duct that carries hot, damp air outside. Lint is very flammable. US fire safety agencies report thousands of home fires involving clothes dryers each year, and <strong>failure to clean</strong> the dryer is the leading factor. A blocked vent also makes the dryer work harder, so clothes take longer to dry and energy bills go up.</p>
+
+<h2>Warning signs of a blocked vent</h2>
+<ul>
+<li>Clothes take longer than usual to dry, or need two cycles.</li>
+<li>The outside of the dryer or the clothes are unusually hot.</li>
+<li>A burning smell during use.</li>
+<li>The laundry room feels humid.</li>
+<li>The flap on the outside vent hood does not open when the dryer is running.</li>
+<li>Lint or debris around the outside vent opening.</li>
+</ul>
+
+<h2>Every load: clean the lint screen</h2>
+<p>Pull out the lint screen and remove the lint before or after each load. Every few months, wash the screen with warm soapy water and a soft brush, because fabric softener residue can clog the mesh even when it looks clean. Let it dry completely before putting it back.</p>
+
+<h2>About once a year: clean the vent duct</h2>
+<p>You will need a dryer vent cleaning brush kit (flexible rods with a brush head), a vacuum with a hose attachment, a screwdriver, and possibly foil tape and clamps.</p>
+<ol>
+<li><strong>Unplug the dryer.</strong> For a gas dryer, turn off the gas supply valve first and take care not to strain the gas line.</li>
+<li><strong>Pull the dryer away</strong> from the wall and disconnect the duct from the back.</li>
+<li><strong>Vacuum</strong> lint from the dryer's exhaust opening and the lint screen housing.</li>
+<li><strong>Brush the duct</strong> from inside, pushing the brush through in sections and rotating it, then repeat from the outside vent hood if you can reach it safely.</li>
+<li><strong>Clean the outside vent hood</strong> and check that the flap moves freely. Remove any birds' nests.</li>
+<li><strong>Reconnect the duct</strong> securely with clamps or foil tape (not ordinary duct tape), push the dryer back without crushing the duct, and run a short cycle to check air flows strongly outside.</li>
+</ol>
+
+<h2>Choosing the right duct</h2>
+<ul>
+<li>Use rigid or semi-rigid <strong>metal</strong> ducting. Plastic or thin foil accordion ducts can sag, trap lint and burn; many dryer manufacturers and building codes do not allow them.</li>
+<li>Keep the duct as short and straight as possible, with as few bends as you can.</li>
+<li>Never vent a dryer into an attic, crawl space or wall cavity; it must vent outdoors.</li>
+</ul>
+
+<h2>When to call a professional</h2>
+<ul>
+<li>Long duct runs, roof vents or vents that are hard to reach safely.</li>
+<li>Gas dryers, if you are not comfortable disconnecting them.</li>
+<li>Signs of damage, crushed ducts or persistent problems after cleaning.</li>
+</ul>
+
+<h2>Everyday safety habits</h2>
+<ul>
+<li>Do not run the dryer when you are out or asleep.</li>
+<li>Do not dry items stained with oil, gas, cooking oil or solvents.</li>
+<li>Keep the area around the dryer clear of clutter.</li>
+<li>Have working smoke alarms on every level of your home.</li>
+</ul>
+===FAQ===
+Q: How often should a dryer vent be cleaned?
+A: Clean the lint screen every load and the vent duct at least once a year, or more often if you dry a lot of laundry or notice warning signs.
+Q: Can a clogged dryer vent cause a fire?
+A: Yes. Lint is highly flammable, and failure to clean is the leading factor in home dryer fires.
+Q: Can I clean a dryer vent myself?
+A: Yes, with a dryer vent brush kit and a vacuum for most homes. Call a professional for long, roof-mounted or hard-to-reach vents.
+Q: What type of dryer duct is safest?
+A: Rigid or semi-rigid metal duct, kept as short and straight as possible.

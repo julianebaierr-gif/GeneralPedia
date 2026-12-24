@@ -1,0 +1,66 @@
+title: What Is Doxycycline Used For? Uses, Side Effects and How to Take It
+h1: What Is Doxycycline Used For? Uses, Side Effects and How to Take It
+desc: Doxycycline is a tetracycline antibiotic. What it treats, how to take it safely, common side effects such as sun sensitivity, and who should not take it.
+category: health
+excerpt: Doxycycline is a widely used antibiotic for chest infections, acne, rosacea, Lyme disease, some sexually transmitted infections and malaria prevention. Here is what it is used for and how to take it safely.
+sources: NHS: Doxycycline|https://www.nhs.uk/medicines/doxycycline/;; MedlinePlus: Doxycycline|https://medlineplus.gov/druginfo/meds/a682063.html;; CDC: Malaria medicines for travelers|https://www.cdc.gov/malaria/hcp/clinical-guidance/travelers-prevention.html
+related: thrush-in-mouth-common-causes-home-remedies, sinus-infection-symptoms-main-causes-diagnosis-recovery
+---
+<p>Doxycycline is a prescription antibiotic from the tetracycline family. It works by stopping bacteria from making the proteins they need to grow. Like all antibiotics, it does not work against viruses such as colds and flu. Only take it when it has been prescribed for you, and follow the instructions from your doctor or pharmacist, which take priority over anything here.</p>
+
+<h2>What doxycycline is used for</h2>
+<ul>
+<li><strong>Chest and respiratory infections</strong>, including some types of pneumonia and bronchitis.</li>
+<li><strong>Acne and rosacea</strong>, often as a longer course at lower doses for its anti-inflammatory effect.</li>
+<li><strong>Lyme disease</strong> and some other infections spread by ticks.</li>
+<li><strong>Sexually transmitted infections</strong> such as chlamydia, and as part of treatment for some others.</li>
+<li><strong>Malaria prevention</strong> for travelers to some regions, taken daily before, during and after the trip.</li>
+<li>Some skin, eye and urinary infections, and less common infections such as those caused by rickettsia.</li>
+</ul>
+
+<h2>How to take it</h2>
+<ul>
+<li><strong>Swallow capsules or tablets whole with a full glass of water</strong> while sitting or standing upright.</li>
+<li><strong>Stay upright for at least 30 minutes afterwards</strong> and do not take it just before lying down for bed. Doxycycline can irritate or ulcerate the food pipe if it gets stuck.</li>
+<li>Taking it with food can reduce stomach upset; your pharmacist will tell you if your brand should be taken differently.</li>
+<li><strong>Keep apart from indigestion remedies (antacids), iron, zinc and calcium supplements</strong>, which reduce how well it is absorbed. Ask your pharmacist how many hours to leave between them.</li>
+<li>Finish the course as prescribed, even if you feel better, unless your doctor tells you to stop.</li>
+<li>If you miss a dose, take it when you remember unless it is nearly time for the next one; do not take two doses together.</li>
+</ul>
+
+<h2>Common side effects</h2>
+<ul>
+<li>Feeling sick, stomach ache or diarrhea.</li>
+<li><strong>Sensitivity to sunlight</strong>: skin may burn more easily. Use sunscreen, cover up and avoid sunbeds while taking it.</li>
+<li>Headache.</li>
+<li>Thrush in the mouth or vagina, because antibiotics can upset the normal balance of microbes. See our article on <a href="/thrush-in-mouth-common-causes-home-remedies">oral thrush</a>.</li>
+</ul>
+
+<h2>Serious side effects: get medical help</h2>
+<ul>
+<li>Signs of an allergic reaction: rash with swelling, wheezing, swelling of the lips, face or throat, or difficulty breathing (emergency).</li>
+<li>Severe pain when swallowing or pain behind the breastbone.</li>
+<li>Severe or bloody diarrhea, which can happen during or after antibiotics.</li>
+<li>A severe headache with changes in vision, which can be a sign of raised pressure around the brain (rare).</li>
+<li>Yellowing of the skin or eyes, or a severe skin reaction.</li>
+</ul>
+
+<h2>Who may not be able to take it</h2>
+<ul>
+<li>People allergic to doxycycline or other tetracyclines.</li>
+<li><strong>Pregnancy and breastfeeding</strong>: it is generally avoided in pregnancy because it can affect a baby's developing teeth and bones; ask your doctor.</li>
+<li><strong>Children</strong>: it is generally avoided in children under 8 (12 in some countries) because it can stain developing teeth, although doctors may still use short courses for serious infections where it is the best option.</li>
+<li>People with certain liver problems, myasthenia gravis or lupus should tell their doctor.</li>
+</ul>
+
+<h2>Interactions</h2>
+<p>Tell your doctor or pharmacist about all medicines and supplements you take. Doxycycline can interact with blood thinners such as warfarin, some epilepsy medicines, retinoid acne medicines (isotretinoin) and others. Alcohol in moderation is not known to be dangerous with doxycycline, but heavy drinking can reduce how well it works.</p>
+===FAQ===
+Q: What infections does doxycycline treat?
+A: Chest infections, acne and rosacea, Lyme disease, chlamydia and some other infections, and it is used to prevent malaria in travelers.
+Q: Why do I have to stay upright after taking doxycycline?
+A: If the tablet sticks in the food pipe it can cause painful irritation or ulcers. Taking it with a full glass of water and staying upright for 30 minutes helps prevent this.
+Q: Can I go in the sun while taking doxycycline?
+A: Your skin may burn more easily. Use high-factor sunscreen, cover up and avoid sunbeds during the course.
+Q: Can I take doxycycline with milk or antacids?
+A: Calcium, antacids, iron and zinc can reduce how much doxycycline is absorbed. Ask your pharmacist how far apart to take them.

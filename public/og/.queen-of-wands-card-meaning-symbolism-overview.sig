@@ -1,0 +1,1 @@
+Queen of Wands Tarot Card: Traditional Meaning, Symbols and Reversedculture

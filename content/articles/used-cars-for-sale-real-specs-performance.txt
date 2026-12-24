@@ -1,0 +1,63 @@
+title: Buying a Used Car: Where to Look, What to Check, How to Pay
+h1: Buying a Used Car: Where to Look, What to Check and How to Pay
+desc: A practical checklist for buying a used car: setting a budget, where to find cars for sale, history reports, test drives, inspections, negotiating and paperwork.
+category: automotive
+excerpt: Buying used can save a lot of money if you check the car carefully. This checklist walks through budgeting, finding cars for sale, history reports, test drives, independent inspections and the paperwork.
+sources: NMVTIS vehicle history (US Department of Justice)|https://vehiclehistory.bja.ojp.gov/;; NHTSA: Recalls lookup|https://www.nhtsa.gov/recalls;; fueleconomy.gov|https://www.fueleconomy.gov/
+related: sell-my-car, how-to-change-a-tire-meaning-background
+---
+<h2>1. Set a total budget</h2>
+<p>Think about the full cost of owning the car, not just the price: tax and registration, insurance (get quotes before you buy), fuel, maintenance and repairs. If you are borrowing, get pre-approved by a bank or credit union first so you know your rate and can compare it with dealer finance.</p>
+
+<h2>2. Where to find used cars for sale</h2>
+<ul>
+<li><strong>Franchised dealers</strong> often sell certified pre-owned (CPO) cars with inspections and extended warranties, at higher prices.</li>
+<li><strong>Independent dealers</strong> can be cheaper; check reviews and local consumer complaints.</li>
+<li><strong>Online marketplaces and car-buying sites</strong> let you compare many listings and see price history.</li>
+<li><strong>Private sellers</strong> are often the cheapest, but sales are usually "as is", with fewer protections.</li>
+</ul>
+<p>Use online pricing guides to see what similar cars sell for in your area, adjusting for mileage, condition and options.</p>
+
+<h2>3. Research the model</h2>
+<p>Look up reliability ratings, common problems for that model and year, fuel economy on fueleconomy.gov, and safety ratings from NHTSA and IIHS. Some years of the same model are much better than others.</p>
+
+<h2>4. Check the history</h2>
+<ul>
+<li>Ask for the <strong>VIN</strong> (vehicle identification number) before you go to see the car.</li>
+<li>Run a <strong>vehicle history report</strong> to look for accidents, flood or salvage titles, odometer problems and number of owners. NMVTIS-approved providers report title brands at low cost.</li>
+<li>Check for <strong>open recalls</strong> free on NHTSA's recall lookup.</li>
+<li>Ask for <strong>service records</strong>.</li>
+</ul>
+
+<h2>5. Inspect the car yourself</h2>
+<ul>
+<li>Look at it in daylight. Check for mismatched paint, uneven panel gaps, rust and signs of flood damage such as a musty smell or silt under carpets.</li>
+<li>Check tire tread and that all four match. Uneven wear can point to alignment or suspension problems.</li>
+<li>Look under the hood for leaks, and check oil and coolant color.</li>
+<li>Test every light, window, lock, the air conditioning and the infotainment system.</li>
+<li>Check that the VIN on the dashboard and door match the paperwork.</li>
+</ul>
+
+<h2>6. Test drive</h2>
+<p>Drive on different roads, including a faster road if possible. Start the car from cold. Listen for knocks, check the brakes stop straight, that gear changes are smooth, the steering does not pull, and no warning lights stay on.</p>
+
+<h2>7. Get an independent inspection</h2>
+<p>Pay a trusted mechanic of your choosing for a <strong>pre-purchase inspection</strong>. It typically costs far less than repairing a problem you missed. A seller who refuses an inspection is a warning sign.</p>
+
+<h2>8. Negotiate and buy</h2>
+<ul>
+<li>Use your price research and any inspection findings to negotiate.</li>
+<li>At dealers, the US FTC's Used Car Rule requires a <strong>Buyers Guide</strong> sticker showing whether the car comes with a warranty or is sold "as is".</li>
+<li>Read every document before signing and question extra add-ons you did not ask for.</li>
+<li>For private sales, meet in a public place, pay by a traceable method, and complete the title transfer correctly with your state's motor vehicle agency.</li>
+</ul>
+<p>Selling your current car at the same time? See our guide on <a href="/sell-my-car">how to sell a car</a>.</p>
+===FAQ===
+Q: What should I check when buying a used car?
+A: The vehicle history report, open recalls, service records, the car's condition in daylight, a proper test drive and an independent mechanic's inspection.
+Q: Is a vehicle history report worth it?
+A: Yes. It can reveal accidents, salvage or flood titles and odometer problems that are not visible on the car.
+Q: What is a certified pre-owned car?
+A: A used car sold by a franchised dealer that has passed a manufacturer inspection and comes with an extended warranty, usually at a higher price.
+Q: Can I return a used car after buying it?
+A: Usually not. Most US states do not have a cooling-off period for car purchases, so check everything before you sign.

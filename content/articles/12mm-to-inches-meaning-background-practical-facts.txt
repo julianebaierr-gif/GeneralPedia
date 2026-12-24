@@ -1,0 +1,48 @@
+title: 12mm to Inches: Converter, Exact Value and Common Uses
+h1: 12mm to Inches: Converter, Exact Value and Common Uses
+desc: 12 mm equals 0.4724 inches, just under half an inch. Convert any millimeter value, see a quick conversion chart, and learn where 12 mm sizes come up.
+category: tools
+tool: mm-inches
+excerpt: 12 millimeters is 0.4724 inches, a little under half an inch. Use the converter for any size, and see the chart for common nearby values.
+sources: NIST: Unit conversion|https://www.nist.gov/pml/owm/metric-si/unit-conversion;; NIST: Metric (SI) program|https://www.nist.gov/pml/owm/metric-si
+related: oz-to-gallon-explanations-practical-facts-overview, right-triangle-calculator
+---
+<!--TOOL-->
+<h2>The exact answer</h2>
+<p>An inch is defined as exactly 25.4 millimeters. To convert millimeters to inches, divide by 25.4:</p>
+<p><strong>12 mm ÷ 25.4 = 0.4724 inches</strong> (to four decimal places).</p>
+<p>Half an inch is 12.7 mm, so 12 mm is 0.7 mm smaller than half an inch. As a fraction, 12 mm is closest to <strong>15/32 inch</strong> (0.469 in), and a little under 1/2 inch.</p>
+
+<h2>Quick conversion chart</h2>
+<table><thead><tr><th>Millimeters</th><th>Inches (decimal)</th><th>Nearest common fraction</th></tr></thead><tbody>
+<tr><td>6 mm</td><td>0.236 in</td><td>about 15/64 in</td></tr>
+<tr><td>8 mm</td><td>0.315 in</td><td>about 5/16 in</td></tr>
+<tr><td>10 mm</td><td>0.394 in</td><td>about 25/64 in</td></tr>
+<tr><td>12 mm</td><td>0.472 in</td><td>about 15/32 in</td></tr>
+<tr><td>12.7 mm</td><td>0.500 in</td><td>1/2 in</td></tr>
+<tr><td>13 mm</td><td>0.512 in</td><td>about 33/64 in</td></tr>
+<tr><td>15 mm</td><td>0.591 in</td><td>about 19/32 in</td></tr>
+<tr><td>20 mm</td><td>0.787 in</td><td>about 25/32 in</td></tr>
+<tr><td>25 mm</td><td>0.984 in</td><td>just under 1 in</td></tr>
+</tbody></table>
+
+<h2>Where 12 mm sizes come up</h2>
+<ul>
+<li><strong>Sockets and wrenches:</strong> a 12 mm socket is common on cars and bikes. A 1/2-inch socket is slightly larger (12.7 mm) and may be loose on a 12 mm nut, which can round it off. Use the correct metric tool.</li>
+<li><strong>Drill bits and plugs:</strong> 12 mm masonry bits are used for larger wall plugs.</li>
+<li><strong>Plywood and boards:</strong> 12 mm sheet material is roughly equivalent to 1/2-inch sheets, though they are not exactly the same thickness.</li>
+<li><strong>Jewelry:</strong> 12 mm beads and earring gauges.</li>
+<li><strong>Bolts:</strong> M12 means a bolt with a 12 mm thread diameter; the wrench size for an M12 bolt head is usually 18 or 19 mm.</li>
+</ul>
+
+<h2>Measuring 12 mm accurately</h2>
+<p>A ruler marked in millimeters is fine for most jobs. For tools, bolts and anything that needs a precise fit, use a caliper, which measures to a tenth or hundredth of a millimeter. For liquid volumes, see our <a href="/oz-to-gallon-explanations-practical-facts-overview">ounces to gallons converter</a>.</p>
+===FAQ===
+Q: How many inches is 12 mm?
+A: 12 mm is 0.4724 inches, just under half an inch.
+Q: Is 12 mm the same as 1/2 inch?
+A: No. Half an inch is 12.7 mm, so 12 mm is 0.7 mm smaller.
+Q: How do I convert mm to inches?
+A: Divide the number of millimeters by 25.4. For example, 12 divided by 25.4 is 0.4724.
+Q: Can I use a 1/2 inch socket on a 12 mm bolt?
+A: It is slightly too big and can slip and round off the bolt head. Use a 12 mm socket.

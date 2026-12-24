@@ -1,0 +1,52 @@
+title: January 2026 Calendar: Holidays, Key Dates and Observances
+h1: January 2026 Calendar: US Holidays, Key Dates and Observances
+desc: January 2026 at a glance: the calendar grid, US federal holidays (New Year's Day and Martin Luther King Jr. Day), other observances, and quick facts about the month.
+category: tools
+excerpt: January 2026 starts on a Thursday and ends on a Saturday. It has two US federal holidays: New Year's Day on Thursday, January 1, and Martin Luther King Jr. Day on Monday, January 19.
+sources: OPM: Federal holidays|https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/;; timeanddate.com: January 2026 calendar|https://www.timeanddate.com/calendar/monthly.html?year=2026&month=1&country=1
+related: when-does-lent-start-what-means-key, memorial-day-2026-dates-meaning-history-traditions
+---
+<h2>January 2026 at a glance</h2>
+<table><thead><tr><th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr></thead><tbody>
+<tr><td></td><td></td><td></td><td></td><td><strong>1</strong></td><td>2</td><td>3</td></tr>
+<tr><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
+<tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td></tr>
+<tr><td>18</td><td><strong>19</strong></td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td></tr>
+<tr><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td></tr>
+</tbody></table>
+<p>January has 31 days. In 2026 it begins on a Thursday and ends on a Saturday, with five Thursdays, Fridays and Saturdays.</p>
+
+<h2>US federal holidays</h2>
+<ul>
+<li><strong>Thursday, January 1: New Year's Day.</strong> Federal offices, banks and most schools are closed. Many people also take Friday, January 2, off for a four-day weekend.</li>
+<li><strong>Monday, January 19: Martin Luther King Jr. Day</strong>, held on the third Monday of January to honor the civil rights leader, born January 15, 1929. Many people mark it as a national day of service.</li>
+</ul>
+
+<h2>Other dates and observances</h2>
+<ul>
+<li><strong>January 6:</strong> Epiphany (Three Kings' Day) in many Western Christian traditions.</li>
+<li><strong>January 7:</strong> Christmas Day for Orthodox churches that follow the Julian calendar.</li>
+<li><strong>January 15:</strong> Martin Luther King Jr.'s birthday. For people who pay quarterly US estimated tax, the final payment for the 2025 tax year is usually due in mid-January.</li>
+<li><strong>Mid to late January:</strong> the IRS usually begins accepting tax returns for the previous year. See our <a href="/tax-brackets-2025-key-dates-holidays-full">2025 tax brackets guide</a>.</li>
+<li><strong>January 27:</strong> International Holocaust Remembrance Day.</li>
+</ul>
+<p>Lunar New Year falls on February 17 in 2026, so it is not in January this year.</p>
+
+<h2>About January</h2>
+<p>January is named after Janus, the Roman god of beginnings and doorways, usually shown with two faces looking forward and back. It became the first month of the year in the Roman calendar reforms and remained so in the Gregorian calendar used today.</p>
+
+<h2>Planning tips</h2>
+<ul>
+<li>Check your employer's and children's school calendars, as January 2 and MLK Day closures vary.</li>
+<li>Banks and post offices close on federal holidays, so allow for delays to transfers and mail.</li>
+</ul>
+<p>Looking further ahead? See when <a href="/when-does-lent-start-what-means-key">Lent starts</a> and the date of <a href="/memorial-day-2026-dates-meaning-history-traditions">Memorial Day</a>.</p>
+===FAQ===
+Q: What day does January 2026 start on?
+A: Thursday, January 1, 2026.
+Q: When is Martin Luther King Jr. Day 2026?
+A: Monday, January 19, 2026, the third Monday in January.
+Q: What federal holidays are in January 2026?
+A: New Year's Day on January 1 and Martin Luther King Jr. Day on January 19.
+Q: Is Lunar New Year in January 2026?
+A: No. Lunar New Year 2026 falls on February 17.

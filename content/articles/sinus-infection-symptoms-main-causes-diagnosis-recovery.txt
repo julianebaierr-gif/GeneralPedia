@@ -1,0 +1,66 @@
+title: Sinus Infection Symptoms: How Long It Lasts and What Helps
+h1: Sinus Infection Symptoms, How Long It Lasts and What Helps
+desc: Sinus infection symptoms, how long sinusitis usually lasts, home treatments that ease it, when antibiotics are needed, and warning signs to see a doctor.
+category: health
+excerpt: Most sinus infections follow a cold, are caused by viruses and clear up on their own within two to three weeks. Here is how to recognize one, ease the symptoms at home, and know when to see a doctor.
+sources: NHS: Sinusitis|https://www.nhs.uk/conditions/sinusitis-sinus-infection/;; CDC: Sinus infection basics|https://www.cdc.gov/sinus-infection/about/index.html;; MedlinePlus: Sinusitis|https://medlineplus.gov/sinusitis.html
+related: how-to-stop-snoring-what-do-common, headache-in-back-of-head
+---
+<div class="keyfacts"><h2>Key facts</h2><ul>
+<li>Sinusitis is swelling of the lining of the sinuses, the air spaces around the nose and eyes.</li>
+<li>Most cases start after a cold and are caused by a virus, so antibiotics do not help.</li>
+<li>Symptoms usually improve within 2 to 3 weeks.</li>
+<li>See a doctor for symptoms lasting more than about 10 days without improvement, symptoms that get worse after starting to get better, or any warning signs listed below.</li>
+</ul></div>
+
+<h2>Symptoms</h2>
+<ul>
+<li>Pain, pressure or tenderness around the cheeks, eyes or forehead, often worse when bending forward.</li>
+<li>A blocked or runny nose, with thick yellow or green mucus.</li>
+<li>Reduced sense of smell.</li>
+<li>Mucus running down the back of the throat, sometimes causing a cough or bad breath.</li>
+<li>Headache, toothache in the upper teeth, or a feeling of fullness in the ears.</li>
+<li>A raised temperature and tiredness.</li>
+</ul>
+<p>Green or yellow mucus alone does not mean a bacterial infection; it is common with viral infections too.</p>
+
+<h2>Causes</h2>
+<p>A cold or flu virus inflames the sinus lining, which swells and stops mucus draining. Less often, bacteria then infect the trapped mucus. Allergies, nasal polyps, smoking and dental infections can also contribute, and some people get repeated or long-lasting (chronic) sinusitis lasting 12 weeks or more.</p>
+
+<h2>How long it lasts</h2>
+<p>Acute sinusitis typically improves within 2 to 3 weeks, often sooner. A pattern that suggests a bacterial infection is symptoms that last more than about 10 days without any improvement, or that clearly get worse again after a few days of getting better ("double worsening").</p>
+
+<h2>What helps at home</h2>
+<ul>
+<li><strong>Rest and fluids.</strong></li>
+<li><strong>Pain relief</strong> with paracetamol (acetaminophen) or ibuprofen, following the dose on the pack and checking they are suitable for you.</li>
+<li><strong>Saline nasal rinses or sprays</strong> to clear mucus. Use sterile, distilled or previously boiled and cooled water, never tap water straight from the tap, for rinsing devices.</li>
+<li><strong>Warm compresses</strong> over the face for pain.</li>
+<li><strong>Steam</strong>, such as a hot shower, which some people find eases congestion.</li>
+<li><strong>Decongestant sprays</strong> for a few days at most; using them longer can make congestion worse.</li>
+</ul>
+<p>A pharmacist can advise on suitable products, including for children, pregnancy or people taking other medicines.</p>
+
+<h2>When antibiotics are used</h2>
+<p>Because most sinus infections are viral, doctors usually do not prescribe antibiotics straight away. They may be considered when symptoms are severe, last beyond about 10 days without improvement, or worsen after improving. Steroid nasal sprays are sometimes prescribed for longer-lasting symptoms.</p>
+
+<h2>See a doctor urgently if you have</h2>
+<ul>
+<li>Swelling or redness around the eyes, or changes in vision such as double vision.</li>
+<li>A severe headache, a stiff neck, confusion or sensitivity to light.</li>
+<li>A very high temperature, or you feel very unwell.</li>
+<li>Swelling of the forehead.</li>
+</ul>
+<p>These can be signs that infection has spread and need same-day medical care. Also see a doctor if you get sinusitis often or symptoms last more than 12 weeks.</p>
+
+<h2>Reducing the chance of another one</h2>
+<p>Treat allergies, avoid smoking and second-hand smoke, wash hands often during cold season, and keep up with recommended vaccines such as the flu vaccine.</p>
+===FAQ===
+Q: How do I know if my sinus infection is viral or bacterial?
+A: You usually cannot tell from mucus color. A bacterial infection is more likely if symptoms last over 10 days without improving or get worse after getting better.
+Q: How long does a sinus infection last?
+A: Most improve within 2 to 3 weeks. Chronic sinusitis lasts 12 weeks or more and needs a doctor's assessment.
+Q: Do I need antibiotics for a sinus infection?
+A: Usually not. Most sinus infections are caused by viruses and get better on their own. A doctor decides if antibiotics are needed.
+Q: Can a sinus infection cause tooth pain?
+A: Yes. The maxillary sinuses sit just above the upper back teeth, so pressure there can feel like toothache.

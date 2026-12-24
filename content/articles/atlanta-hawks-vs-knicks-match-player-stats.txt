@@ -1,0 +1,55 @@
+title: Hawks vs Knicks: Rivalry History and Where to Find Box Scores
+h1: Atlanta Hawks vs New York Knicks: Rivalry History and Where to Find Stats
+desc: The Hawks vs Knicks matchup explained: the 2021 playoff series, notable moments, how to read a box score, and where to find official player stats for any game.
+category: culture
+excerpt: The Atlanta Hawks and New York Knicks have met many times since the 1940s, and their 2021 playoff series renewed the rivalry. Here is the background, and where to find accurate box scores and player stats for any game.
+sources: NBA.com: Stats|https://www.nba.com/stats;; Basketball-Reference: Head-to-head records|https://www.basketball-reference.com/;; NBA.com: Schedule|https://www.nba.com/schedule
+related: 2026-winter-olympics-location-schedule-sports-updates
+---
+<h2>Where to find stats for a specific game</h2>
+<p>Every NBA game has an official <strong>box score</strong> with each player's minutes, points, rebounds, assists and more. The most reliable places to find it are:</p>
+<ul>
+<li><strong>NBA.com</strong> and the NBA app: official box scores, play-by-play and advanced stats.</li>
+<li><strong>Basketball-Reference</strong>: box scores for games going back decades, plus head-to-head records between teams.</li>
+<li>Major sports sites and apps such as ESPN, which publish box scores and recaps shortly after each game.</li>
+</ul>
+<p>Search for the date of the game (for example, "Hawks Knicks box score" plus the date) to get the right one, since the teams play several times a season.</p>
+
+<h2>How to read a box score</h2>
+<table><thead><tr><th>Abbreviation</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>MIN</td><td>Minutes played</td></tr>
+<tr><td>PTS</td><td>Points</td></tr>
+<tr><td>REB (OREB, DREB)</td><td>Rebounds (offensive, defensive)</td></tr>
+<tr><td>AST</td><td>Assists</td></tr>
+<tr><td>STL / BLK</td><td>Steals / blocks</td></tr>
+<tr><td>TO</td><td>Turnovers</td></tr>
+<tr><td>FG, 3PT, FT</td><td>Field goals, three-pointers and free throws made-attempted</td></tr>
+<tr><td>+/-</td><td>Point difference while the player was on court</td></tr>
+</tbody></table>
+
+<h2>The teams</h2>
+<ul>
+<li><strong>Atlanta Hawks:</strong> Eastern Conference, Southeast Division. The franchise began in 1946 as the Tri-Cities Blackhawks and moved through Milwaukee and St. Louis before arriving in Atlanta in 1968. They won the NBA title in 1958 as the St. Louis Hawks. Home arena: State Farm Arena.</li>
+<li><strong>New York Knicks:</strong> Eastern Conference, Atlantic Division. One of the NBA's original franchises from 1946, with championships in 1970 and 1973. Home arena: Madison Square Garden.</li>
+</ul>
+
+<h2>The 2021 playoff series</h2>
+<p>The rivalry gained new heat in the first round of the 2021 playoffs. The fifth-seeded Hawks, led by Trae Young, beat the fourth-seeded Knicks 4 games to 1. Young's performances at Madison Square Garden, and his exchanges with Knicks fans, made the series memorable. Atlanta went on to reach the Eastern Conference Finals that year.</p>
+
+<h2>Other notable moments</h2>
+<ul>
+<li>The two teams met in the playoffs in earlier eras, including the 1990s, when the Knicks of Patrick Ewing were a regular Eastern Conference force.</li>
+<li>Regular-season games between them often draw large crowds at Madison Square Garden, one of the league's best-known arenas.</li>
+</ul>
+
+<h2>Upcoming games</h2>
+<p>Schedules are set each season. Check NBA.com or the teams' official sites for dates, times and how to watch in your region, as broadcast arrangements vary by market.</p>
+===FAQ===
+Q: Where can I find the Hawks vs Knicks box score?
+A: On NBA.com or the NBA app, Basketball-Reference, or major sports sites such as ESPN, searching by the game date.
+Q: Who won the 2021 Hawks vs Knicks playoff series?
+A: The Atlanta Hawks won 4 games to 1 in the first round of the 2021 playoffs.
+Q: Where do the Knicks play home games?
+A: At Madison Square Garden in New York City.
+Q: Where do the Hawks play home games?
+A: At State Farm Arena in Atlanta.

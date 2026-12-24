@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.generalpedia.com/sitemap.xml
+Sitemap: https://www.generalpedia.com/feed.xml

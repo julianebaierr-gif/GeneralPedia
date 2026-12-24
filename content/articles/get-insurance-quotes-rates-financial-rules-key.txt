@@ -1,0 +1,59 @@
+title: How to Get Insurance Quotes and Compare Them Properly
+h1: How to Get Insurance Quotes and Compare Them Properly
+desc: How to get car, home and life insurance quotes, what information insurers ask for, how to compare coverage rather than just price, and ways to lower your premium.
+category: finance
+excerpt: The cheapest insurance quote is not always the best deal. Here is how to gather quotes, what to have ready, how to compare like with like, and legitimate ways to bring the price down.
+sources: NAIC: Consumer insurance guides|https://content.naic.org/consumer.htm;; Insurance Information Institute: Auto insurance basics|https://www.iii.org/insurance-basics/auto-insurance;; USA.gov|https://www.usa.gov/
+related: whole-life-insurance-contribution-limits-rules-deadlines, professional-liability-insurance-contribution-limits-rules-deadlines
+---
+<h2>Ways to get quotes</h2>
+<ul>
+<li><strong>Directly from insurers</strong>, online or by phone.</li>
+<li><strong>Independent agents or brokers</strong>, who can compare several insurers for you. Captive agents sell only one company's policies.</li>
+<li><strong>Comparison websites</strong>, which show several quotes at once. Check which insurers they include, as no site covers the whole market, and read their privacy terms: some pass your details to insurers who will contact you.</li>
+</ul>
+<p>Getting at least three quotes is a sensible minimum, and it is worth checking again at each renewal.</p>
+
+<h2>What you will be asked</h2>
+<h3>Car insurance</h3>
+<p>Driver details and license history, past claims and violations, the vehicle (make, model, year, VIN), where it is parked, yearly mileage, and the coverage you want. In some states your credit-based insurance score affects the price.</p>
+<h3>Home or renters insurance</h3>
+<p>Address, age and construction of the building, roof age, security and fire safety features, past claims, and the value of your belongings.</p>
+<h3>Life insurance</h3>
+<p>Age, health history, smoking, occupation and hobbies, the amount of cover and the term. Larger policies may need a medical exam.</p>
+<p>Answer honestly. Wrong information can lead to a claim being refused or a policy being canceled.</p>
+
+<h2>Compare coverage, not just price</h2>
+<p>Two quotes can look similar but cover very different things. Line them up and check:</p>
+<ul>
+<li><strong>Limits</strong>: the most the policy pays. For car insurance, state minimum liability limits are often far below what a serious accident costs.</li>
+<li><strong>Deductible</strong>: what you pay before insurance pays. A higher deductible lowers the premium but costs more when you claim.</li>
+<li><strong>What is excluded</strong>: for example flood is usually excluded from standard home policies.</li>
+<li><strong>Replacement cost vs actual cash value</strong> for property.</li>
+<li><strong>Add-ons</strong> such as roadside assistance, rental car cover or extra liability (umbrella) cover.</li>
+<li><strong>The insurer's reputation</strong>: check complaint records with your state insurance department or the NAIC, and financial strength ratings.</li>
+</ul>
+
+<h2>Legitimate ways to lower the price</h2>
+<ul>
+<li>Bundle car and home policies with one insurer.</li>
+<li>Raise your deductible if you can afford it.</li>
+<li>Ask about discounts: safe driving, low mileage, good student, security systems, paying in full, paperless billing.</li>
+<li>Keep a clean driving record and avoid small claims.</li>
+<li>Review cover each year and remove what you no longer need, such as collision cover on an old, low-value car.</li>
+</ul>
+
+<h2>Switching insurers</h2>
+<p>Do not cancel your old policy until the new one has started, to avoid a gap in cover. For car insurance, a lapse can raise future prices and, in most states, driving uninsured is illegal.</p>
+
+<h2>Where to get help</h2>
+<p>Each US state has an insurance department that licenses insurers and agents, handles complaints and publishes consumer guides. The National Association of Insurance Commissioners (NAIC) links to all of them.</p>
+===FAQ===
+Q: How many insurance quotes should I get?
+A: At least three, from a mix of direct insurers, an independent agent and a comparison site, and again at renewal.
+Q: Does getting insurance quotes affect my credit score?
+A: Insurance quotes typically use a soft inquiry that does not affect your credit score.
+Q: Is the cheapest insurance quote the best?
+A: Not necessarily. Compare limits, deductibles, exclusions and the insurer's complaint record, not just the price.
+Q: When should I compare insurance quotes?
+A: Before buying, at each renewal, and after life changes such as moving, buying a car or adding a driver.

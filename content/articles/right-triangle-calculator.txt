@@ -1,0 +1,64 @@
+title: Right Triangle Calculator: Find Any Side, Angles and Area
+h1: Right Triangle Calculator: Find a Missing Side, Angles and Area
+desc: Free right triangle calculator: enter two sides to find the third, both angles, area and perimeter. Includes the Pythagorean theorem, worked examples and SOH CAH TOA.
+category: tools
+tool: right-triangle
+excerpt: Enter any two sides of a right triangle to find the third side, the two acute angles, the area and the perimeter. The formulas and worked examples are explained below.
+sources: Khan Academy: Pythagorean theorem|https://www.khanacademy.org/math/geometry/hs-geo-trig/hs-geo-pyth-theorem/a/pythagorean-theorem-review;; Khan Academy: Trigonometric ratios in right triangles|https://www.khanacademy.org/math/geometry/hs-geo-trig/hs-geo-trig-ratios-intro/a/finding-trig-ratios-in-right-triangles
+related: 12mm-to-inches-meaning-background-practical-facts, roth-ira-calculator-how-works-formula-quick
+---
+<!--TOOL-->
+<h2>The parts of a right triangle</h2>
+<ul>
+<li>One angle is exactly <strong>90 degrees</strong>.</li>
+<li>The two sides that meet at the right angle are the <strong>legs</strong>, often called a and b.</li>
+<li>The longest side, opposite the right angle, is the <strong>hypotenuse</strong>, c.</li>
+<li>The other two angles always add up to 90 degrees.</li>
+</ul>
+
+<h2>The Pythagorean theorem</h2>
+<p>For any right triangle: <strong>a² + b² = c²</strong>.</p>
+<ul>
+<li>To find the hypotenuse: c = √(a² + b²)</li>
+<li>To find a leg: a = √(c² − b²)</li>
+</ul>
+<p><strong>Example:</strong> legs of 3 and 4. c = √(9 + 16) = √25 = <strong>5</strong>. The 3-4-5 triangle is the classic example, and builders use it to check that corners are square: measure 3 units along one wall and 4 along the other, and the diagonal should be exactly 5.</p>
+
+<h2>Finding the angles: SOH CAH TOA</h2>
+<p>For an angle A, the side opposite it is "opposite" and the leg next to it is "adjacent":</p>
+<ul>
+<li><strong>SOH:</strong> sin A = opposite ÷ hypotenuse</li>
+<li><strong>CAH:</strong> cos A = adjacent ÷ hypotenuse</li>
+<li><strong>TOA:</strong> tan A = opposite ÷ adjacent</li>
+</ul>
+<p>To get the angle, use the inverse function on a calculator. In the 3-4-5 triangle, with a = 3 opposite angle A: tan A = 3 ÷ 4 = 0.75, so A = tan⁻¹(0.75) ≈ <strong>36.87°</strong>, and B = 90 − 36.87 = <strong>53.13°</strong>.</p>
+
+<h2>Area and perimeter</h2>
+<ul>
+<li><strong>Area</strong> = (a × b) ÷ 2. For 3-4-5: 3 × 4 ÷ 2 = 6.</li>
+<li><strong>Perimeter</strong> = a + b + c. For 3-4-5: 12.</li>
+</ul>
+
+<h2>Special right triangles</h2>
+<table><thead><tr><th>Triangle</th><th>Side ratio</th><th>Use</th></tr></thead><tbody>
+<tr><td>45-45-90</td><td>1 : 1 : √2</td><td>Half of a square cut along the diagonal</td></tr>
+<tr><td>30-60-90</td><td>1 : √3 : 2</td><td>Half of an equilateral triangle</td></tr>
+</tbody></table>
+
+<h2>Everyday uses</h2>
+<ul>
+<li>Working out the length of a ladder needed to reach a height safely.</li>
+<li>Checking a corner is square in building, tiling or framing.</li>
+<li>Finding the diagonal size of a screen or a room.</li>
+<li>Calculating roof pitch and rafter length.</li>
+</ul>
+<p>Need to convert units first? Use our <a href="/12mm-to-inches-meaning-background-practical-facts">mm to inches converter</a>.</p>
+===FAQ===
+Q: How do I find the hypotenuse of a right triangle?
+A: Square both legs, add them, and take the square root: c equals the square root of a squared plus b squared.
+Q: Can the calculator find angles?
+A: Yes. Enter two sides and it shows both acute angles, using inverse tangent.
+Q: What is a 3-4-5 triangle?
+A: A right triangle with legs 3 and 4 and hypotenuse 5. It is used to check that corners are exactly square.
+Q: Do the angles in a right triangle always add to 180 degrees?
+A: Yes, like all triangles. The right angle is 90 degrees, so the other two add up to 90.

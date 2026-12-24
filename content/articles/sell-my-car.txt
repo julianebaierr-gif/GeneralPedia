@@ -1,0 +1,65 @@
+title: How to Sell Your Car: Get the Best Price Safely
+h1: How to Sell Your Car: Valuing It, Choosing How to Sell and Doing It Safely
+desc: How to sell your car: working out its value, trade-in vs private sale vs instant offer sites, preparing the car, avoiding scams, and the paperwork to finish.
+category: automotive
+excerpt: You can sell a car by trading it in, accepting an instant offer online, or selling it privately. Each trades convenience for price. Here is how to value your car, choose a route and finish the sale safely.
+sources: NMVTIS vehicle history (US Department of Justice)|https://vehiclehistory.bja.ojp.gov/;; USA.gov: Car title and registration|https://www.usa.gov/motor-vehicle-services
+related: used-cars-for-sale-real-specs-performance, how-to-change-a-tire-meaning-background
+---
+<h2>1. Work out what your car is worth</h2>
+<ul>
+<li>Use several online valuation tools and enter the mileage, trim, options and honest condition.</li>
+<li>Look at real listings for the same model, year and mileage near you to see asking prices.</li>
+<li>Expect a <strong>trade-in</strong> offer to be lower than a <strong>private sale</strong> price, because the dealer needs to resell the car at a profit.</li>
+</ul>
+
+<h2>2. Choose how to sell</h2>
+<table><thead><tr><th>Option</th><th>Pros</th><th>Cons</th></tr></thead><tbody>
+<tr><td>Trade in at a dealer</td><td>Fast and simple; in many states it lowers the sales tax on your next car</td><td>Usually the lowest price</td></tr>
+<tr><td>Instant offer website or car-buying service</td><td>Quick, firm offer; some collect the car</td><td>Offer may drop after inspection; often below private sale price</td></tr>
+<tr><td>Private sale</td><td>Usually the highest price</td><td>Takes time; you deal with buyers, test drives and payment</td></tr>
+</tbody></table>
+<p>Getting two or three offers takes little time and gives you a baseline before you decide.</p>
+
+<h2>3. Prepare the car</h2>
+<ul>
+<li>Clean it inside and out. A clean car photographs better and signals it has been looked after.</li>
+<li>Fix small, cheap things such as bulbs or wiper blades. Big repairs rarely pay for themselves.</li>
+<li>Gather the title, service records, spare keys and the owner's manual.</li>
+<li>Check for open recalls on NHTSA's site; repairs are free at a dealer.</li>
+<li>Remove personal items and toll tags, and unpair your phone and delete saved addresses from the infotainment system.</li>
+</ul>
+
+<h2>4. Selling privately</h2>
+<ul>
+<li>Write an honest listing with clear photos, the mileage, service history and any faults.</li>
+<li>Talk to buyers by phone first and meet in a busy public place, ideally with a friend.</li>
+<li>Check the buyer's license before a test drive and go with them.</li>
+<li>A buyer may want an independent inspection; that is reasonable.</li>
+</ul>
+
+<h2>5. Getting paid safely</h2>
+<ul>
+<li>Safest options: a cashier's check verified by calling the issuing bank using a number you look up yourself, a bank transfer that has cleared, or completing the sale at the buyer's bank.</li>
+<li>Be wary of overpayment scams, where a buyer sends more than the price and asks for a refund of the difference, and of "escrow" sites you have never heard of.</li>
+<li>Do not hand over the title or keys until payment has fully cleared.</li>
+</ul>
+
+<h2>6. Paperwork</h2>
+<ul>
+<li>Sign the title over correctly, following your state's rules, and record the odometer reading.</li>
+<li>Write a bill of sale with the date, price, VIN and both names; keep a copy.</li>
+<li>File any "release of liability" or notice of sale your state requires, so you are not responsible for tickets after the sale.</li>
+<li>Remove your license plates if your state requires it, and cancel or transfer your insurance once the car is gone.</li>
+<li>If you still owe money on a car loan, contact your lender to arrange payoff; the lender usually holds the title until the loan is paid.</li>
+</ul>
+<p>Buying your next car used? Our <a href="/used-cars-for-sale-real-specs-performance">used car buying checklist</a> covers what to look for.</p>
+===FAQ===
+Q: What is the best way to sell my car?
+A: A private sale usually gets the highest price, while a trade-in or instant offer is faster and simpler. Get a few offers and compare.
+Q: How do I find out how much my car is worth?
+A: Use several online valuation tools with honest details and compare real listings of similar cars near you.
+Q: Can I sell a car that still has a loan?
+A: Yes. Contact your lender for the payoff amount; the loan is paid from the sale before the title transfers.
+Q: How do I avoid scams when selling a car?
+A: Meet buyers in public, verify payment with the bank directly, refuse overpayments, and do not release the title until payment clears.

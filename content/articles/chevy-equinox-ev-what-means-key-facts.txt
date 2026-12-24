@@ -1,0 +1,51 @@
+title: Chevy Equinox EV: Range, Charging, Trims and What to Know
+h1: Chevrolet Equinox EV: Range, Charging, Trims and What to Know
+desc: The Chevrolet Equinox EV explained: EPA range, front- or all-wheel drive, DC fast charging, LT and RS trims, practicality, and tips for buying an electric SUV.
+category: automotive
+excerpt: The Equinox EV is Chevrolet's affordable electric compact SUV, launched for the 2024 model year. Here is what to know about its range, charging, trims and how it fits into daily life.
+sources: Chevrolet: Equinox EV|https://www.chevrolet.com/electric/equinox-ev;; fueleconomy.gov: Electric vehicles|https://www.fueleconomy.gov/feg/evsbs.shtml;; US Department of Energy: Charging at home|https://afdc.energy.gov/fuels/electricity-charging-home
+related: honda-crv-2026-price-specs-features-trim, used-cars-for-sale-real-specs-performance
+---
+<h2>What it is</h2>
+<p>The Chevrolet Equinox EV is a battery-electric compact SUV built on General Motors' Ultium platform. It is a separate vehicle from the gas Equinox, with a different design and a larger footprint, and it went on sale for the 2024 model year as one of the more affordable long-range electric SUVs in the US.</p>
+
+<h2>Range</h2>
+<p>The front-wheel-drive version has an EPA-estimated range of up to around <strong>319 miles</strong>, one of the highest at its price when it launched. All-wheel-drive versions have a somewhat lower estimate. Real-world range falls in cold weather, at high highway speeds, and with heavy loads, as with every EV.</p>
+
+<h2>Charging</h2>
+<ul>
+<li><strong>At home (Level 2, 240 V):</strong> the easiest way to live with an EV. A full charge from low takes several hours, so overnight charging covers most drivers' needs.</li>
+<li><strong>Standard household outlet (Level 1):</strong> adds only a few miles of range per hour; fine as a backup.</li>
+<li><strong>DC fast charging:</strong> Chevrolet quotes up to roughly 70 miles of range added in about 10 minutes on a compatible fast charger.</li>
+<li>GM vehicles have been gaining access to Tesla Superchargers through an adapter, with native NACS ports coming to later models. Check what applies to the model year you are looking at.</li>
+</ul>
+
+<h2>Trims</h2>
+<ul>
+<li><strong>LT</strong>: the core trim, with a large central touchscreen and a digital instrument display.</li>
+<li><strong>RS</strong>: sportier styling with more equipment.</li>
+</ul>
+<p>Both are offered with front- or all-wheel drive. Chevrolet's Super Cruise hands-free driver assistance is available on some versions for compatible roads. Equipment changes by year, so check Chevrolet's current build tool.</p>
+
+<h2>Practicality</h2>
+<p>The Equinox EV has a flat floor, generous rear legroom and a useful cargo area, similar to other compact SUVs. It uses Google built-in for maps and apps; note that, unlike many cars, GM's newer EVs do not support Apple CarPlay or Android Auto.</p>
+
+<h2>Costs and incentives</h2>
+<p>Electricity is usually cheaper per mile than gas, especially when charging at home, and EVs need less routine maintenance (no oil changes). Federal EV tax credits in the US ended for vehicles acquired after September 30, 2025, but some states and utilities still offer rebates or discounted home chargers. Check your state energy office and electricity provider.</p>
+
+<h2>Is an EV right for you?</h2>
+<ul>
+<li>Can you charge at home or work? This matters most for convenience and cost.</li>
+<li>How far do you usually drive in a day, and how often do you take long trips?</li>
+<li>Are there reliable fast chargers on your usual routes? Apps such as PlugShare show them.</li>
+</ul>
+<p>If you are not ready for an EV, a hybrid such as the <a href="/honda-crv-2026-price-specs-features-trim">Honda CR-V Hybrid</a> is an alternative.</p>
+===FAQ===
+Q: What is the range of the Chevy Equinox EV?
+A: Up to around 319 miles EPA-estimated for front-wheel-drive versions; all-wheel drive is somewhat lower.
+Q: How fast does the Equinox EV charge?
+A: Chevrolet quotes up to about 70 miles of range in roughly 10 minutes on a compatible DC fast charger. Home Level 2 charging refills it overnight.
+Q: Does the Equinox EV have Apple CarPlay?
+A: No. GM's newer EVs use Google built-in and do not support Apple CarPlay or Android Auto.
+Q: Is the Equinox EV the same as the regular Equinox?
+A: No. It is a separate electric vehicle on GM's Ultium platform with its own design.

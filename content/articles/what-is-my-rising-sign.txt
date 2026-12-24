@@ -1,0 +1,55 @@
+title: What Is My Rising Sign? How to Find Your Ascendant
+h1: What Is My Rising Sign? How to Find Your Ascendant and What It Means
+desc: What a rising sign (ascendant) is in astrology, why you need your exact birth time and place, how to look it up, and the traits linked to each sign.
+category: culture
+excerpt: In astrology, your rising sign, or ascendant, is the zodiac sign rising on the eastern horizon at the moment you were born. To find it you need your birth date, exact time and place. Here is how it works.
+sources: Encyclopaedia Britannica: Ascendant|https://www.britannica.com/topic/ascendant;; Encyclopaedia Britannica: Astrology|https://www.britannica.com/topic/astrology;; NASA: Zodiac constellations|https://spaceplace.nasa.gov/starfinder/en/
+related: queen-of-wands-card-meaning-symbolism-overview, 222-angel-number-meaning
+---
+<p>Astrology is a traditional belief system, not a science; studies have not found that birth charts predict personality or events. Many people still enjoy it as a language for self-reflection. This page explains what a rising sign is in astrological terms.</p>
+
+<h2>What a rising sign is</h2>
+<p>As the Earth rotates, each of the 12 zodiac signs appears to rise over the eastern horizon in turn, roughly one every two hours. Your <strong>rising sign</strong>, also called the <strong>ascendant</strong>, is the sign that was rising at the exact moment and place of your birth. In astrology it is one of the "big three", alongside your sun sign (based on your birth date) and moon sign.</p>
+
+<h2>Sun, moon and rising</h2>
+<table><thead><tr><th>Placement</th><th>Based on</th><th>Traditionally said to represent</th></tr></thead><tbody>
+<tr><td>Sun sign</td><td>Birth date</td><td>Core identity</td></tr>
+<tr><td>Moon sign</td><td>Birth date and time (the Moon moves about one sign every two and a half days)</td><td>Emotions and inner life</td></tr>
+<tr><td>Rising sign</td><td>Exact birth time and place</td><td>First impressions, outward style, how you approach new situations</td></tr>
+</tbody></table>
+
+<h2>How to find your rising sign</h2>
+<ol>
+<li><strong>Find your exact birth time.</strong> Check your birth certificate (in some places only a long-form certificate includes the time), hospital records or ask a parent.</li>
+<li><strong>Note your birth place</strong>, as the ascendant depends on latitude and longitude.</li>
+<li><strong>Enter the details in a birth chart calculator.</strong> Many free astrology websites and apps calculate the ascendant from date, time and place, and account for time zones and daylight saving time.</li>
+</ol>
+<p>Because the rising sign changes about every two hours, and can change within minutes near a boundary, even a small error in birth time can give a different result.</p>
+
+<h2>Traditional traits by rising sign</h2>
+<table><thead><tr><th>Rising sign</th><th>Commonly described as</th></tr></thead><tbody>
+<tr><td>Aries</td><td>Direct, energetic, quick to act</td></tr>
+<tr><td>Taurus</td><td>Calm, steady, grounded</td></tr>
+<tr><td>Gemini</td><td>Curious, chatty, adaptable</td></tr>
+<tr><td>Cancer</td><td>Gentle, caring, protective</td></tr>
+<tr><td>Leo</td><td>Warm, confident, expressive</td></tr>
+<tr><td>Virgo</td><td>Observant, practical, precise</td></tr>
+<tr><td>Libra</td><td>Charming, diplomatic, sociable</td></tr>
+<tr><td>Scorpio</td><td>Intense, private, perceptive</td></tr>
+<tr><td>Sagittarius</td><td>Optimistic, adventurous, open</td></tr>
+<tr><td>Capricorn</td><td>Reserved, serious, ambitious</td></tr>
+<tr><td>Aquarius</td><td>Independent, unconventional, friendly</td></tr>
+<tr><td>Pisces</td><td>Dreamy, gentle, empathetic</td></tr>
+</tbody></table>
+
+<h2>Astrology and astronomy</h2>
+<p>Astrology's zodiac signs are named after constellations, but they are not the same thing. Because of a slow wobble in the Earth's axis (precession), the Sun's position against the actual constellations has shifted since the system was set out over 2,000 years ago. Astronomy, the science of space, does not treat the signs as having any influence on people. For another tradition used for reflection, see the <a href="/queen-of-wands-card-meaning-symbolism-overview">Queen of Wands tarot card</a>.</p>
+===FAQ===
+Q: What is a rising sign?
+A: In astrology, the zodiac sign that was rising on the eastern horizon at the exact time and place of your birth, also called the ascendant.
+Q: How do I find my rising sign?
+A: Enter your birth date, exact birth time and birth place into a birth chart calculator.
+Q: Why do I need my exact birth time?
+A: The rising sign changes roughly every two hours, so even a small time difference can change the result.
+Q: Is astrology scientifically proven?
+A: No. Studies have not found that astrology predicts personality or events, though many people enjoy it for reflection.

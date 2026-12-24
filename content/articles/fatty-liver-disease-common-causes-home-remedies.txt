@@ -1,0 +1,65 @@
+title: Fatty Liver Disease: Causes, Symptoms and What Helps
+h1: Fatty Liver Disease: Causes, Symptoms and What Actually Helps
+desc: Fatty liver disease explained: the new name MASLD, common causes, why it often has no symptoms, how it is diagnosed, and the changes that help.
+category: health
+excerpt: Fatty liver disease means too much fat has built up in the liver. It is very common, often causes no symptoms, and in most people improves with steady weight loss, activity and less alcohol.
+sources: NHS: Non-alcoholic fatty liver disease|https://www.nhs.uk/conditions/non-alcoholic-fatty-liver-disease/;; NIDDK: NAFLD and NASH|https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash;; American Liver Foundation: MASLD|https://liverfoundation.org/liver-diseases/fatty-liver-disease/
+related: ast-blood-test-main-causes-diagnosis-recovery
+---
+<div class="keyfacts"><h2>Key facts</h2><ul>
+<li>Fatty liver disease is a build-up of fat in liver cells.</li>
+<li>The most common type is now called <strong>MASLD</strong> (metabolic dysfunction-associated steatotic liver disease), previously NAFLD.</li>
+<li>It is linked mainly to excess weight, type 2 diabetes, high blood pressure and high cholesterol.</li>
+<li>Most people have no symptoms. It is often found by chance on a blood test or scan.</li>
+<li>Losing weight steadily is the most effective treatment for most people.</li>
+</ul></div>
+
+<h2>Types and names</h2>
+<p>In 2023, international liver societies agreed new names to describe the condition more accurately:</p>
+<ul>
+<li><strong>MASLD</strong>: fat in the liver together with at least one metabolic risk factor such as excess weight, diabetes, high blood pressure or abnormal cholesterol. This replaces most uses of "non-alcoholic fatty liver disease".</li>
+<li><strong>MASH</strong>: the more serious form with inflammation and liver cell damage (previously NASH). It can lead to scarring (fibrosis) and, over many years, cirrhosis.</li>
+<li><strong>Alcohol-related liver disease</strong>: fat build-up caused mainly by drinking alcohol.</li>
+<li><strong>MetALD</strong>: a term for people who have metabolic risk factors and also drink moderate to heavy amounts of alcohol.</li>
+</ul>
+
+<h2>Causes and risk factors</h2>
+<ul>
+<li>Being overweight, particularly carrying weight around the waist.</li>
+<li>Type 2 diabetes or insulin resistance.</li>
+<li>High blood pressure and high triglycerides or cholesterol.</li>
+<li>Drinking alcohol above recommended limits.</li>
+<li>Some medicines, rapid weight loss, and certain genetic factors.</li>
+</ul>
+
+<h2>Symptoms</h2>
+<p>Early fatty liver usually causes no symptoms at all. Some people notice tiredness or a dull ache in the upper right side of the tummy. If the liver becomes badly scarred, symptoms can include yellowing of the skin and eyes, itching, swelling in the legs or tummy, and easy bruising. These need prompt medical attention.</p>
+
+<h2>How it is diagnosed</h2>
+<p>Fatty liver is often suspected after a blood test shows raised liver enzymes such as ALT or AST (see our <a href="/ast-blood-test-main-causes-diagnosis-recovery">AST test guide</a>) or after an ultrasound done for another reason. Doctors then assess how much scarring there may be, using scores calculated from routine blood tests (such as FIB-4), a special scan called transient elastography (FibroScan), or occasionally a biopsy.</p>
+
+<h2>What helps</h2>
+<h3>Lose weight gradually</h3>
+<p>Losing even a modest amount of weight reduces liver fat. Guidance commonly cites a loss of around 7 to 10 percent of body weight as enough to improve inflammation and, in some people, scarring. Aim for steady loss rather than crash diets, which can make things worse.</p>
+<h3>Move more</h3>
+<p>Regular physical activity lowers liver fat even when weight changes little. Guidance for adults is at least 150 minutes of moderate activity a week, such as brisk walking or cycling, plus muscle-strengthening activity twice a week.</p>
+<h3>Eat a balanced diet</h3>
+<p>A Mediterranean-style diet, with plenty of vegetables, fruit, whole grains, pulses, fish and olive oil, and fewer sugary drinks, refined carbohydrates and processed foods, is the pattern most often recommended.</p>
+<h3>Cut down on alcohol</h3>
+<p>Alcohol adds to liver damage. If you have fatty liver, ask your doctor how much, if any, is safe for you.</p>
+<h3>Manage related conditions</h3>
+<p>Keeping diabetes, blood pressure and cholesterol under control protects both the liver and the heart. Heart disease is actually the most common serious problem in people with MASLD.</p>
+<h3>Medicines</h3>
+<p>For people with MASH and significant scarring, specific medicines have started to become available in some countries, and some diabetes and weight-loss medicines can help. These are prescribed by specialists after assessment. Be cautious with supplements marketed as "liver detox"; some herbal products can harm the liver.</p>
+
+<h2>Can it be reversed?</h2>
+<p>Yes, in many people. Fat in the liver and early inflammation can improve or disappear with weight loss and lifestyle changes. Scarring can also improve if the cause is removed early, while advanced cirrhosis is usually permanent, which is why early action matters.</p>
+===FAQ===
+Q: Is fatty liver disease serious?
+A: Most people with fatty liver never develop serious liver damage, but a minority develop inflammation and scarring. It also signals higher risk of heart disease, so it is worth acting on.
+Q: What is the new name for non-alcoholic fatty liver disease?
+A: Metabolic dysfunction-associated steatotic liver disease, or MASLD. The inflammatory form is MASH.
+Q: How much weight do I need to lose?
+A: Losing around 5 percent of body weight can reduce liver fat, and around 7 to 10 percent is linked to improvement in inflammation. Your doctor can give a target for you.
+Q: Can thin people get fatty liver?
+A: Yes. People of normal weight can develop it, especially with diabetes, high cholesterol or a genetic tendency.

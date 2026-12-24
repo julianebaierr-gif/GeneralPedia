@@ -1,0 +1,63 @@
+title: Oral Thrush: Symptoms, Causes, Treatment and Prevention
+h1: Oral Thrush: Symptoms, Causes, Treatment and How to Prevent It
+desc: Oral thrush explained: white patches and other symptoms, who gets it, how it is treated in babies and adults, and how to stop it coming back.
+category: health
+excerpt: Oral thrush is a yeast infection that causes white patches and soreness in the mouth. It is common in babies, denture wearers and people using inhaled steroids or antibiotics, and it is usually easy to treat.
+sources: NHS: Oral thrush in adults|https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/;; NHS: Oral thrush in babies|https://www.nhs.uk/conditions/oral-thrush-in-babies/;; CDC: Candida infections of the mouth, throat and esophagus|https://www.cdc.gov/candidiasis/about/mouth-throat-esophagus.html
+related: wisdom-teeth-removal, what-is-doxycycline-used-for
+---
+<h2>What oral thrush is</h2>
+<p>Oral thrush is an overgrowth of <em>Candida</em>, a yeast that normally lives in the mouth in small amounts. When the balance in the mouth changes, it can multiply and cause infection. It is not usually passed between healthy adults, though a breastfed baby and mother can pass it back and forth.</p>
+
+<h2>Symptoms</h2>
+<ul>
+<li>White or cream patches on the tongue, inner cheeks, gums or roof of the mouth that may wipe off, leaving red, sore areas.</li>
+<li>Redness and soreness inside the mouth.</li>
+<li>Cracks or redness at the corners of the mouth.</li>
+<li>A cotton-wool feeling, an unpleasant taste or loss of taste.</li>
+<li>Pain when eating or drinking.</li>
+<li>In babies: white patches that do not rub off easily, and sometimes fussiness when feeding. A breastfeeding mother may have sore, red nipples.</li>
+</ul>
+
+<h2>Who gets it and why</h2>
+<ul>
+<li>Babies, whose immune systems are still developing.</li>
+<li>People who wear dentures, especially if they are not cleaned well or are worn overnight.</li>
+<li>People using inhaled steroid inhalers for asthma or COPD, particularly without rinsing afterwards.</li>
+<li>After a course of antibiotics, which can upset the normal balance of microbes. See our article on <a href="/what-is-doxycycline-used-for">doxycycline</a>, for example.</li>
+<li>People with diabetes that is not well controlled, a dry mouth, or who smoke.</li>
+<li>People with weakened immune systems, for example during chemotherapy or with HIV.</li>
+</ul>
+
+<h2>Treatment</h2>
+<h3>Adults</h3>
+<p>Antifungal treatment is usually needed. In many countries a pharmacist can recommend an antifungal gel or liquid such as miconazole or nystatin, used for about a week, and continued for a short time after symptoms go. Miconazole is not suitable for everyone, for example people taking the blood thinner warfarin, so tell the pharmacist about other medicines. A doctor may prescribe antifungal tablets if the infection is severe or keeps returning.</p>
+<h3>Babies</h3>
+<p>Speak to a doctor, pharmacist or health visitor before treating a baby. Some treatments are not suitable for young infants. If breastfeeding, the mother may need treatment for her nipples at the same time to stop the infection passing back and forth.</p>
+
+<h2>Things that help while it clears</h2>
+<ul>
+<li>Rinse your mouth after meals and keep up gentle brushing twice a day.</li>
+<li>Remove and clean dentures every night and leave them out while you sleep.</li>
+<li>Rinse your mouth with water after using a steroid inhaler, or use a spacer device.</li>
+<li>Eat soft, cool foods if your mouth is sore.</li>
+<li>Replace your toothbrush once the infection has cleared.</li>
+</ul>
+<p>Home remedies such as yogurt or coconut oil are not proven treatments and should not replace antifungal medicine.</p>
+
+<h2>When to see a doctor</h2>
+<ul>
+<li>Thrush that does not improve after a week of treatment, or keeps coming back.</li>
+<li>Pain or difficulty swallowing, which can mean the infection has spread to the throat.</li>
+<li>Thrush in an adult with no obvious cause, as it can be a sign of an underlying problem such as diabetes.</li>
+<li>A baby who is not feeding well or seems unwell.</li>
+</ul>
+===FAQ===
+Q: What does oral thrush look like?
+A: Creamy white patches on the tongue, cheeks or gums that may leave red, sore areas when wiped, often with redness and cracks at the corners of the mouth.
+Q: Will oral thrush go away on its own?
+A: Mild thrush in babies sometimes clears without treatment, but in adults it usually needs an antifungal gel, liquid or tablets.
+Q: Is oral thrush contagious?
+A: It is not usually spread between healthy adults, but it can pass between a baby and a breastfeeding mother.
+Q: Can antibiotics cause oral thrush?
+A: Yes. Antibiotics can upset the normal balance of microbes in the mouth and allow Candida to overgrow.

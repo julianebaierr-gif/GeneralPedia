@@ -1,0 +1,64 @@
+title: Air Conditioning Installation: Types, Sizing, Quotes and Tips
+h1: Air Conditioning Installation: Types, Sizing, Quotes and What to Ask
+desc: A homeowner's guide to air conditioning installation: central air, ductless mini-splits and heat pumps, proper sizing, efficiency ratings, quotes, permits and rebates.
+category: how-to
+excerpt: A new air conditioner is a big purchase, and a good installation matters as much as the unit itself. Here is how to choose a system type, why sizing matters, and what to ask contractors.
+sources: US Department of Energy|https://www.energy.gov/;; ENERGY STAR|https://www.energystar.gov/;; EPA: Refrigerant transition|https://www.epa.gov/climate-hfcs-reduction/technology-transitions-hfc-restrictions-sector
+related: dryer-vent-cleaning-what-know-tips-easy, how-to-clean-a-dishwasher
+---
+<h2>Main system types</h2>
+<table><thead><tr><th>Type</th><th>Best for</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Central air (split system)</td><td>Homes that already have ducts</td><td>Outdoor condenser plus an indoor coil on the furnace or air handler.</td></tr>
+<tr><td>Heat pump</td><td>Cooling and heating in one system</td><td>Works like an AC in summer and reverses to heat in winter; modern cold-climate models work in freezing weather.</td></tr>
+<tr><td>Ductless mini-split</td><td>Homes without ducts, extensions, single rooms</td><td>Indoor heads in each room connected to an outdoor unit; each zone can be controlled separately.</td></tr>
+<tr><td>Window or portable units</td><td>Single rooms, renters</td><td>No professional installation needed, but less efficient and noisier.</td></tr>
+</tbody></table>
+
+<h2>Why correct sizing matters</h2>
+<p>An air conditioner that is too big cools the house quickly but switches on and off often, which wastes energy, wears the equipment and leaves the air damp. One that is too small runs constantly and cannot keep up on hot days. A proper installer calculates the cooling load using an industry method such as <strong>ACCA Manual J</strong>, which considers insulation, windows, orientation, air leaks and climate, rather than just guessing from square footage or copying the old unit's size.</p>
+
+<h2>Efficiency ratings</h2>
+<ul>
+<li><strong>SEER2</strong> measures seasonal cooling efficiency. Higher is better. Federal minimums are higher in southern states than in northern states.</li>
+<li><strong>HSPF2</strong> measures heating efficiency for heat pumps.</li>
+<li><strong>ENERGY STAR</strong> certified models exceed the minimums.</li>
+</ul>
+<p>A higher rating costs more up front but lowers running costs, which matters most in hot climates with long cooling seasons.</p>
+
+<h2>Refrigerant changes</h2>
+<p>Under US rules phasing down high-impact refrigerants, new air conditioners and heat pumps have moved from R-410A to lower-impact refrigerants such as R-454B and R-32. Ask which refrigerant the system uses and confirm the installer is trained and certified to handle it.</p>
+
+<h2>Getting quotes</h2>
+<p>Get at least three written quotes from licensed, insured contractors. A good quote should include:</p>
+<ul>
+<li>A load calculation and the recommended size.</li>
+<li>Exact make, model numbers and efficiency ratings for every component.</li>
+<li>Duct inspection and any sealing, repairs or changes needed.</li>
+<li>Electrical work, thermostat, line set, pad and removal of the old unit.</li>
+<li>Permit and inspection.</li>
+<li>Warranty on equipment and on the installation labour, and whether the equipment must be registered to get the full warranty.</li>
+</ul>
+<p>Prices vary widely by region, system type and how much ductwork or electrical work is needed, so compare like with like.</p>
+
+<h2>Permits, rebates and tax credits</h2>
+<ul>
+<li>Most areas require a permit for a new system; the contractor usually arranges it.</li>
+<li>Utility companies and state energy programs often offer rebates for efficient heat pumps and air conditioners.</li>
+<li>Federal tax credits for home energy improvements have changed in recent years; check current rules on the IRS and ENERGY STAR websites before relying on one.</li>
+</ul>
+
+<h2>After installation</h2>
+<ul>
+<li>Change or clean filters regularly, typically every one to three months.</li>
+<li>Keep the outdoor unit clear of leaves and plants.</li>
+<li>Schedule a professional check-up yearly, ideally before the cooling season.</li>
+</ul>
+===FAQ===
+Q: How do I know what size air conditioner I need?
+A: A contractor should do a load calculation such as ACCA Manual J, based on your home's insulation, windows and climate, not just its floor area.
+Q: Is a heat pump better than an air conditioner?
+A: A heat pump provides both cooling and heating and can lower heating costs, especially where electricity is affordable. Modern models work well in cold climates.
+Q: What is SEER2?
+A: A rating of seasonal cooling efficiency. Higher SEER2 means lower running costs for the same cooling.
+Q: Do I need a permit to install air conditioning?
+A: Most areas require one. Your contractor usually handles the permit and inspection.

@@ -1,0 +1,65 @@
+title: Wisdom Teeth Removal: What to Expect, Recovery and Dry Socket
+h1: Wisdom Teeth Removal: Why It Is Done, What to Expect and How to Recover
+desc: Why wisdom teeth are removed, what happens during extraction, a day-by-day recovery guide, what to eat, how to avoid dry socket, and when to call.
+category: health
+excerpt: Wisdom teeth only need removing if they cause problems. If yours are coming out, here is what happens on the day, how recovery usually goes, what to eat, and how to lower the risk of dry socket.
+sources: NHS: Wisdom tooth removal|https://www.nhs.uk/conditions/wisdom-tooth-removal/;; American Association of Oral and Maxillofacial Surgeons: Wisdom teeth|https://myoms.org/what-we-do/wisdom-teeth-management/;; MedlinePlus: Tooth extraction|https://medlineplus.gov/ency/article/007631.htm
+related: thrush-in-mouth-common-causes-home-remedies, headache-in-back-of-head
+---
+<h2>Why wisdom teeth are removed</h2>
+<p>Wisdom teeth are the third molars at the back of the mouth, usually coming through between the late teens and mid-twenties. Many people's wisdom teeth come through without trouble and never need removing. Removal is usually recommended when a wisdom tooth:</p>
+<ul>
+<li>is <strong>impacted</strong>, meaning it is stuck under the gum or against the next tooth, and causing problems;</li>
+<li>causes repeated infections of the gum around it (pericoronitis);</li>
+<li>has decay that cannot be repaired, or is damaging the tooth next to it;</li>
+<li>is linked to a cyst or other problem seen on an X-ray.</li>
+</ul>
+<p>Advice on removing wisdom teeth that cause no symptoms differs between countries. Your dentist or oral surgeon will explain the reasons in your case.</p>
+
+<h2>What happens on the day</h2>
+<p>Most extractions are done under <strong>local anesthetic</strong>, which numbs the area while you stay awake. Some people have sedation to help them relax, or a general anesthetic for difficult extractions. The dentist or surgeon may need to make a small cut in the gum or divide the tooth into pieces to remove it. You will feel pressure but should not feel sharp pain. A simple extraction can take a few minutes; a more difficult one, around 20 minutes or more. Stitches may be used, often dissolving ones.</p>
+<p>If you have sedation or a general anesthetic, you will need an adult to take you home and stay with you, and you should not drive for at least 24 hours.</p>
+
+<h2>Recovery timeline</h2>
+<ul>
+<li><strong>First 24 hours:</strong> some bleeding and oozing is normal. Bite gently on a clean gauze pad for 30 to 45 minutes to help a clot form. Rest with your head raised.</li>
+<li><strong>Days 2 to 3:</strong> swelling and jaw stiffness usually peak, and bruising may appear.</li>
+<li><strong>Days 4 to 7:</strong> pain and swelling gradually ease. Most people return to work or study within a few days.</li>
+<li><strong>Around 1 to 2 weeks:</strong> the gum closes over the socket; full healing of the bone takes longer.</li>
+</ul>
+
+<h2>Looking after the socket</h2>
+<ul>
+<li><strong>Do not rinse, spit forcefully or use a straw for 24 hours</strong>, so the blood clot stays in place.</li>
+<li>After 24 hours, rinse gently with warm salt water (half a teaspoon of salt in a glass of warm water) after meals.</li>
+<li>Brush your other teeth as normal, taking care near the socket.</li>
+<li><strong>Avoid smoking and vaping</strong> for as long as possible, at least several days, as it greatly increases the risk of dry socket.</li>
+<li>Avoid alcohol for at least 24 hours and strenuous exercise for a few days.</li>
+<li>Take pain relief as advised by your dentist, such as paracetamol or ibuprofen if suitable for you.</li>
+<li>Use a cold pack on your cheek for the first day to reduce swelling.</li>
+</ul>
+
+<h2>What to eat</h2>
+<p>Choose soft, cool or lukewarm foods for the first few days: yogurt, soup that has cooled, mashed potato, scrambled eggs, porridge, smoothies eaten with a spoon. Avoid hot drinks while you are still numb, and avoid crunchy, sticky or very spicy food and small seeds that can get into the socket. Chew on the other side and go back to normal food gradually.</p>
+
+<h2>Dry socket</h2>
+<p>Dry socket happens when the blood clot is lost from the socket, leaving bone exposed. It usually starts 2 to 4 days after the extraction, with throbbing pain that gets worse rather than better, often spreading to the ear, and a bad taste or smell. It is more common after lower wisdom teeth and in smokers. It is not dangerous, but it is painful: your dentist can clean the socket and place a soothing dressing, which usually brings quick relief.</p>
+
+<h2>When to contact your dentist</h2>
+<ul>
+<li>Bleeding that does not stop after pressing on gauze for an hour.</li>
+<li>Pain that gets worse after the third day.</li>
+<li>Swelling that keeps increasing after 3 days, pus, or a fever.</li>
+<li>Numbness of the lip, chin or tongue that lasts after the anesthetic should have worn off.</li>
+<li>Difficulty swallowing or breathing, which needs urgent care.</li>
+</ul>
+<p>Costs vary widely by country, insurance and whether teeth are impacted, so ask your dentist for a written estimate before treatment.</p>
+===FAQ===
+Q: How long does wisdom tooth removal take to heal?
+A: Pain and swelling usually settle within about a week. The gum closes over in one to two weeks, and the bone heals over the following months.
+Q: How do I know if I have dry socket?
+A: Throbbing pain that gets worse two to four days after the extraction, often spreading to the ear, with a bad taste or smell. Contact your dentist, who can treat it.
+Q: When can I eat normally after wisdom teeth removal?
+A: Stick to soft foods for the first few days, then return to normal foods gradually as comfort allows, usually within about a week.
+Q: Do all wisdom teeth need to be removed?
+A: No. Wisdom teeth that come through properly and cause no problems can usually stay. Removal is recommended when they cause pain, infection, decay or damage.

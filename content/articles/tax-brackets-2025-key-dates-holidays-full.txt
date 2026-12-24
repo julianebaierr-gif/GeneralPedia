@@ -1,0 +1,70 @@
+title: 2025 Tax Brackets: Federal Income Tax Rates and Standard Deduction
+h1: 2025 Federal Tax Brackets, Standard Deduction and How the Rates Work
+desc: The 2025 federal income tax brackets for single filers and married couples, the 2025 standard deduction, how marginal rates work, and key dates for filing.
+category: finance
+excerpt: The US has seven federal income tax rates, from 10% to 37%. Here are the 2025 brackets used for returns filed in 2026, the standard deduction, and a simple example of how marginal rates are applied.
+sources: IRS: Federal income tax rates and brackets|https://www.irs.gov/filing/federal-income-tax-rates-and-brackets;; IRS: Inflation adjustments for tax year 2025|https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025;; IRS: One, Big, Beautiful Bill provisions|https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions
+related: tax-refund-status-rules-limits-rates-strategy, roth-ira-calculator-how-works-formula-quick
+---
+<p>These figures apply to income earned in tax year 2025, reported on returns filed in 2026. Brackets are adjusted for inflation every year, so check the IRS page for other years.</p>
+
+<h2>2025 tax brackets: single filers</h2>
+<table><thead><tr><th>Rate</th><th>Taxable income</th></tr></thead><tbody>
+<tr><td>10%</td><td>$0 to $11,925</td></tr>
+<tr><td>12%</td><td>$11,926 to $48,475</td></tr>
+<tr><td>22%</td><td>$48,476 to $103,350</td></tr>
+<tr><td>24%</td><td>$103,351 to $197,300</td></tr>
+<tr><td>32%</td><td>$197,301 to $250,525</td></tr>
+<tr><td>35%</td><td>$250,526 to $626,350</td></tr>
+<tr><td>37%</td><td>Over $626,350</td></tr>
+</tbody></table>
+
+<h2>2025 tax brackets: married filing jointly</h2>
+<table><thead><tr><th>Rate</th><th>Taxable income</th></tr></thead><tbody>
+<tr><td>10%</td><td>$0 to $23,850</td></tr>
+<tr><td>12%</td><td>$23,851 to $96,950</td></tr>
+<tr><td>22%</td><td>$96,951 to $206,700</td></tr>
+<tr><td>24%</td><td>$206,701 to $394,600</td></tr>
+<tr><td>32%</td><td>$394,601 to $501,050</td></tr>
+<tr><td>35%</td><td>$501,051 to $751,600</td></tr>
+<tr><td>37%</td><td>Over $751,600</td></tr>
+</tbody></table>
+<p>Head of household and married filing separately have their own thresholds, listed on the IRS website.</p>
+
+<h2>2025 standard deduction</h2>
+<p>The standard deduction is subtracted from your income before the brackets are applied, unless you itemize. The One Big Beautiful Bill Act, signed in July 2025, raised the 2025 amounts to:</p>
+<ul>
+<li><strong>$15,750</strong> for single filers and married filing separately</li>
+<li><strong>$31,500</strong> for married filing jointly</li>
+<li><strong>$23,625</strong> for heads of household</li>
+</ul>
+<p>People aged 65 or older, or blind, get an additional standard deduction, and the same law added a separate deduction for older taxpayers for 2025 to 2028. Check the IRS for the details that apply to you.</p>
+
+<h2>How marginal rates work</h2>
+<p>A common misunderstanding is that moving into a higher bracket means all your income is taxed at the higher rate. It is not. Each rate applies only to the slice of income inside that bracket.</p>
+<p><strong>Example:</strong> a single filer with $60,000 of taxable income (after deductions) in 2025 pays:</p>
+<ul>
+<li>10% on the first $11,925 = $1,192.50</li>
+<li>12% on the next $36,550 (up to $48,475) = $4,386</li>
+<li>22% on the remaining $11,525 = $2,535.50</li>
+</ul>
+<p>Total tax before credits: about <strong>$8,114</strong>, an effective rate of roughly 13.5%, even though the top rate reached is 22%. Tax credits, such as the child tax credit, are then subtracted from this amount.</p>
+
+<h2>Key dates</h2>
+<ul>
+<li><strong>April 15, 2026</strong>: usual deadline to file a 2025 return and pay any tax owed. An extension moves the filing deadline to October 15, 2026, but not the payment deadline.</li>
+<li>Estimated tax payments for 2025 income were due in April, June and September 2025 and January 2026 for people who pay quarterly.</li>
+<li>Deadlines can move when they fall on a weekend or holiday, or for people in federally declared disaster areas.</li>
+</ul>
+
+<h2>State income tax</h2>
+<p>Most states also tax income, with their own brackets or a flat rate, and a few have no state income tax. Check your state's revenue department. Once you have filed, our guide to <a href="/tax-refund-status-rules-limits-rates-strategy">checking your tax refund status</a> explains what happens next.</p>
+===FAQ===
+Q: What are the 2025 federal tax brackets?
+A: Seven rates: 10%, 12%, 22%, 24%, 32%, 35% and 37%. For single filers the 37% rate starts above $626,350 of taxable income; for married couples filing jointly, above $751,600.
+Q: What is the 2025 standard deduction?
+A: $15,750 for single filers, $31,500 for married couples filing jointly and $23,625 for heads of household, after the July 2025 tax law change.
+Q: Does a raise push all my income into a higher bracket?
+A: No. Only the part of your income above each threshold is taxed at the higher rate.
+Q: When is the deadline to file a 2025 tax return?
+A: Usually April 15, 2026. An extension gives until October 15, 2026 to file, but any tax owed is still due in April.

@@ -1,0 +1,58 @@
+title: Giardia in Dogs: Symptoms, Treatment and Stopping Reinfection
+h1: Giardia in Dogs: Symptoms, Treatment and How to Stop Reinfection
+desc: Giardia in dogs explained: how dogs catch it, diarrhea and other symptoms, how vets test and treat it, cleaning to prevent reinfection, and whether people can catch it.
+category: lifestyle
+excerpt: Giardia is a tiny intestinal parasite that commonly causes diarrhea in dogs, especially puppies. It is treatable, but cysts in the environment cause reinfection, so cleaning matters as much as medicine.
+sources: CDC: Giardia and pets|https://www.cdc.gov/healthy-pets/diseases/giardia.html;; Companion Animal Parasite Council: Giardia|https://capcvet.org/guidelines/giardia/;; Merck Veterinary Manual: Giardiasis|https://www.merckvetmanual.com/digestive-system/giardiasis-giardia/giardiasis-in-animals
+related: can-dogs-eat-bananas-safety-benefits-serving, dog-years-to-human-essential-advice-methods
+---
+<h2>What giardia is</h2>
+<p>Giardia is a microscopic single-celled parasite that lives in the intestine. Infected animals pass hardy <strong>cysts</strong> in their feces, and these can survive for weeks to months in cool, damp places such as puddles, grass, soil and kennels. Dogs become infected by swallowing cysts, usually by drinking contaminated water, licking contaminated surfaces or fur, or eating feces.</p>
+
+<h2>Who is most at risk</h2>
+<ul>
+<li>Puppies and young dogs.</li>
+<li>Dogs in kennels, shelters, breeding facilities and daycare.</li>
+<li>Dogs that drink from streams, ponds and puddles.</li>
+<li>Dogs with weakened immune systems.</li>
+</ul>
+
+<h2>Symptoms</h2>
+<ul>
+<li>Diarrhea, often soft to watery, sometimes greasy, pale or with mucus, and very smelly.</li>
+<li>Diarrhea that comes and goes.</li>
+<li>Weight loss or poor growth in puppies, despite a normal appetite.</li>
+<li>Gas, occasional vomiting.</li>
+</ul>
+<p>Many infected dogs, especially adults, show no symptoms but can still shed cysts.</p>
+
+<h2>Diagnosis</h2>
+<p>A vet diagnoses giardia from a faecal sample, using a microscope test, an antigen (ELISA) test, or both. Because cysts are not shed in every stool, the vet may test more than one sample. Other causes of diarrhea need to be ruled out too.</p>
+
+<h2>Treatment</h2>
+<p>Vets commonly prescribe <strong>fenbendazole</strong>, <strong>metronidazole</strong>, or a combination, usually for several days. Some products combining febantel with other wormers are also used. Give the full course exactly as prescribed. A bland diet may be suggested while the gut recovers. Your vet may recommend re-testing after treatment, mainly if symptoms continue.</p>
+
+<h2>Stopping reinfection</h2>
+<p>Reinfection from cysts in the environment and on the dog's coat is a common reason treatment seems to fail. During and right after treatment:</p>
+<ol>
+<li><strong>Pick up feces immediately</strong> in the garden and on walks, and bag them in the bin.</li>
+<li><strong>Bathe your dog</strong> at the end of treatment, paying attention to the back end, to remove cysts stuck to the fur. Your vet may suggest a specific shampoo.</li>
+<li><strong>Clean hard surfaces,</strong> bowls and crates with hot soapy water, then let them dry completely; drying helps kill cysts. Steam-clean or wash bedding and carpets where possible.</li>
+<li><strong>Provide fresh, clean water</strong> and stop your dog drinking from puddles and ponds.</li>
+<li>Treat all dogs in the household if your vet recommends it.</li>
+</ol>
+
+<h2>Can people catch giardia from dogs?</h2>
+<p>People can get giardia, but the strains found in dogs are usually different from those that most often infect humans, so the risk of catching it from a pet is considered low. Good hygiene still matters: wash your hands after picking up feces and before eating, and take extra care with young children and anyone with a weak immune system.</p>
+
+<h2>When to see the vet urgently</h2>
+<p>Call your vet promptly if your dog has bloody diarrhea, repeated vomiting, seems weak or lethargic, or stops drinking, and especially if a young puppy has diarrhea, as they dehydrate quickly.</p>
+===FAQ===
+Q: How do dogs get giardia?
+A: By swallowing cysts from contaminated water, soil, surfaces or feces, often from puddles, ponds or kennels.
+Q: How is giardia in dogs treated?
+A: Vets usually prescribe fenbendazole, metronidazole or both, plus cleaning and bathing to prevent reinfection.
+Q: Can giardia go away on its own in dogs?
+A: Some dogs clear it, but treatment is usually recommended to stop symptoms and limit spread.
+Q: Can I catch giardia from my dog?
+A: The risk is considered low because dog strains usually differ from human strains, but wash your hands after handling feces.

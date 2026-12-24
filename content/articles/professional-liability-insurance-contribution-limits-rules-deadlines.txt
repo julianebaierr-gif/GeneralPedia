@@ -1,0 +1,61 @@
+title: Professional Liability Insurance: What It Covers and Who Needs It
+h1: Professional Liability Insurance: What It Covers and Who Needs It
+desc: Professional liability (errors and omissions) insurance explained: what it covers, what it excludes, who needs it, claims-made policies, limits and typical costs.
+category: finance
+excerpt: Professional liability insurance, also called errors and omissions (E&O) insurance, protects people and businesses who give advice or services if a client claims a mistake cost them money.
+sources: NAIC: Consumer insurance information|https://content.naic.org/consumer.htm;; Insurance Information Institute|https://www.iii.org/;; SBA: Get business insurance|https://www.sba.gov/business-guide/launch-your-business/get-business-insurance
+related: get-insurance-quotes-rates-financial-rules-key, whole-life-insurance-contribution-limits-rules-deadlines
+---
+<h2>What it is</h2>
+<p>Professional liability insurance covers claims that your professional work or advice was negligent, wrong or incomplete and caused a client financial loss. In different professions it goes by different names:</p>
+<ul>
+<li><strong>Errors and omissions (E&amp;O)</strong> for consultants, real estate agents, insurance agents, IT and technology firms.</li>
+<li><strong>Malpractice insurance</strong> for doctors, dentists, lawyers and some other licensed professions.</li>
+<li><strong>Professional indemnity</strong> is the common name in the UK, Australia and other countries.</li>
+</ul>
+
+<h2>What it usually covers</h2>
+<ul>
+<li>Legal defense costs, which can be large even if the claim has no merit.</li>
+<li>Settlements or court awards, up to the policy limit.</li>
+<li>Claims alleging negligence, mistakes, missed deadlines, bad advice or failure to deliver a promised service.</li>
+</ul>
+
+<h2>What it usually does not cover</h2>
+<ul>
+<li>Injury to people or damage to property, which is covered by general liability insurance.</li>
+<li>Deliberate wrongdoing, fraud or criminal acts.</li>
+<li>Employee injuries (workers' compensation) and employment disputes.</li>
+<li>Data breaches and cyberattacks, which often need separate cyber insurance.</li>
+<li>Contractual promises that go beyond normal legal responsibility.</li>
+</ul>
+
+<h2>Who needs it</h2>
+<p>Anyone whose advice or service could cost a client money if it goes wrong: accountants, consultants, architects and engineers, IT and software providers, marketing agencies, real estate professionals, financial advisers and healthcare workers. Some professions and many client contracts require it.</p>
+
+<h2>Claims-made policies and tail cover</h2>
+<p>Most professional liability policies are <strong>claims-made</strong>: they cover claims made while the policy is active, for work done after a "retroactive date". If you let the policy lapse, a claim made later about past work may not be covered. When retiring or switching insurers, ask about <strong>tail cover</strong> (an extended reporting period) or keep your retroactive date when you move to a new insurer.</p>
+
+<h2>Limits and deductibles</h2>
+<p>Policies show two limits, for example $1 million per claim and $2 million in total per year. Check whether defense costs reduce the limit ("eroding" or "defense within limits") or are paid on top. A higher deductible lowers the premium.</p>
+
+<h2>What it costs</h2>
+<p>Premiums depend on your profession, revenue, claims history, location, the limits chosen and the deductible. Small, low-risk service businesses may pay relatively little; high-risk professions such as some medical specialties pay far more. Getting several quotes is the only reliable way to know. See our guide on <a href="/get-insurance-quotes-rates-financial-rules-key">how to compare insurance quotes</a>.</p>
+
+<h2>Tips for buying</h2>
+<ul>
+<li>Use a broker or agent who specializes in your profession.</li>
+<li>Answer the application accurately; misstatements can void cover.</li>
+<li>Read the definitions of "professional services" and the exclusions carefully.</li>
+<li>Report possible claims promptly, as policies require.</li>
+<li>Keep good records and written contracts, which also help defend a claim.</li>
+</ul>
+===FAQ===
+Q: What is the difference between professional liability and general liability insurance?
+A: Professional liability covers financial loss from mistakes in your work or advice. General liability covers injuries to people and damage to property.
+Q: Is errors and omissions insurance the same as professional liability?
+A: Yes. E&O is another name for professional liability insurance, commonly used for consultants, agents and technology firms.
+Q: What does claims-made mean?
+A: The policy covers claims made while it is active. If it lapses, claims made later may not be covered unless you buy tail cover.
+Q: Do freelancers need professional liability insurance?
+A: Many do, especially if clients rely on their advice or work and contracts require it.

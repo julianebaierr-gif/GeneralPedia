@@ -1,0 +1,53 @@
+title: Ford Explorer ST: Engine, Performance, Towing and Who It Suits
+h1: Ford Explorer ST: Engine, Performance, Towing and Who It Suits
+desc: The Ford Explorer ST explained: the 400-horsepower twin-turbo V6, all-wheel drive, towing capacity, how it differs from the ST-Line, fuel economy and buying tips.
+category: automotive
+excerpt: The Explorer ST is the performance version of Ford's three-row SUV, with a 400-horsepower twin-turbocharged V6. Here is what it offers, how it compares with the ST-Line, and what to check before buying.
+sources: Ford: Explorer|https://www.ford.com/suvs/explorer/;; fueleconomy.gov|https://www.fueleconomy.gov/;; NHTSA: Recalls lookup|https://www.nhtsa.gov/recalls
+related: honda-crv-2026-price-specs-features-trim, used-cars-for-sale-real-specs-performance
+---
+<h2>What the Explorer ST is</h2>
+<p>The Ford Explorer is a mid-size, three-row SUV. The <strong>ST</strong> version, introduced with the sixth-generation Explorer for the 2020 model year, is the sporty one, tuned by Ford Performance. It mixes family practicality with the acceleration of a much smaller performance car. The Explorer was refreshed for 2025 with new styling and an updated interior and infotainment system.</p>
+
+<h2>Engine and performance</h2>
+<ul>
+<li><strong>3.0-liter twin-turbocharged EcoBoost V6</strong> producing about <strong>400 horsepower</strong> and about 415 lb-ft of torque.</li>
+<li><strong>10-speed automatic</strong> transmission.</li>
+<li><strong>Intelligent four-wheel drive</strong> as standard on the ST.</li>
+<li>Sport-tuned suspension, larger brakes and steering tuned for sharper response.</li>
+<li>Ford has quoted 0 to 60 mph times in the mid-5-second range for the ST, very quick for a three-row SUV.</li>
+</ul>
+
+<h2>ST vs ST-Line</h2>
+<p>The <strong>ST-Line</strong> has sporty styling similar to the ST but uses the standard 2.3-liter turbocharged four-cylinder engine. If you want the look without the cost, insurance and fuel bills of the V6, the ST-Line is the cheaper option. If performance matters, only the ST has the 400-hp V6.</p>
+
+<h2>Towing and practicality</h2>
+<ul>
+<li>When properly equipped with the tow package, the Explorer ST is rated to tow up to about <strong>5,600 pounds</strong>. Check the exact rating for the specific vehicle in the owner's manual or on the door-jamb label.</li>
+<li>Three rows of seats: the third row is best for children or short trips.</li>
+<li>Usable cargo space behind the third row, with much more when the rear seats are folded.</li>
+</ul>
+
+<h2>Fuel economy</h2>
+<p>The twin-turbo V6 is thirstier than the four-cylinder Explorer. EPA ratings for the ST are typically around 20 mpg combined; check fueleconomy.gov for the exact model year. It runs on regular fuel, though Ford recommends premium for peak performance in some years, so read the manual.</p>
+
+<h2>What to check before buying</h2>
+<ul>
+<li><strong>Recalls:</strong> the sixth-generation Explorer has had several recalls. Run the VIN through NHTSA's recall lookup and confirm the work was done.</li>
+<li><strong>Service history:</strong> regular oil changes are especially important for turbocharged engines.</li>
+<li><strong>Tires and brakes:</strong> performance tires and larger brakes cost more to replace.</li>
+<li><strong>Insurance:</strong> get a quote before buying; performance trims often cost more to insure.</li>
+<li>For used examples, get a pre-purchase inspection. See our <a href="/used-cars-for-sale-real-specs-performance">used car buying guide</a>.</li>
+</ul>
+
+<h2>Alternatives</h2>
+<p>Other quick three-row SUVs include the Dodge Durango with V8 engines and the Kia Telluride or Hyundai Palisade for comfort over speed. If you do not need a third row, a smaller SUV such as the <a href="/honda-crv-2026-price-specs-features-trim">Honda CR-V</a> is cheaper to run.</p>
+===FAQ===
+Q: How much horsepower does the Ford Explorer ST have?
+A: About 400 horsepower and 415 lb-ft of torque from a 3.0-liter twin-turbocharged V6.
+Q: What is the difference between the Explorer ST and ST-Line?
+A: The ST has the 400-hp twin-turbo V6. The ST-Line has similar sporty styling but uses the standard 2.3-liter four-cylinder engine.
+Q: How much can the Explorer ST tow?
+A: Up to about 5,600 pounds when properly equipped. Check the specific vehicle's rating.
+Q: Is the Explorer ST all-wheel drive?
+A: Yes. Intelligent four-wheel drive is standard on the ST.

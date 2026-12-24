@@ -1,0 +1,75 @@
+title: Skin Cancer on the Face: Early Signs, Types and When to Get Checked
+h1: Skin Cancer on the Face: Early Signs, Types and When to Get It Checked
+desc: What skin cancer on the face can look like, the main types (basal cell, squamous cell, melanoma), who is at risk, treatment, and sun protection.
+category: health
+excerpt: The face gets more sun than almost any other part of the body, so it is a common place for skin cancer. Most facial skin cancers are very treatable when found early. Here is what to look for and when to see a doctor.
+sources: American Academy of Dermatology: Skin cancer types|https://www.aad.org/public/diseases/skin-cancer/types/common;; NHS: Non-melanoma skin cancer|https://www.nhs.uk/conditions/non-melanoma-skin-cancer/;; NHS: Melanoma skin cancer|https://www.nhs.uk/conditions/melanoma-skin-cancer/;; CDC: Skin cancer prevention|https://www.cdc.gov/skin-cancer/prevention/index.html
+related: wisdom-teeth-removal
+---
+<aside class="keyfacts"><h2>Important</h2><p>Home remedies cannot treat skin cancer. If you have a spot or sore on your face that is new, changing, bleeding or not healing after about four weeks, see a doctor or dermatologist. Early treatment is simpler and more successful.</p></aside>
+
+<h2>The main types</h2>
+<h3>Basal cell carcinoma (BCC)</h3>
+<p>The most common skin cancer. It grows slowly and rarely spreads, but it can damage nearby skin and tissue if left untreated, which matters on the nose, eyelids and lips. It often looks like:</p>
+<ul>
+<li>A shiny, pearly or pink lump, sometimes with small visible blood vessels.</li>
+<li>A sore that bleeds, crusts, seems to heal and then comes back.</li>
+<li>A flat, scar-like patch that is pale or waxy.</li>
+</ul>
+<h3>Squamous cell carcinoma (SCC)</h3>
+<p>The second most common type. It can grow faster than BCC and occasionally spreads, so it should be treated promptly. Typical signs:</p>
+<ul>
+<li>A firm, red lump.</li>
+<li>A rough, scaly or crusted patch that may bleed.</li>
+<li>A sore that does not heal, often on the lips, ears, nose or cheeks.</li>
+</ul>
+<h3>Melanoma</h3>
+<p>Less common but more likely to spread, so early detection is very important. It usually appears as a new mole or a change in an existing one. The "ABCDE" checklist helps:</p>
+<ul>
+<li><strong>A</strong>symmetry: the two halves look different.</li>
+<li><strong>B</strong>order: ragged, notched or blurred edges.</li>
+<li><strong>C</strong>olour: several shades of brown, black, red, white or blue.</li>
+<li><strong>D</strong>iameter: larger than about 6 mm, though melanomas can be smaller.</li>
+<li><strong>E</strong>volving: changing in size, shape, color, or starting to itch or bleed.</li>
+</ul>
+<p>On the face, a type called lentigo maligna can look like a slowly growing, irregular brown patch on sun-damaged skin.</p>
+
+<h3>Actinic keratoses</h3>
+<p>Rough, dry, scaly patches on sun-damaged skin. They are not cancer, but a small proportion can turn into squamous cell carcinoma, so doctors often treat them.</p>
+
+<h2>Who is at higher risk</h2>
+<ul>
+<li>A lot of sun exposure over the years, or sunburns, especially in childhood.</li>
+<li>Use of sunbeds.</li>
+<li>Fair skin that burns easily, light hair or eyes, and many freckles or moles.</li>
+<li>Older age, a previous skin cancer, or a family history of melanoma.</li>
+<li>A weakened immune system, for example after an organ transplant.</li>
+</ul>
+<p>People with darker skin get skin cancer less often, but it is often found later, so new or changing spots still need checking.</p>
+
+<h2>How it is diagnosed and treated</h2>
+<p>A doctor examines the spot, often with a magnifying device called a dermatoscope, and may take a small sample (biopsy) to confirm the diagnosis. Treatment depends on the type, size and location:</p>
+<ul>
+<li><strong>Surgical removal</strong> is the most common treatment.</li>
+<li><strong>Mohs surgery</strong> removes the cancer in thin layers, checking each under a microscope, and is often used on the face to keep as much healthy skin as possible.</li>
+<li>Other options for some superficial cancers include freezing, prescription creams, photodynamic therapy and radiotherapy.</li>
+<li>Melanoma that has spread is treated by specialist teams, often with immunotherapy or targeted medicines.</li>
+</ul>
+
+<h2>Protecting your face</h2>
+<ul>
+<li>Use a broad-spectrum sunscreen of at least SPF 30 every day on exposed skin, and reapply when outdoors for long periods.</li>
+<li>Wear a wide-brimmed hat and UV-protective sunglasses.</li>
+<li>Seek shade when the sun is strongest, usually late morning to mid-afternoon.</li>
+<li>Avoid sunbeds.</li>
+<li>Check your skin, including your face, ears, scalp and lips, every month or so, and ask someone to help with areas you cannot see.</li>
+</ul>
+===FAQ===
+Q: What does skin cancer on the face look like at first?
+A: It can be a shiny pink or pearly bump, a scaly red patch, a sore that will not heal, or a new or changing mole. Anything new or changing that lasts more than a few weeks should be checked.
+Q: Can facial skin cancer be cured?
+A: Most basal cell and squamous cell cancers are cured with treatment, especially when found early. Melanoma is also highly treatable when caught early.
+Q: Can home remedies remove skin cancer?
+A: No. Creams sold online to remove skin cancer can cause scarring and leave cancer behind. Diagnosis and treatment should come from a doctor.
+Q: Does sunscreen prevent skin cancer?
+A: Regular use of broad-spectrum sunscreen lowers the risk, especially alongside shade, hats and avoiding sunburn.

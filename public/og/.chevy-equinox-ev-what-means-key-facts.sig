@@ -1,0 +1,1 @@
+Chevrolet Equinox EV: Range, Charging, Trims and What to Knowautomotive

@@ -1,0 +1,53 @@
+title: Rogue Credit Union: Membership, Services and How Credit Unions Work
+h1: Rogue Credit Union: Membership, Services and How Credit Unions Work
+desc: What Rogue Credit Union is, who can join, the main services, how deposit insurance works for credit unions, and how to compare its rates with banks.
+category: finance
+excerpt: Rogue Credit Union is a member-owned credit union based in Medford, Oregon. Here is who can join, what it offers, how your savings are protected, and how credit unions differ from banks.
+sources: Rogue Credit Union (official site)|https://www.roguecu.org/;; NCUA: Share insurance coverage|https://ncua.gov/support-services/share-insurance-fund;; MyCreditUnion.gov (NCUA)|https://mycreditunion.gov/
+related: aspire-credit-card, get-insurance-quotes-rates-financial-rules-key
+---
+<h2>About Rogue Credit Union</h2>
+<p>Rogue Credit Union is a not-for-profit financial cooperative headquartered in Medford, in southern Oregon. It is one of the larger credit unions in Oregon, with a network of branches in the region. Because it is member-owned, profits are returned to members through rates, lower fees and services rather than paid to shareholders.</p>
+<p>Rates, fees, branch locations and membership rules change, so treat this page as background and check the details on the credit union's own website.</p>
+
+<h2>Who can join</h2>
+<p>Like all credit unions, Rogue has a defined "field of membership". In general this covers people who live, work, worship or attend school in the areas it serves, plus family members of existing members. You usually open a basic savings (share) account with a small deposit to become a member. Check the official site for the current eligible areas.</p>
+
+<h2>Main services</h2>
+<ul>
+<li>Checking and savings accounts, certificates (the credit union name for CDs) and money market accounts.</li>
+<li>Auto loans, personal loans and credit cards.</li>
+<li>Mortgages and home equity loans.</li>
+<li>Business accounts and loans.</li>
+<li>Online and mobile banking, and access to shared ATM and branch networks.</li>
+</ul>
+
+<h2>Is your money safe?</h2>
+<p>Federally insured credit unions are covered by the National Credit Union Share Insurance Fund, run by the NCUA, a US government agency. Deposits are insured up to $250,000 per member, per insured credit union, for each ownership category, the same level of protection the FDIC gives bank customers. You can confirm a credit union's insurance status with the NCUA's online lookup tool.</p>
+
+<h2>Credit unions vs banks</h2>
+<table><thead><tr><th></th><th>Credit union</th><th>Bank</th></tr></thead><tbody>
+<tr><td>Ownership</td><td>Members</td><td>Shareholders</td></tr>
+<tr><td>Profit</td><td>Returned to members</td><td>Paid to shareholders</td></tr>
+<tr><td>Deposit insurance</td><td>NCUA, up to $250,000</td><td>FDIC, up to $250,000</td></tr>
+<tr><td>Typical strengths</td><td>Often lower loan rates and fees, local service</td><td>Wider branch networks, more products</td></tr>
+<tr><td>Who can join</td><td>Limited to a field of membership</td><td>Anyone</td></tr>
+</tbody></table>
+
+<h2>How to compare rates</h2>
+<ul>
+<li>Compare the <strong>APY</strong> on savings and certificates, and the <strong>APR</strong> on loans, with other local credit unions, banks and online banks.</li>
+<li>Look at fees: monthly maintenance, overdraft, minimum balance and ATM fees.</li>
+<li>For loans, ask for a rate quote based on your actual credit and the loan term.</li>
+<li>Read the account disclosure documents, which list all fees.</li>
+</ul>
+<p>If you are rebuilding credit, credit unions often offer secured cards and credit-builder loans that can be cheaper than subprime credit cards. See our article on the <a href="/aspire-credit-card">Aspire credit card</a> for what to watch for with those.</p>
+===FAQ===
+Q: Where is Rogue Credit Union based?
+A: In Medford, Oregon. Check its website for the current list of branches.
+Q: Who can join Rogue Credit Union?
+A: Generally people who live, work, worship or study in its service areas, and family members of members. Check the official site for current eligibility.
+Q: Is my money insured at a credit union?
+A: Federally insured credit unions are covered by the NCUA up to $250,000 per member per ownership category, similar to FDIC cover at banks.
+Q: Are credit union rates better than banks?
+A: Often, especially on loans, because credit unions are not-for-profit. Compare current rates and fees before deciding.

@@ -1,0 +1,61 @@
+title: Whole Life Insurance: How It Works, Costs and Term vs Whole
+h1: Whole Life Insurance: How It Works, Cash Value and Term vs Whole
+desc: Whole life insurance explained: fixed premiums, guaranteed death benefit, how cash value grows, policy loans, costs compared with term life, and who it suits.
+category: finance
+excerpt: Whole life insurance covers you for life and builds a cash value, but costs many times more than term life for the same death benefit. Here is how it works and how to decide.
+sources: NAIC: Life insurance buyer's guide|https://content.naic.org/consumer.htm;; Insurance Information Institute: Life insurance basics|https://www.iii.org/insurance-basics/life-insurance;; FINRA: Investor information|https://www.finra.org/investors
+related: get-insurance-quotes-rates-financial-rules-key, roth-ira-calculator-how-works-formula-quick
+---
+<h2>What whole life insurance is</h2>
+<p>Whole life is a type of <strong>permanent life insurance</strong>. As long as you pay the premiums, it pays a death benefit whenever you die, and it builds up a savings element called <strong>cash value</strong>. It is different from <strong>term life insurance</strong>, which only covers you for a set period, such as 20 or 30 years, and has no cash value.</p>
+
+<h2>Key features</h2>
+<ul>
+<li><strong>Level premiums</strong> that are set when you buy the policy and do not rise with age.</li>
+<li><strong>Guaranteed death benefit</strong> paid to your beneficiaries.</li>
+<li><strong>Cash value</strong> that grows at a guaranteed rate, tax-deferred.</li>
+<li><strong>Dividends</strong> on "participating" policies from mutual insurers. These are not guaranteed, but can be taken as cash, used to reduce premiums or used to buy extra cover.</li>
+</ul>
+
+<h2>How cash value works</h2>
+<p>Part of each premium goes toward the cost of insurance and the insurer's expenses; the rest builds cash value. Growth is slow in the early years because costs and commissions are front-loaded. You can usually:</p>
+<ul>
+<li><strong>Borrow against it</strong> with a policy loan. Unpaid loans and interest reduce the death benefit.</li>
+<li><strong>Withdraw part of it</strong>, which may reduce the death benefit and can be taxable above what you paid in.</li>
+<li><strong>Surrender the policy</strong> for its cash value, minus any surrender charges. Surrendering in the first years often returns less than you paid.</li>
+</ul>
+
+<h2>Whole life vs term life</h2>
+<table><thead><tr><th></th><th>Term life</th><th>Whole life</th></tr></thead><tbody>
+<tr><td>Length of cover</td><td>Fixed period (e.g. 10 to 30 years)</td><td>Lifetime</td></tr>
+<tr><td>Premium for the same death benefit</td><td>Much lower</td><td>Many times higher</td></tr>
+<tr><td>Cash value</td><td>None</td><td>Yes, grows slowly</td></tr>
+<tr><td>Flexibility</td><td>Simple; can often convert to permanent</td><td>Loans and withdrawals possible</td></tr>
+<tr><td>Best for</td><td>Replacing income while children are young or a mortgage is outstanding</td><td>Lifelong needs such as estate planning or a dependant who needs care for life</td></tr>
+</tbody></table>
+
+<h2>Who whole life can suit</h2>
+<ul>
+<li>People who want cover that never expires, for example to leave money to heirs or pay estate costs.</li>
+<li>Parents of a dependant who will need support for life.</li>
+<li>People who have already used other tax-advantaged savings, such as a 401(k) and <a href="/roth-ira-calculator-how-works-formula-quick">Roth IRA</a>, and want a conservative, guaranteed component.</li>
+</ul>
+<p>For most families whose main need is to replace income while children grow up, financial educators often point out that term life plus separate investing gives more cover for less money. The right answer depends on your goals, budget and health.</p>
+
+<h2>Before you buy</h2>
+<ul>
+<li>Ask for the policy illustration and look at both the <strong>guaranteed</strong> and <strong>non-guaranteed</strong> columns.</li>
+<li>Check surrender charges and how many years before cash value exceeds premiums paid.</li>
+<li>Compare quotes from several insurers and check their financial strength ratings.</li>
+<li>Most states give a "free look" period after purchase, often 10 to 30 days, to cancel for a full refund.</li>
+<li>Consider advice from a fee-only financial planner who does not earn a commission on the sale.</li>
+</ul>
+===FAQ===
+Q: How does whole life insurance work?
+A: You pay fixed premiums for life. The policy pays a guaranteed death benefit and builds a cash value you can borrow against or withdraw.
+Q: Is whole life insurance worth it?
+A: It can suit lifelong needs such as estate planning, but it costs much more than term life for the same cover. Many families get more protection per dollar with term.
+Q: Can I cash out a whole life policy?
+A: Yes, by surrendering it for the cash value minus any surrender charges. In the early years this is often less than you paid in.
+Q: What happens if I stop paying whole life premiums?
+A: Options usually include using cash value to pay premiums, taking a reduced paid-up policy, or surrendering. The policy can lapse if cash value runs out.

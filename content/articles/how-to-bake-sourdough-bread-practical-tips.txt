@@ -1,0 +1,62 @@
+title: How to Bake Sourdough Bread: Simple Beginner Recipe
+h1: How to Bake Sourdough Bread: A Simple Beginner Recipe and Schedule
+desc: A beginner sourdough recipe with gram measurements: an active starter, mixing, stretch and folds, bulk fermentation, shaping, cold proof and baking in a Dutch oven.
+category: lifestyle
+excerpt: Sourdough needs only flour, water, salt and a lively starter, plus time. This beginner recipe makes one loaf, with a simple schedule and the signs to look for at each stage.
+sources: King Arthur Baking: Sourdough baking guide|https://www.kingarthurbaking.com/recipes/sourdough;; King Arthur Baking: Sourdough starter|https://www.kingarthurbaking.com/recipes/sourdough-starter-recipe;; USDA FSIS: Food safety basics|https://www.fsis.usda.gov/food-safety
+related: how-cook-bacon-oven, oz-to-gallon-explanations-practical-facts-overview
+---
+<h2>Ingredients (one loaf)</h2>
+<table><thead><tr><th>Ingredient</th><th>Amount</th><th>Baker's %</th></tr></thead><tbody>
+<tr><td>Bread flour (or 450 g bread flour + 50 g whole wheat)</td><td>500 g</td><td>100%</td></tr>
+<tr><td>Water, lukewarm</td><td>350 g</td><td>70%</td></tr>
+<tr><td>Active sourdough starter</td><td>100 g</td><td>20%</td></tr>
+<tr><td>Salt</td><td>10 g</td><td>2%</td></tr>
+</tbody></table>
+<p>Weighing ingredients makes sourdough far more reliable than using cups. 70% water is a good starting point; you can add more later as you get used to handling the dough.</p>
+
+<h2>Before you start: an active starter</h2>
+<p>A starter is a mix of flour and water full of wild yeast and bacteria. Feed it 4 to 12 hours before baking. It is ready when it has at least doubled, is bubbly and domed, and smells pleasantly tangy. A spoonful dropped in water should float. If you do not have a starter, you can make one from flour and water over about a week, or get some from a friend or bakery.</p>
+
+<h2>Simple schedule</h2>
+<table><thead><tr><th>Time</th><th>Step</th></tr></thead><tbody>
+<tr><td>9:00</td><td>Mix flour and most of the water; rest 30 to 60 minutes</td></tr>
+<tr><td>10:00</td><td>Add starter, salt and the remaining water; mix well</td></tr>
+<tr><td>10:30 to 12:00</td><td>Three or four sets of stretch and folds, 30 minutes apart</td></tr>
+<tr><td>12:00 to about 15:00</td><td>Bulk fermentation continues (longer if your kitchen is cool)</td></tr>
+<tr><td>About 15:00</td><td>Pre-shape, rest 20 minutes, final shape</td></tr>
+<tr><td>Evening</td><td>Cold proof in the fridge overnight</td></tr>
+<tr><td>Next morning</td><td>Bake straight from the fridge</td></tr>
+</tbody></table>
+
+<h2>Method</h2>
+<ol>
+<li><strong>Autolyse:</strong> mix the flour with 320 g of the water until no dry flour remains. Cover and rest 30 to 60 minutes. This makes the dough easier to work.</li>
+<li><strong>Mix:</strong> add the starter and squeeze it into the dough with wet hands. Add the salt and the last 30 g of water and squeeze and fold until fully combined.</li>
+<li><strong>Stretch and folds:</strong> every 30 minutes, with a wet hand, lift one side of the dough, stretch it up and fold it over. Turn the bowl and repeat four times. Do three or four sets.</li>
+<li><strong>Bulk fermentation:</strong> leave covered at room temperature. It is done when the dough has grown by about 50 to 75%, looks domed and airy, with bubbles on the sides and surface, and jiggles when you shake the bowl. At about 24°C (75°F) this often takes 4 to 6 hours from adding the starter; cooler kitchens take longer. Watch the dough, not the clock.</li>
+<li><strong>Pre-shape:</strong> tip onto a lightly floured surface, fold into a loose round and rest 20 minutes.</li>
+<li><strong>Shape:</strong> form a tight round (boule) or oval (batard) by folding the edges into the center and rolling it to build surface tension. Place it seam-side up in a floured banneton or a bowl lined with a floured kitchen towel. Rice flour stops sticking best.</li>
+<li><strong>Cold proof:</strong> cover and refrigerate for 8 to 16 hours. This develops flavour and makes scoring easier.</li>
+<li><strong>Bake:</strong> heat the oven with a lidded Dutch oven inside to 250°C (480°F) for 45 minutes. Turn the dough onto parchment paper, score the top with a razor or sharp knife, and lower it into the hot pot. Bake <strong>20 minutes with the lid on</strong>, then reduce to 230°C (450°F) and bake <strong>20 to 25 minutes with the lid off</strong> until deep brown. The loaf should sound hollow when tapped underneath, or read about 96 to 99°C (205 to 210°F) inside.</li>
+<li><strong>Cool</strong> on a rack for at least an hour before slicing; the inside is still cooking.</li>
+</ol>
+
+<h2>Troubleshooting</h2>
+<ul>
+<li><strong>Dense, flat loaf:</strong> usually under-fermented. Let bulk fermentation go longer, and make sure the starter is active.</li>
+<li><strong>Loaf spreads and will not hold shape:</strong> over-fermented or not shaped tightly enough, or too much water for the flour.</li>
+<li><strong>Big holes under the crust, tight crumb below:</strong> often under-fermentation.</li>
+<li><strong>Too sour:</strong> use a younger starter and shorten the cold proof.</li>
+<li><strong>Pale crust:</strong> bake longer with the lid off.</li>
+</ul>
+<p>Use a hot oven safely: oven gloves, and lower the dough on its parchment paper rather than dropping it into the pot. For a cooked breakfast to go with it, see <a href="/how-cook-bacon-oven">how to cook bacon in the oven</a>.</p>
+===FAQ===
+Q: How long does sourdough take to make?
+A: About 24 hours from mixing to baking with an overnight cold proof, though most of that time is waiting.
+Q: How do I know my starter is ready?
+A: It has at least doubled since feeding, is bubbly and domed, and smells pleasantly tangy. A spoonful usually floats in water.
+Q: Why is my sourdough dense?
+A: Most often the dough was under-fermented or the starter was not active enough. Let bulk fermentation run longer.
+Q: Can I bake sourdough without a Dutch oven?
+A: Yes. Bake on a hot baking stone or tray and add steam with a tray of boiling water on the oven floor for the first 20 minutes.

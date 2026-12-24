@@ -1,0 +1,59 @@
+title: Tax Refund Status: How to Check Where's My Refund and Timing
+h1: How to Check Your Tax Refund Status and How Long Refunds Take
+desc: How to check your federal tax refund status with the IRS Where's My Refund tool, what the three status stages mean, typical timing, and common reasons for delays.
+category: finance
+excerpt: The IRS issues most e-filed refunds within 21 days. Here is how to check your status online or in the app, what each stage means, and what can slow a refund down.
+sources: IRS: Where's My Refund?|https://www.irs.gov/wheres-my-refund;; IRS: Tax season refund frequently asked questions|https://www.irs.gov/refunds/tax-season-refund-frequently-asked-questions;; IRS: IRS2Go app|https://www.irs.gov/newsroom/irs2goapp
+related: tax-brackets-2025-key-dates-holidays-full
+---
+<aside class="keyfacts"><h2>Beware of scams</h2><p>The IRS does not contact people by email, text or social media to ask for personal or financial information about a refund. Only use irs.gov or the official IRS2Go app to check your status.</p></aside>
+
+<h2>How to check your federal refund</h2>
+<ol>
+<li>Go to <a href="https://www.irs.gov/wheres-my-refund" rel="noopener">Where's My Refund?</a> on irs.gov, or open the official IRS2Go app.</li>
+<li>Enter your Social Security number or ITIN, your filing status, and the exact refund amount shown on your return.</li>
+<li>Check the status bar.</li>
+</ol>
+<p>You can usually check about 24 hours after e-filing a current-year return, around three or four days after e-filing a prior-year return, and about four weeks after mailing a paper return. The tool updates once a day, usually overnight, so checking more often will not show anything new.</p>
+
+<h2>What the three stages mean</h2>
+<ul>
+<li><strong>Return received:</strong> the IRS has your return and is processing it.</li>
+<li><strong>Refund approved:</strong> processing is complete and the IRS has confirmed the refund amount. A date for sending it is usually shown.</li>
+<li><strong>Refund sent:</strong> the money has been sent to your bank or a check has been mailed. Banks can take a few days to post a direct deposit.</li>
+</ul>
+
+<h2>How long refunds take</h2>
+<ul>
+<li><strong>E-filed with direct deposit:</strong> the IRS says most refunds are issued in less than 21 days.</li>
+<li><strong>Paper returns:</strong> often six weeks or more.</li>
+<li><strong>Returns claiming the Earned Income Tax Credit or Additional Child Tax Credit:</strong> by law the IRS cannot issue these refunds before mid-February, so early filers wait until then.</li>
+<li><strong>Amended returns (Form 1040-X):</strong> use the separate "Where's My Amended Return?" tool; processing can take up to 16 weeks or longer.</li>
+</ul>
+
+<h2>Common reasons a refund is delayed</h2>
+<ul>
+<li>Errors or missing information on the return, such as a wrong Social Security number or bank details.</li>
+<li>The return needs extra review, for example for identity verification. The IRS sends a letter explaining what to do.</li>
+<li>Claiming certain credits, as above.</li>
+<li>The refund has been reduced or taken to pay past-due federal or state debts, child support or student loans (a "refund offset"). You will get a notice explaining this.</li>
+<li>Filing a paper return, or mailing it close to the deadline when volumes are highest.</li>
+</ul>
+
+<h2>Should you call the IRS?</h2>
+<p>Only if Where's My Refund tells you to, or if it has been more than 21 days since e-filing (six weeks for paper returns) with no update. Have a copy of your return ready. If you receive a letter, follow its instructions, as it may ask you to verify your identity online.</p>
+
+<h2>State refunds</h2>
+<p>State refunds are handled separately by each state's tax department, which has its own "where's my refund" page.</p>
+
+<h2>Getting it faster next year</h2>
+<p>File electronically, choose direct deposit, double-check names, numbers and bank details, and file early in the season. Changing your withholding with a new W-4 can also mean a smaller refund but more money in each paycheck. Our page on <a href="/tax-brackets-2025-key-dates-holidays-full">2025 tax brackets</a> explains how your tax is calculated.</p>
+===FAQ===
+Q: How do I check my tax refund status?
+A: Use Where's My Refund on irs.gov or the IRS2Go app with your Social Security number, filing status and exact refund amount.
+Q: How long does a tax refund take?
+A: The IRS issues most e-filed refunds with direct deposit in under 21 days. Paper returns usually take six weeks or more.
+Q: Why does my refund say still processing?
+A: The return may need extra review, have an error, or include credits such as the EITC that delay refunds until mid-February. Check for an IRS letter.
+Q: Can I speed up my refund by calling the IRS?
+A: No. Phone staff see the same information as the online tool. Only call if the tool asks you to or the normal time has passed.
