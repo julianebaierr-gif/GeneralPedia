@@ -65,6 +65,9 @@ related: 323-area-code-location-cities-served-lookup, 2026-winter-olympics-locat
 <li>Ride-hailing apps are widely used; driving gives flexibility but expect to pay for parking at many attractions.</li>
 </ul>
 
+<h2>Day trips and nearby escapes</h2>
+<p>If you have an extra day, drive up the coast to Malibu and Santa Barbara for beaches, wineries and Spanish-style architecture, or head inland to Palm Springs for desert scenery and mid-century design. Joshua Tree National Park, about two and a half hours east, is famous for its rock formations and night skies. Catalina Island, reached by ferry from Long Beach or San Pedro, offers snorkeling, hiking and a car-free harbor town.</p>
+
 <h2>Where to stay</h2>
 <ul>
 <li><strong>Santa Monica:</strong> beach, walkable streets and the Metro E Line to downtown; usually more expensive.</li>

@@ -1,6 +1,6 @@
 title: Giardia in Dogs: Symptoms, Treatment and Stopping Reinfection
 h1: Giardia in Dogs: Symptoms, Treatment and How to Stop Reinfection
-desc: Giardia in dogs explained: how dogs catch it, diarrhea and other symptoms, how vets test and treat it, cleaning to prevent reinfection, and whether people can catch it.
+desc: Giardia in dogs explained: how dogs catch it, symptoms, how vets test and treat it, a cleaning plan to stop reinfection, and whether people can catch it.
 category: lifestyle
 icon: paw
 excerpt: Giardia is a tiny intestinal parasite that commonly causes diarrhea in dogs, especially puppies. It is treatable, but cysts in the environment cause reinfection, so cleaning matters as much as medicine.
@@ -71,6 +71,8 @@ related: can-dogs-eat-bananas-safety-benefits-serving, dog-years-to-human-essent
 
 <h2>Protecting other pets and family</h2>
 <p>Other dogs in the household can pick up cysts from shared yards, bowls and grooming. Cats can also carry giardia, though they usually have different strains. Keep the infected dog's area clean, wash bowls separately, and ask your vet whether other pets should be tested. Children should wash their hands after playing with the dog and should not handle feces.</p>
+
+<p>For more on keeping your dog healthy, see our guides to <a href="/dog-years-to-human-essential-advice-methods">your dog's age in human years</a> and <a href="/can-dogs-eat-bananas-safety-benefits-serving">whether dogs can eat bananas</a>.</p>
 ===FAQ===
 Q: How do dogs get giardia?
 A: By swallowing cysts from contaminated water, soil, surfaces or feces, often from puddles, ponds or kennels.

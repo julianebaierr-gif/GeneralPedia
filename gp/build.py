@@ -198,7 +198,7 @@ def page(path, title, desc, content, *, og_type="website", image=None, schema=No
 def thumb(a, cls="thumb", lazy=True):
     lz = 'loading="lazy" ' if lazy else 'fetchpriority="high" '
     return (f'<a class="{cls}" href="/{a["slug"]}" tabindex="-1" aria-hidden="true"><img src="/img/{a["slug"]}-thumb.webp" '
-            f'width="640" height="360" alt="" {lz}decoding="async"></a>')
+            f'width="640" height="360" alt="{esc(photo_alt(a["slug"], 0, a["h1"]))}" {lz}decoding="async"></a>')
 
 
 def card(a, small=False):
@@ -223,7 +223,7 @@ def post_row(a):
 def sidebar(arts, current=None, toc_html=""):
     latest = sorted(arts, key=lambda x: (x["updated"], x["published"]), reverse=True)
     recent = [x for x in latest if x["slug"] != current][:5]
-    rec = "".join(f'<li><a class="mini" href="/{x["slug"]}"><img src="/img/{x["slug"]}-thumb.webp" width="96" height="54" alt="" loading="lazy" decoding="async"><span>{esc(x["h1"])}</span></a></li>' for x in recent)
+    rec = "".join(f'<li><a class="mini" href="/{x["slug"]}"><img src="/img/{x["slug"]}-thumb.webp" width="96" height="54" alt="{esc(photo_alt(x["slug"], 0, x["h1"]))}" loading="lazy" decoding="async"><span>{esc(x["h1"])}</span></a></li>' for x in recent)
     cats = "".join(f'<li><a href="/category/{c}">{esc(CATS[c][0])}</a><span>{sum(1 for x in arts if x["category"] == c)}</span></li>' for c in CAT_ORDER)
     return f"""<aside class="sidebar">
   {toc_html}
@@ -419,7 +419,7 @@ def build_home(arts):
     latest = sorted(arts, key=lambda x: (x["updated"], x["published"]), reverse=True)
     top = latest[0]
     cname, color, _ = CATS[top["category"]]
-    hero = (f'<article class="hero-post"><a class="hero-img" href="/{top["slug"]}" tabindex="-1" aria-hidden="true"><img src="/img/{top["slug"]}.webp" width="1200" height="675" alt="" fetchpriority="high" decoding="async"></a>'
+    hero = (f'<article class="hero-post"><a class="hero-img" href="/{top["slug"]}" tabindex="-1" aria-hidden="true"><img src="/img/{top["slug"]}.webp" width="1200" height="675" alt="{esc(photo_alt(top["slug"], 0, top["h1"]))}" fetchpriority="high" decoding="async"></a>'
             f'<div class="hero-body"><a class="card-cat" href="/category/{top["category"]}" style="--c:{color}">{esc(cname)}</a>'
             f'<h2><a href="/{top["slug"]}">{esc(top["h1"])}</a></h2><p>{esc(top["excerpt"])}</p>'
             f'<div class="card-meta">By {NAME} team · {fmt_date(top["updated"])} · {top["minutes"]} min read</div></div></article>')

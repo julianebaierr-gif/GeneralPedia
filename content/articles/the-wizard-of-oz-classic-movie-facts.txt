@@ -1,6 +1,6 @@
 title: The Wizard of Oz (1939): Story, Cast and Behind-the-Scenes Facts
 h1: The Wizard of Oz (1939): Story, Cast and Behind-the-Scenes Facts
-desc: The 1939 Wizard of Oz explained: the story, cast and songs, how it differs from L. Frank Baum's book, the switch to Technicolor, the ruby slippers and its lasting legacy.
+desc: The 1939 Wizard of Oz explained: story, cast and songs, its Oscars, how it differs from Baum's book, Technicolor, the ruby slippers and its legacy.
 category: culture
 icon: star
 excerpt: MGM's The Wizard of Oz, starring Judy Garland, came out in 1939 and became one of the most watched films ever. Here are the essentials: story, cast, songs, the book behind it and famous facts from the production.
@@ -74,6 +74,8 @@ related: twilight-movies-in-order, oliver-platt-movies-tv-shows
 <li><em>Oz the Great and Powerful</em> (2013), a prequel about the Wizard.</li>
 <li><em>Wicked</em> (2024) and <em>Wicked: For Good</em> (2025), based on the stage musical telling the witches' side of the story.</li>
 </ul>
+
+<p>If you enjoy classic and much-loved films, see our guides to <a href="/twilight-movies-in-order">watching the Twilight movies in order</a> and the <a href="/high-school-musical-cast">High School Musical cast</a>.</p>
 ===FAQ===
 Q: When did The Wizard of Oz come out?
 A: In 1939, released by MGM.

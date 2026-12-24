@@ -1,6 +1,6 @@
 title: Right Triangle Calculator: Find Any Side, Angles and Area
 h1: Right Triangle Calculator: Find a Missing Side, Angles and Area
-desc: Free right triangle calculator: enter two sides to find the third, both angles, area and perimeter. Includes the Pythagorean theorem, worked examples and SOH CAH TOA.
+desc: Free right triangle calculator: enter two sides to find the third side, both angles, area and perimeter, plus the Pythagorean theorem and worked examples.
 category: tools
 icon: calculator
 tool: right-triangle

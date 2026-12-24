@@ -1,6 +1,6 @@
-title: 2025 Tax Brackets: Federal Income Tax Rates and Standard Deduction
+title: 2025 and 2026 Tax Brackets: Rates and Standard Deduction
 h1: 2025 Federal Tax Brackets, Standard Deduction and How the Rates Work
-desc: The 2025 federal income tax brackets for single filers and married couples, the 2025 standard deduction, how marginal rates work, and key dates for filing.
+desc: The 2025 and 2026 federal income tax brackets for every filing status, the standard deduction, how marginal rates work, a worked example and key filing dates.
 category: finance
 icon: receipt
 excerpt: The US has seven federal income tax rates, from 10% to 37%. Here are the 2025 brackets used for returns filed in 2026, the standard deduction, and a simple example of how marginal rates are applied.

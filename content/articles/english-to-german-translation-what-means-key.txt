@@ -1,6 +1,6 @@
 title: English to German Translation: Tools, Tips and Common Mistakes
 h1: English to German Translation: Tools, Tips and Common Mistakes
-desc: How to translate English to German well: which free tools to use, du vs Sie, capitalized nouns, word order, false friends, and when you need a professional translator.
+desc: How to translate English to German well: the best free tools, du vs Sie, cases and word order, false friends, dates and numbers, and when to hire a translator.
 category: how-to
 icon: lang
 excerpt: Machine translation gets you most of the way for everyday English to German, but German has rules that trip tools up. Here is how to get better results and avoid the classic mistakes.

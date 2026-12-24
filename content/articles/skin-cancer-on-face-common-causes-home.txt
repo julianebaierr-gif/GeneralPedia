@@ -1,4 +1,4 @@
-title: Skin Cancer on the Face: Early Signs, Types and When to Get Checked
+title: Skin Cancer on the Face: Early Signs, Types and Checks
 h1: Skin Cancer on the Face: Early Signs, Types and When to Get It Checked
 desc: What skin cancer on the face can look like, the main types (basal cell, squamous cell, melanoma), who is at risk, treatment, and sun protection.
 category: health
@@ -98,6 +98,8 @@ related: wisdom-teeth-removal
 
 <h2>Recovery after treatment on the face</h2>
 <p>Most facial skin cancers are removed with a small operation under local anesthetic, often as a day procedure. For basal and squamous cell cancers in sensitive areas such as the nose, eyelids and lips, many dermatologists use Mohs surgery, which removes the cancer layer by layer and checks each layer under a microscope during the procedure. This keeps as much healthy skin as possible while giving very high cure rates. Afterwards, the wound may be closed with stitches, a skin flap or a graft, and scars on the face often fade well over 12 to 18 months. Keep the area clean, follow your wound care instructions, and protect the scar from the sun, which can darken it. Once you have had one skin cancer, you are more likely to develop another, so regular skin checks are usually recommended.</p>
+
+<p>Other health guides on GeneralPedia include <a href="/sinus-infection-symptoms-main-causes-diagnosis-recovery">sinus infection symptoms</a> and <a href="/thrush-in-mouth-common-causes-home-remedies">oral thrush</a>, each with links to official health sources.</p>
 ===FAQ===
 Q: What does skin cancer on the face look like at first?
 A: It can be a shiny pink or pearly bump, a scaly red patch, a sore that will not heal, or a new or changing mole. Anything new or changing that lasts more than a few weeks should be checked.

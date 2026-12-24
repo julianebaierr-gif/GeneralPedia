@@ -85,6 +85,8 @@ related: how-to-clean-a-dishwasher, air-conditioning-installation-what-means-key
 <p>A blocked vent makes the dryer run longer to remove the same moisture, which uses more electricity or gas and puts extra wear on the heating element, thermostat and drum bearings. After a thorough cleaning, many people notice loads drying noticeably faster. Other ways to cut dryer energy use include using the high-speed spin on your washer, drying similar fabrics together, using a moisture-sensing setting rather than a timed cycle, and drying loads one after another while the drum is still warm.</p>
 <h2>Gas dryer safety</h2>
 <p>Gas dryers produce carbon monoxide, which a blocked vent can push back into the home. Make sure you have working carbon monoxide alarms near sleeping areas and on each level of the home. If you smell gas, leave the house, do not use light switches or phones inside, and call your gas company or 911 from outside.</p>
+
+<p>For other home maintenance jobs, see our guides to <a href="/how-to-clean-a-dishwasher">cleaning a dishwasher</a> and <a href="/air-conditioning-installation-what-means-key-facts">air conditioning installation</a>.</p>
 ===FAQ===
 Q: How often should a dryer vent be cleaned?
 A: Clean the lint screen every load and the vent duct at least once a year, or more often if you dry a lot of laundry or notice warning signs.
