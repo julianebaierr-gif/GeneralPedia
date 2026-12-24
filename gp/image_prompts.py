@@ -120,7 +120,6 @@ P = {
         ("Teenagers rehearsing a dance number on a school stage, motion, seen from behind, faces not visible", "Students rehearsing a dance on stage"),
     ],
     "honda-civic-sport": [
-        ("A sporty compact sedan parked on a city street at dusk, generic design, no badges", "Compact sport sedan on a city street at dusk"),
         ("A compact hatchback with its rear hatch open showing cargo space, urban parking spot", "Compact hatchback with the hatch open"),
         ("The steering wheel and paddle shifters of a compact car interior, close-up", "Compact car steering wheel and controls"),
     ],
