@@ -237,7 +237,37 @@ def sidebar(arts, current=None, toc_html=""):
 FIG_RE = re.compile(r"<!--FIG\s+(\w+)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*-->", re.S)
 
 
+def render_photos(a, body):
+    slots = [(1, "a"), (2, "b")]
+    figs = []
+    for idx, slot in slots:
+        src = photo_path(a["slug"], slot)
+        if src:
+            name = f"{a['slug']}-{slot}.webp"
+            dst = os.path.join(OUT, "img", name)
+            if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src):
+                shutil.copy(src, dst)
+            figs.append(f'<figure class="fig photo"><img src="/img/{name}" width="1200" height="675" loading="lazy" decoding="async" '
+                        f'alt="{esc(photo_alt(a["slug"], idx, a["h1"]))}"></figure>')
+    n = [0]
+
+    def rep(m):
+        n[0] += 1
+        return figs[n[0] - 1] if n[0] <= len(figs) else ""
+    body = FIG_RE.sub(rep, body)
+    rest = figs[n[0]:] if n[0] < len(figs) else []
+    if rest:
+        heads = [m.start() for m in re.finditer(r"\n<h2>", body)]
+        for k, fig in enumerate(rest):
+            pos = heads[min(len(heads) - 1, 1 + k * 2)] if heads else len(body)
+            body = body[:pos] + "\n" + fig + body[pos:]
+            heads = [m.start() for m in re.finditer(r"\n<h2>", body)]
+    return body
+
+
 def render_figures(a, body):
+    if photo_path(a["slug"], "a") or photo_path(a["slug"], "b"):
+        return render_photos(a, body)
     import images
     color = CATS[a["category"]][1]
     n = [0]
@@ -259,12 +289,36 @@ def render_figures(a, body):
     return FIG_RE.sub(rep, body)
 
 
+def photo_path(slug, slot):
+    p = os.path.join(ROOT, "gp", "photos", f"{slug}-{slot}.webp")
+    return p if os.path.exists(p) else None
+
+
+def photo_alt(slug, idx, default=""):
+    import image_prompts
+    try:
+        return image_prompts.P[slug][idx][1]
+    except (KeyError, IndexError):
+        return default
+
+
 def ensure_featured(a):
     import images
+    from PIL import Image
     cname, color, _ = CATS[a["category"]]
-    icon = a["icon"] or images.CAT_ICON[a["category"]]
     p = os.path.join(OUT, "img", f"{a['slug']}.webp")
     stamp = os.path.join(ROOT, ".cache", a["slug"] + ".sig")
+    photo = photo_path(a["slug"], "cover")
+    if photo:
+        sig = "photo|" + str(os.path.getmtime(photo))
+        if not (os.path.exists(p) and os.path.exists(stamp) and open(stamp, encoding="utf-8").read() == sig):
+            im = Image.open(photo).convert("RGB")
+            shutil.copy(photo, p)
+            im.resize((640, 360), Image.LANCZOS).save(os.path.join(OUT, "img", f"{a['slug']}-thumb.webp"), "WEBP", quality=78, method=6)
+            im.crop((0, 22, 1200, 652)).save(os.path.join(OUT, "og", f"{a['slug']}.png"), optimize=True)
+            open(stamp, "w", encoding="utf-8").write(sig)
+        return
+    icon = a["icon"] or images.CAT_ICON[a["category"]]
     sig = "|".join((a["h1"], cname, color, icon, getattr(images, "VERSION", "1")))
     if not (os.path.exists(p) and os.path.exists(stamp) and open(stamp, encoding="utf-8").read() == sig):
         images.featured(p, os.path.join(OUT, "og", f"{a['slug']}.png"), os.path.join(OUT, "img", f"{a['slug']}-thumb.webp"),
@@ -330,7 +384,7 @@ def build_article(a, arts_by_slug, all_arts):
     <a class="card-cat" href="/category/{a["category"]}" style="--c:{color}">{esc(cname)}</a>
     <h1>{esc(a["h1"])}</h1>
     <div class="byline"><span class="avatar" aria-hidden="true">G</span><span>By <a href="/about">{NAME} team</a></span><span>Published <time datetime="{published}">{fmt_date(published)}</time></span><span>Updated <time datetime="{updated}">{fmt_date(updated)}</time></span><span>{a["minutes"]} min read</span></div>
-    <figure class="featured"><img src="/img/{a["slug"]}.webp" width="1200" height="675" alt="{esc(a["h1"])}" fetchpriority="high" decoding="async"></figure>
+    <figure class="featured"><img src="/img/{a["slug"]}.webp" width="1200" height="675" alt="{esc(photo_alt(a["slug"], 0, a["h1"]) if photo_path(a["slug"], "cover") else a["h1"])}" fetchpriority="high" decoding="async"></figure>
     <p class="dek">{esc(a["excerpt"])}</p>
     {notice}
     <div class="prose">{body}</div>
