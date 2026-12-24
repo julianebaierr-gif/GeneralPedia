@@ -2,10 +2,13 @@ title: 2025 Toyota Camry: Hybrid Powertrain, Trims and Fuel Economy
 h1: 2025 Toyota Camry: Hybrid-Only Powertrain, Trims and Fuel Economy
 desc: The 2025 Toyota Camry overview: the new hybrid-only powertrain, front- or all-wheel drive, the LE, SE, XLE and XSE trims, fuel economy and what changed.
 category: automotive
+icon: car
 excerpt: The 2025 Camry started a new generation and is sold only as a hybrid in the US. Here is what changed, how the trims differ, and what to check when buying new or used.
 sources: Toyota: Camry|https://www.toyota.com/camry/;; fueleconomy.gov: Compare cars|https://www.fueleconomy.gov/;; NHTSA: Ratings and recalls|https://www.nhtsa.gov/ratings
 related: honda-civic-sport, used-cars-for-sale-real-specs-performance
 ---
+<p>For decades the Toyota Camry has been one of the best-selling cars in America, known for being comfortable, sensible and long-lasting. The 2025 model is the biggest change in years: it is now sold only as a hybrid, and every trim can have all-wheel drive. This guide explains the powertrain, the four trims and what each one adds, the official fuel economy figures, launch prices, how it compares with rivals, and what to check if you are buying one.</p>
+
 <h2>What changed for 2025</h2>
 <p>The 2025 model year brought the ninth-generation Camry. The biggest change is under the hood: in the US every Camry is now a <strong>hybrid</strong>. The previous non-hybrid four-cylinder and V6 engines were dropped. Styling inside and out was updated, with a larger touchscreen available, and <strong>all-wheel drive</strong> became available on every trim.</p>
 
@@ -26,18 +29,52 @@ related: honda-civic-sport, used-cars-for-sale-real-specs-performance
 </tbody></table>
 <p>All trims include Toyota Safety Sense driver-assistance features such as automatic emergency braking and lane-keeping assistance. Equipment and options vary by year and market, so check the current build-and-price tool.</p>
 
+<h2>Launch prices</h2>
+<p>At launch, Toyota priced the 2025 Camry from about $29,495 for the LE, $31,795 for the SE, $34,495 for the XLE and $35,695 for the XSE, including the $1,095 destination charge. All-wheel drive added about $1,525 on any trim. Prices change during the model year and dealers may add options or markups, so compare current quotes.</p>
+<table><thead><tr><th>Trim</th><th>Main extras</th></tr></thead><tbody>
+<tr><td>LE</td><td>8-inch touchscreen, wireless Apple CarPlay and Android Auto, full Toyota Safety Sense 3.0, 16-inch wheels for the best economy</td></tr>
+<tr><td>SE</td><td>Sport-tuned suspension, sportier bumpers and wheels, sport seats</td></tr>
+<tr><td>XLE</td><td>12.3-inch touchscreen and digital gauges, leather-trimmed heated seats, blind-spot monitoring and more comfort features</td></tr>
+<tr><td>XSE</td><td>Sport styling and suspension with the XLE's premium features; options such as a head-up display and premium audio</td></tr>
+</tbody></table>
+<p>Many reviewers single out the XLE as the best value, because it brings the larger screen and comfort features without the XSE's extra cost.</p>
+
 <h2>Fuel economy</h2>
-<p>EPA ratings depend on trim and drivetrain. The front-wheel-drive LE is the most efficient, rated at around 51 mpg combined, while other trims are rated in the high 40s mpg combined. Look up the exact version on fueleconomy.gov, which also lets you compare it with rivals such as the Honda Accord Hybrid and Hyundai Sonata Hybrid.</p>
+<p>EPA ratings depend on trim and drivetrain. The front-wheel-drive LE is the most efficient at about 53 mpg city, 50 highway and 51 combined, while the SE, XLE and XSE are rated around 44 to 47 mpg combined depending on drive. Look up the exact version on fueleconomy.gov, which also lets you compare it with rivals such as the Honda Accord Hybrid and Hyundai Sonata Hybrid.</p>
+
+<!--FIG bars | 2025 Camry combined fuel economy (EPA estimates) | LE front-wheel drive=51;LE all-wheel drive=50;SE, XLE, XSE front-wheel drive=47;SE and XLE all-wheel drive=46;XSE all-wheel drive=44| | mpg | Estimates at launch. Check fueleconomy.gov for the exact version.-->
+<p>What does that mean in money? Driving 12,000 miles a year with gas at $3.50 a gallon, a car averaging 51 mpg uses about 235 gallons, costing around $820. A non-hybrid mid-size sedan averaging 32 mpg would use about 375 gallons, or about $1,310. The saving of roughly $490 a year grows if you drive more or fuel prices rise.</p>
 
 <h2>Practical points</h2>
 <ul>
-<li>The hybrid battery sits under the rear seat, so trunk space is not reduced compared with earlier gas models.</li>
+<li>The hybrid battery sits under the rear seat. Trunk space is about 15.1 cubic feet, a little smaller than some rivals, but the rear seats fold to take longer items.</li>
 <li>Toyota hybrids have a strong reliability record, and the hybrid components carry a longer warranty than the basic warranty in the US. Check the current warranty booklet for the terms.</li>
 <li>Insurance and servicing costs are broadly similar to other mid-size sedans.</li>
 </ul>
 
+<h2>How it compares with rivals</h2>
+<!--FIG compare | Camry Hybrid vs Honda Accord Hybrid | 2025 Toyota Camry=Hybrid on every trim,All-wheel drive available on every trim,Up to about 51 mpg combined (LE),About 225 to 232 hp,Smaller trunk at about 15.1 cu ft;Honda Accord Hybrid=Hybrid on most trims, base trims use a turbo gas engine,Front-wheel drive only,Mid-40s mpg combined on most hybrid trims,About 204 hp,Larger trunk | Two of the most popular mid-size sedans. Test-drive both if you can.-->
+<p>Other rivals include the Hyundai Sonata Hybrid and Kia K5. If you mainly want hybrid economy but need more space, look at hybrid SUVs such as the Toyota RAV4 Hybrid or the <a href="/honda-crv-2026-price-specs-features-trim">Honda CR-V Hybrid</a>.</p>
+
+<h2>Driving impressions</h2>
+<p>Reviewers generally describe the new Camry as quiet, comfortable and easy to drive, with quicker acceleration than older four-cylinder Camrys thanks to the electric motors. The engine can sound busy when you accelerate hard, and it is not as engaging as a sports sedan, but for daily commuting and long highway trips it is a calm, efficient car. The SE and XSE feel a little firmer and sharper on twisty roads.</p>
+
 <h2>Buying used</h2>
 <p>For a used 2025 Camry, check the vehicle history report, confirm any open recalls with the VIN on NHTSA's recall lookup, and get a pre-purchase inspection. Our guide to <a href="/used-cars-for-sale-real-specs-performance">buying a used car</a> covers the checklist. If you prefer a smaller car, compare it with the <a href="/honda-civic-sport">Honda Civic Sport</a>.</p>
+
+<h2>Ownership costs and reliability</h2>
+<p>Toyota's hybrid system has been used in millions of vehicles since the first Prius, and hybrid Camrys have a strong reputation for long life. Regenerative braking means brake pads often last longer than on conventional cars. Hybrid batteries are covered by a separate, longer warranty than the basic warranty in the US, and Toyota includes a period of complimentary scheduled maintenance on new cars. Check the current warranty and maintenance booklet for exact terms.</p>
+
+<h2>Safety and driver-assistance features</h2>
+<p>Every 2025 Camry comes with Toyota Safety Sense 3.0. The main features are:</p>
+<ul>
+<li>Pre-collision system with pedestrian and cyclist detection, which can brake automatically.</li>
+<li>Full-speed dynamic radar cruise control that keeps a set distance from the car ahead.</li>
+<li>Lane departure alert with steering assist, and lane tracing assist that helps keep the car centered.</li>
+<li>Automatic high beams and road sign recognition.</li>
+<li>Proactive driving assist, which gently brakes and steers in some situations, such as approaching a slower car or a curve.</li>
+</ul>
+<p>Higher trims add features such as blind-spot monitoring with rear cross-traffic alert and a panoramic camera on some packages. These systems assist the driver but do not drive the car, so stay attentive at all times.</p>
 ===FAQ===
 Q: Is the 2025 Toyota Camry only a hybrid?
 A: Yes, in the US every 2025 Camry uses a 2.5-liter hybrid powertrain. The non-hybrid four-cylinder and V6 were discontinued.
@@ -47,3 +84,7 @@ Q: What mpg does the 2025 Camry get?
 A: The front-wheel-drive LE is rated around 51 mpg combined; other trims are in the high 40s. Check fueleconomy.gov for the exact version.
 Q: Do you need to plug in the Camry hybrid?
 A: No. It is a self-charging hybrid that recharges its battery from the engine and braking.
+Q: How much does a 2025 Toyota Camry cost?
+A: At launch, prices started at about $29,495 for the LE including destination, rising to about $35,695 for the XSE, with all-wheel drive about $1,525 extra.
+Q: Which 2025 Camry trim is best?
+A: The LE is best for fuel economy and price. Many reviewers pick the XLE as the best value for its larger screen and comfort features.

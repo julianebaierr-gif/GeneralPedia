@@ -2,10 +2,13 @@ title: 2025 Tax Brackets: Federal Income Tax Rates and Standard Deduction
 h1: 2025 Federal Tax Brackets, Standard Deduction and How the Rates Work
 desc: The 2025 federal income tax brackets for single filers and married couples, the 2025 standard deduction, how marginal rates work, and key dates for filing.
 category: finance
+icon: receipt
 excerpt: The US has seven federal income tax rates, from 10% to 37%. Here are the 2025 brackets used for returns filed in 2026, the standard deduction, and a simple example of how marginal rates are applied.
 sources: IRS: Federal income tax rates and brackets|https://www.irs.gov/filing/federal-income-tax-rates-and-brackets;; IRS: Inflation adjustments for tax year 2025|https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025;; IRS: One, Big, Beautiful Bill provisions|https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions
 related: tax-refund-status-rules-limits-rates-strategy, roth-ira-calculator-how-works-formula-quick
 ---
+<p>Federal income tax brackets decide how much of each dollar of your taxable income goes to the IRS. The rates themselves (10% to 37%) have stayed the same for several years, but the income ranges move every year with inflation, and the 2025 standard deduction was changed by a new law partway through the year. Below are the official 2025 figures for every filing status, a worked example, the 2026 figures for planning ahead, and the key deadlines.</p>
+
 <p>These figures apply to income earned in tax year 2025, reported on returns filed in 2026. Brackets are adjusted for inflation every year, so check the IRS page for other years.</p>
 
 <h2>2025 tax brackets: single filers</h2>
@@ -29,7 +32,21 @@ related: tax-refund-status-rules-limits-rates-strategy, roth-ira-calculator-how-
 <tr><td>35%</td><td>$501,051 to $751,600</td></tr>
 <tr><td>37%</td><td>Over $751,600</td></tr>
 </tbody></table>
-<p>Head of household and married filing separately have their own thresholds, listed on the IRS website.</p>
+<h2>2025 tax brackets: head of household</h2>
+
+<table><thead><tr><th>Rate</th><th>Taxable income</th></tr></thead><tbody>
+<tr><td>10%</td><td>$0 to $17,000</td></tr>
+<tr><td>12%</td><td>$17,001 to $64,850</td></tr>
+<tr><td>22%</td><td>$64,851 to $103,350</td></tr>
+<tr><td>24%</td><td>$103,351 to $197,300</td></tr>
+<tr><td>32%</td><td>$197,301 to $250,500</td></tr>
+<tr><td>35%</td><td>$250,501 to $626,350</td></tr>
+<tr><td>37%</td><td>Over $626,350</td></tr>
+</tbody></table>
+<p><strong>Married filing separately</strong> uses the same thresholds as single filers up to the 32% bracket; the 35% bracket runs from $250,526 to $375,800, and the 37% rate applies above $375,800.</p>
+
+<h3>Which filing status should you use?</h3>
+<p>Your filing status is based on your situation on December 31. Married couples usually pay less filing jointly than separately. Head of household is for unmarried people who paid more than half the cost of keeping up a home for a qualifying person, such as a child, and it has wider brackets and a bigger standard deduction than single status. A qualifying surviving spouse with a dependent child can use the joint brackets for two years after the year of a spouse's death.</p>
 
 <h2>2025 standard deduction</h2>
 <p>The standard deduction is subtracted from your income before the brackets are applied, unless you itemize. The One Big Beautiful Bill Act, signed in July 2025, raised the 2025 amounts to:</p>
@@ -39,6 +56,11 @@ related: tax-refund-status-rules-limits-rates-strategy, roth-ira-calculator-how-
 <li><strong>$23,625</strong> for heads of household</li>
 </ul>
 <p>People aged 65 or older, or blind, get an additional standard deduction, and the same law added a separate deduction for older taxpayers for 2025 to 2028. Check the IRS for the details that apply to you.</p>
+
+<!--FIG bars | 2025 standard deduction by filing status | Single=15750;Married filing separately=15750;Head of household=23625;Married filing jointly=31500| | $ | Amounts after the July 2025 tax law. Extra amounts apply if you are 65 or older or blind.-->
+
+<h3>Extra deductions for people 65 and older</h3>
+<p>For 2025, taxpayers who are 65 or older (or blind) add an extra standard deduction of $2,000 if single or head of household, or $1,600 per qualifying spouse if married. Separately, the 2025 law created a temporary deduction of up to $6,000 per person aged 65 or over for tax years 2025 to 2028, which phases out at higher incomes (starting at modified adjusted gross income of $75,000 for single filers and $150,000 for joint filers). It can be claimed whether or not you itemize.</p>
 
 <h2>How marginal rates work</h2>
 <p>A common misunderstanding is that moving into a higher bracket means all your income is taxed at the higher rate. It is not. Each rate applies only to the slice of income inside that bracket.</p>
@@ -50,6 +72,21 @@ related: tax-refund-status-rules-limits-rates-strategy, roth-ira-calculator-how-
 </ul>
 <p>Total tax before credits: about <strong>$8,114</strong>, an effective rate of roughly 13.5%, even though the top rate reached is 22%. Tax credits, such as the child tax credit, are then subtracted from this amount.</p>
 
+<!--FIG steps | Estimating your federal income tax | Add up your income for the year (wages, self-employment, interest and so on);Subtract adjustments such as some retirement contributions to get adjusted gross income;Subtract the standard deduction or your itemized deductions to get taxable income;Apply each bracket rate to the slice of income inside that bracket;Subtract tax credits such as the child tax credit to find your tax;Compare with tax already withheld to see if you get a refund or owe | The same steps the tax form follows, in plain order.-->
+
+<h2>Looking ahead: 2026 tax brackets</h2>
+<p>For income earned in 2026 (returns filed in 2027), the IRS announced inflation-adjusted figures in October 2025. The standard deduction rises to <strong>$16,100</strong> for single filers, <strong>$32,200</strong> for married couples filing jointly and <strong>$24,150</strong> for heads of household.</p>
+<table><thead><tr><th>Rate</th><th>Single (2026)</th><th>Married filing jointly (2026)</th></tr></thead><tbody>
+<tr><td>10%</td><td>Up to $12,400</td><td>Up to $24,800</td></tr>
+<tr><td>12%</td><td>$12,401 to $50,400</td><td>$24,801 to $100,800</td></tr>
+<tr><td>22%</td><td>$50,401 to $105,700</td><td>$100,801 to $211,400</td></tr>
+<tr><td>24%</td><td>$105,701 to $201,775</td><td>$211,401 to $403,550</td></tr>
+<tr><td>32%</td><td>$201,776 to $256,225</td><td>$403,551 to $512,450</td></tr>
+<tr><td>35%</td><td>$256,226 to $640,600</td><td>$512,451 to $768,700</td></tr>
+<tr><td>37%</td><td>Over $640,600</td><td>Over $768,700</td></tr>
+</tbody></table>
+<p>Check the IRS inflation adjustments page before relying on these for planning, as later legislation can change them.</p>
+
 <h2>Key dates</h2>
 <ul>
 <li><strong>April 15, 2026</strong>: usual deadline to file a 2025 return and pay any tax owed. An extension moves the filing deadline to October 15, 2026, but not the payment deadline.</li>
@@ -57,8 +94,25 @@ related: tax-refund-status-rules-limits-rates-strategy, roth-ira-calculator-how-
 <li>Deadlines can move when they fall on a weekend or holiday, or for people in federally declared disaster areas.</li>
 </ul>
 
+<h2>Bracket mistakes to avoid</h2>
+<ul>
+<li><strong>Using gross pay instead of taxable income.</strong> Brackets apply after deductions, so your taxable income is usually well below your salary.</li>
+<li><strong>Turning down a raise to "stay in a lower bracket."</strong> Because only the extra income is taxed at the higher rate, a raise always leaves you with more money after federal income tax.</li>
+<li><strong>Mixing up tax years.</strong> The 2025 brackets are for income earned in 2025, filed in early 2026. The 2026 brackets are for this year's income, filed in 2027.</li>
+<li><strong>Forgetting other taxes.</strong> Social Security and Medicare (FICA) taxes, self-employment tax and state taxes are separate from these brackets.</li>
+</ul>
+
 <h2>State income tax</h2>
 <p>Most states also tax income, with their own brackets or a flat rate, and a few have no state income tax. Check your state's revenue department. Once you have filed, our guide to <a href="/tax-refund-status-rules-limits-rates-strategy">checking your tax refund status</a> explains what happens next.</p>
+
+<h2>Ways to lower your taxable income</h2>
+<ul>
+<li><strong>Retirement contributions:</strong> money paid into a traditional 401(k) or, for many people, a traditional IRA reduces taxable income. Roth contributions do not reduce it now but grow tax-free; see our <a href="/roth-ira-calculator-how-works-formula-quick">Roth IRA calculator</a>.</li>
+<li><strong>Health savings account (HSA):</strong> if you have a high-deductible health plan, HSA contributions are deductible.</li>
+<li><strong>Itemizing:</strong> if your mortgage interest, state and local taxes (subject to a cap), charitable gifts and large medical bills add up to more than the standard deduction, itemizing can lower your tax.</li>
+<li><strong>Credits:</strong> credits such as the child tax credit, the earned income tax credit and education credits reduce your tax dollar for dollar, which is worth more than a deduction of the same size.</li>
+</ul>
+<p>Tax rules have many conditions. IRS Publication 17 and the free IRS Interactive Tax Assistant are good places to check details, and a tax professional can help with complex situations.</p>
 ===FAQ===
 Q: What are the 2025 federal tax brackets?
 A: Seven rates: 10%, 12%, 22%, 24%, 32%, 35% and 37%. For single filers the 37% rate starts above $626,350 of taxable income; for married couples filing jointly, above $751,600.
@@ -68,3 +122,7 @@ Q: Does a raise push all my income into a higher bracket?
 A: No. Only the part of your income above each threshold is taxed at the higher rate.
 Q: When is the deadline to file a 2025 tax return?
 A: Usually April 15, 2026. An extension gives until October 15, 2026 to file, but any tax owed is still due in April.
+Q: What are the 2026 tax brackets?
+A: The rates stay at 10% to 37%. For single filers the 10% bracket covers up to $12,400 and the 37% rate starts above $640,600; for joint filers the 37% rate starts above $768,700.
+Q: What is the 2026 standard deduction?
+A: $16,100 for single filers, $32,200 for married couples filing jointly and $24,150 for heads of household, based on the IRS inflation adjustments announced in October 2025.

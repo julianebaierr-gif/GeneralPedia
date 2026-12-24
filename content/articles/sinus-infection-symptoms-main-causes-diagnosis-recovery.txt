@@ -2,6 +2,7 @@ title: Sinus Infection Symptoms: How Long It Lasts and What Helps
 h1: Sinus Infection Symptoms, How Long It Lasts and What Helps
 desc: Sinus infection symptoms, how long sinusitis usually lasts, home treatments that ease it, when antibiotics are needed, and warning signs to see a doctor.
 category: health
+icon: medical
 excerpt: Most sinus infections follow a cold, are caused by viruses and clear up on their own within two to three weeks. Here is how to recognize one, ease the symptoms at home, and know when to see a doctor.
 sources: NHS: Sinusitis|https://www.nhs.uk/conditions/sinusitis-sinus-infection/;; CDC: Sinus infection basics|https://www.cdc.gov/sinus-infection/about/index.html;; MedlinePlus: Sinusitis|https://medlineplus.gov/sinusitis.html
 related: how-to-stop-snoring-what-do-common, headache-in-back-of-head
@@ -12,6 +13,8 @@ related: how-to-stop-snoring-what-do-common, headache-in-back-of-head
 <li>Symptoms usually improve within 2 to 3 weeks.</li>
 <li>See a doctor for symptoms lasting more than about 10 days without improvement, symptoms that get worse after starting to get better, or any warning signs listed below.</li>
 </ul></div>
+
+<p>Sinus infections (sinusitis) are among the most common reasons adults see a doctor, yet most of them clear up without any prescription. The tricky part is knowing whether yours is the ordinary kind that follows a cold, one that might need antibiotics, or the rare kind that needs urgent care. This guide walks through the symptoms, the usual timeline, the home treatments with the best evidence, and the warning signs.</p>
 
 <h2>Symptoms</h2>
 <ul>
@@ -27,8 +30,14 @@ related: how-to-stop-snoring-what-do-common, headache-in-back-of-head
 <h2>Causes</h2>
 <p>A cold or flu virus inflames the sinus lining, which swells and stops mucus draining. Less often, bacteria then infect the trapped mucus. Allergies, nasal polyps, smoking and dental infections can also contribute, and some people get repeated or long-lasting (chronic) sinusitis lasting 12 weeks or more.</p>
 
+<h2>Cold, sinus infection or allergies?</h2>
+<!--FIG compare | Common cold vs sinus infection | Common cold=Runny or blocked nose and sneezing,Sore throat early on,Usually starts improving after 3 to 5 days,Mostly gone within 7 to 10 days;Sinus infection=Pressure or pain around the eyes, cheeks or forehead,Thick discolored mucus and post-nasal drip,Reduced sense of smell,Can last 10 days or longer or get worse after improving | Many sinus infections start as a cold. The timeline is often the best clue.-->
+<p>Allergies can cause a blocked, runny nose too, but they usually come with itchy eyes and sneezing, follow a seasonal or trigger pattern (pollen, dust, pets), and do not cause fever. Yellow or green mucus on its own does not prove a bacterial infection; it can happen with viral infections as well.</p>
+
 <h2>How long it lasts</h2>
 <p>Acute sinusitis typically improves within 2 to 3 weeks, often sooner. A pattern that suggests a bacterial infection is symptoms that last more than about 10 days without any improvement, or that clearly get worse again after a few days of getting better ("double worsening").</p>
+
+<!--FIG timeline | Typical timeline of acute sinusitis | Days 1 to 3=Cold-like symptoms, blocked nose, facial pressure starts;Days 3 to 5=Symptoms peak, then usually begin to ease;Days 7 to 10=Most viral sinus infections are clearly improving;Day 10 and beyond=No improvement, or worse after getting better, suggests a bacterial infection;Over 12 weeks=Symptoms this long are called chronic sinusitis | A rough guide based on public health guidance. Everyone is a little different.-->
 
 <h2>What helps at home</h2>
 <ul>
@@ -40,6 +49,16 @@ related: how-to-stop-snoring-what-do-common, headache-in-back-of-head
 <li><strong>Decongestant sprays</strong> for a few days at most; using them longer can make congestion worse.</li>
 </ul>
 <p>A pharmacist can advise on suitable products, including for children, pregnancy or people taking other medicines.</p>
+
+<h3>How to use a saline rinse safely</h3>
+<ol>
+<li>Use distilled or sterile water, or tap water that has been boiled for at least one minute and cooled until lukewarm. Never use water straight from the tap: rare but serious infections have been linked to it.</li>
+<li>Mix with a ready-made saline sachet, or follow the recipe that comes with your rinse bottle or neti pot.</li>
+<li>Lean over a sink, tilt your head to one side, and let the solution flow into the upper nostril and out of the lower one while breathing through your mouth.</li>
+<li>Repeat on the other side, then blow your nose gently.</li>
+<li>Wash and dry the bottle or pot after each use and replace it regularly.</li>
+</ol>
+<p>Rinsing once or twice a day can ease congestion and thin mucus. Steroid nasal sprays work best when used daily for several days and aimed slightly away from the middle of the nose. Decongestant sprays should not be used for more than about three days, because longer use can cause rebound congestion.</p>
 
 <h2>When antibiotics are used</h2>
 <p>Because most sinus infections are viral, doctors usually do not prescribe antibiotics straight away. They may be considered when symptoms are severe, last beyond about 10 days without improvement, or worsen after improving. Steroid nasal sprays are sometimes prescribed for longer-lasting symptoms.</p>
@@ -53,8 +72,17 @@ related: how-to-stop-snoring-what-do-common, headache-in-back-of-head
 </ul>
 <p>These can be signs that infection has spread and need same-day medical care. Also see a doctor if you get sinusitis often or symptoms last more than 12 weeks.</p>
 
+<h2>How a doctor diagnoses it</h2>
+<p>Most sinus infections are diagnosed from your symptoms, how long they have lasted and a quick examination of your nose, throat and ears. Doctors cannot reliably tell viral from bacterial sinusitis by looking, so they rely on the pattern over time. X-rays are not routinely used. A CT scan or a look inside the nose with a thin camera (nasal endoscopy) is usually reserved for chronic or recurrent sinusitis, suspected complications, or before surgery, and is arranged by an ear, nose and throat (ENT) specialist.</p>
+
+<h2>Chronic and recurrent sinusitis</h2>
+<p>If symptoms last 12 weeks or more, or you get four or more separate sinus infections a year, it is worth asking about chronic or recurrent sinusitis. Common contributing factors include allergies, nasal polyps, a deviated septum, asthma, smoking and, less often, problems with the immune system. Treatment usually involves daily saline rinses and steroid nasal sprays used correctly for weeks or months, treating allergies, and sometimes surgery to open up the sinus drainage channels.</p>
+
 <h2>Reducing the chance of another one</h2>
 <p>Treat allergies, avoid smoking and second-hand smoke, wash hands often during cold season, and keep up with recommended vaccines such as the flu vaccine.</p>
+
+<h2>Sinus infections in children</h2>
+<p>Children get colds often and their sinuses are still developing. A child may have a sinus infection if cold symptoms last more than 10 days without improving, if they get worse after starting to improve, or if they have a high fever with thick nasal discharge for three or more days. Speak to your child's doctor, and seek help urgently for swelling or redness around the eye, severe headache, or a child who is unusually drowsy.</p>
 ===FAQ===
 Q: How do I know if my sinus infection is viral or bacterial?
 A: You usually cannot tell from mucus color. A bacterial infection is more likely if symptoms last over 10 days without improving or get worse after getting better.
@@ -64,3 +92,9 @@ Q: Do I need antibiotics for a sinus infection?
 A: Usually not. Most sinus infections are caused by viruses and get better on their own. A doctor decides if antibiotics are needed.
 Q: Can a sinus infection cause tooth pain?
 A: Yes. The maxillary sinuses sit just above the upper back teeth, so pressure there can feel like toothache.
+Q: What is the difference between a cold and a sinus infection?
+A: A cold usually starts improving after three to five days. A sinus infection often brings facial pressure, thick mucus and a reduced sense of smell, and can last 10 days or more.
+Q: Is a sinus infection contagious?
+A: The cold virus that often starts it is contagious, so wash your hands and cover coughs. The sinus inflammation itself is not passed on directly.
+Q: Can I fly with a sinus infection?
+A: Many people do, but changes in cabin pressure can be painful. A decongestant taken before the flight, if suitable for you, and swallowing or yawning during descent may help. Ask a pharmacist or doctor if you have severe symptoms.

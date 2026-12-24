@@ -2,10 +2,13 @@ title: 323 Area Code: Where It Is, Areas Covered and Time Zone
 h1: 323 Area Code: Where It Is, Areas Covered and Time Zone
 desc: The 323 area code covers central Los Angeles around downtown, including Hollywood and East LA. Its history, the 213 overlay, time zone, and how to spot spam calls.
 category: tools
+icon: phone
 excerpt: 323 is a Los Angeles area code covering the central parts of the city that surround downtown, including Hollywood and East Los Angeles. It shares the same area with 213 as an overlay.
 sources: California Public Utilities Commission: Area codes|https://www.cpuc.ca.gov/industries-and-topics/internet-and-phone/area-codes-and-numbering;; North American Numbering Plan Administrator|https://www.nationalnanpa.com/;; National Do Not Call Registry|https://www.donotcall.gov/
 related: things-to-do-in-los-angeles
 ---
+<p>If a 323 number shows up on your phone, the caller's number is registered in central Los Angeles, though with mobile phones the person could be anywhere. This guide explains exactly which areas the 323 code covers, how it was created and why it now shares territory with 213 and 738, the local time, nearby codes, and how to deal with unwanted or scam calls.</p>
+
 <h2>Where is the 323 area code?</h2>
 <p>Area code 323 is in <strong>Los Angeles County, California</strong>. It covers much of central Los Angeles in a ring around downtown, including neighborhoods such as:</p>
 <ul>
@@ -21,6 +24,11 @@ related: things-to-do-in-los-angeles
 <p>Los Angeles originally used 213 for a large area. As demand for numbers grew, the region was split several times. In 1998, the area around downtown kept 213 while the surrounding ring became 323. Because numbers were running out again, regulators turned the two codes into an <strong>overlay</strong> covering the combined area. That means 213 and 323 now serve the same geographic area, and new numbers there can be given either code.</p>
 <p>One practical effect of an overlay is that local calls in the area require dialing all ten digits (area code plus number).</p>
 
+<!--FIG timeline | History of the 323 area code | 1947=Area code 213 is created as one of the original North American area codes, covering all of Southern California;1951 to 1997=213 is split several times as the region grows, creating codes such as 714, 805, 818 and 310;June 1998=323 is split from 213: downtown keeps 213 and the ring around it becomes 323;2017=Regulators remove the boundary, making 213 and 323 an overlay for the same area;2023=The California Public Utilities Commission approves 738 as an additional overlay | Dates from the California Public Utilities Commission and telephone numbering records.-->
+
+<h3>The 738 overlay</h3>
+<p>In March 2023 the California Public Utilities Commission (CPUC) approved a third area code, 738, for the same area as 213 and 323, because the supply of available numbers was running low. Existing 213 and 323 numbers do not change; new numbers may be assigned from any of the three codes once 738 is in use. Ten-digit dialing was already required because of the overlay, so callers do not need to change how they dial.</p>
+
 <h2>Time zone</h2>
 <p>323 is in the <strong>Pacific Time Zone</strong>: Pacific Standard Time (UTC−8) in winter and Pacific Daylight Time (UTC−7) from March to November.</p>
 
@@ -33,6 +41,26 @@ related: things-to-do-in-los-angeles
 <tr><td>562</td><td>Long Beach and southeast LA County</td></tr>
 </tbody></table>
 
+<h2>Common phone scams to know</h2>
+<ul>
+<li><strong>One-ring calls:</strong> a call rings once and hangs up, hoping you call back a number that charges high fees. These usually come from international numbers that look like US area codes, so check before calling back.</li>
+<li><strong>Government impersonation:</strong> callers claim to be from the IRS, Social Security, immigration or the police and demand immediate payment. Real agencies do not demand payment by gift card, wire transfer or cryptocurrency.</li>
+<li><strong>Bank and delivery texts:</strong> messages about a "suspicious charge" or a "missed package" with a link to click. Go to the company's official app or website instead.</li>
+<li><strong>"Neighbor spoofing":</strong> scammers display a number with your own area code so you are more likely to answer.</li>
+</ul>
+<p>In the US you can report scam calls to the Federal Trade Commission at ReportFraud.ftc.gov and add your number to the National Do Not Call Registry, which stops most legitimate telemarketers, though not criminals.</p>
+
+<h2>Famous connections</h2>
+<p>Because it covers Hollywood and much of central Los Angeles, 323 appears in many songs, TV shows and films set in the city, and some people see it as a badge of local identity, in the same way New Yorkers think of 212. Many long-established businesses in Hollywood, Silver Lake, Echo Park and East LA still have 323 numbers. If you are visiting, our guide to <a href="/things-to-do-in-los-angeles">things to do in Los Angeles</a> covers many of the neighborhoods the code serves.</p>
+
+<h2>How to look up a 323 number</h2>
+<ul>
+<li>A normal web search of the full number often shows whether it belongs to a business.</li>
+<li>Your phone's built-in spam labels and your carrier's call-blocking app can flag known nuisance callers.</li>
+<li>Reverse phone lookup sites can show a carrier and location, but personal details on these sites are often wrong or out of date, and some charge fees.</li>
+<li>Calling back an unknown number can confirm to scammers that your number is active, so if in doubt, let it go to voicemail.</li>
+</ul>
+
 <h2>Got an unexpected call from 323?</h2>
 <p>Scammers can make any number appear on caller ID ("spoofing"), including local ones. Be cautious if the caller:</p>
 <ul>
@@ -41,6 +69,9 @@ related: things-to-do-in-los-angeles
 <li>pressures you to act right now.</li>
 </ul>
 <p>Hang up and call the organization back using a number from its official website or your statement. In the US you can report unwanted calls to the FTC and add your number to the National Do Not Call Registry. Visiting? See our guide to <a href="/things-to-do-in-los-angeles">things to do in Los Angeles</a>.</p>
+
+<h2>Getting a 323 number</h2>
+<p>Businesses sometimes want a 323 number for a local presence in central Los Angeles. Mobile carriers assign numbers from the codes available in the area where you sign up, and you may not be able to choose 323 specifically now that 213, 323 and 738 share the same area. Many internet phone (VoIP) and virtual number services let you search for available numbers by area code, often for a monthly fee. Once you have a number, you can usually keep it if you switch carriers, thanks to number portability.</p>
 ===FAQ===
 Q: Where is area code 323?
 A: In Los Angeles, California, covering central areas around downtown such as Hollywood, Silver Lake and East Los Angeles.
@@ -50,3 +81,7 @@ Q: What time zone is 323?
 A: Pacific Time: UTC minus 8 in winter and UTC minus 7 during daylight saving time.
 Q: Is a call from 323 a scam?
 A: Not necessarily, but caller ID can be faked. Do not give personal or payment details to unexpected callers; call the organization back using an official number.
+Q: When was the 323 area code created?
+A: In June 1998, when it was split from 213. Since 2017, 213 and 323 have served the same area as an overlay.
+Q: What is the 738 area code?
+A: An additional overlay for the same central Los Angeles area as 213 and 323, approved by the CPUC in 2023 to provide more phone numbers.

@@ -2,10 +2,13 @@ title: Oliver Platt Movies and TV Shows: His Best-Known Roles
 h1: Oliver Platt Movies and TV Shows: His Best-Known Roles
 desc: A guide to Oliver Platt's career: notable films such as Flatliners, Bulworth and Frost/Nixon, and TV roles in The West Wing, Huff, Chicago Med and The Bear.
 category: culture
+icon: film
 excerpt: Oliver Platt is a Canadian-American actor known for scene-stealing supporting roles, from Flatliners and Lake Placid to Chicago Med and The Bear. Here are the roles he is best known for.
 sources: Television Academy: Oliver Platt|https://www.emmys.com/bios/oliver-platt;; Encyclopaedia Britannica: Oliver Platt|https://www.britannica.com/biography/Oliver-Platt;; FX: The Bear|https://www.fxnetworks.com/shows/the-bear
 related: high-school-musical-cast, the-wizard-of-oz-classic-movie-facts
 ---
+<p>Oliver Platt is one of those actors many people recognize instantly even if they cannot place the name. Over more than three decades he has played lawyers, doctors, politicians, villains and comic sidekicks, and recently he has reached a new audience as Uncle Jimmy in <em>The Bear</em> and Dr. Charles in <em>Chicago Med</em>. This guide lists his best-known films and TV shows, his awards, and where to watch his work.</p>
+
 <h2>About Oliver Platt</h2>
 <p>Oliver Platt was born on January 12, 1960, in Windsor, Ontario, Canada, the son of an American diplomat, and grew up in several countries. He studied drama at Tufts University and worked in theater before his screen career took off in the late 1980s. He is known for playing witty, warm and often slightly chaotic characters, usually in supporting roles that stand out.</p>
 
@@ -22,6 +25,18 @@ related: high-school-musical-cast, the-wizard-of-oz-classic-movie-facts
 <tr><td>2011</td><td>X-Men: First Class</td><td>Man in Black Suit</td></tr>
 </tbody></table>
 
+<p>His film career began in the late 1980s with a role as an FBI agent in Jonathan Demme's <em>Married to the Mob</em> (1988). Other film credits include <em>Year One</em> (2009), <em>Chef</em> (2014), in which he plays a food critic, and <em>The Oranges</em> (2011).</p>
+
+<h3>A closer look at key film roles</h3>
+<ul>
+<li><strong>Flatliners (1990):</strong> plays Randy Steckle, one of the medical students who experiment with near-death experiences, alongside Kiefer Sutherland and Julia Roberts.</li>
+<li><strong>The Three Musketeers (1993):</strong> a swashbuckling Porthos in Disney's adventure film.</li>
+<li><strong>Bulworth (1998):</strong> plays the frantic chief of staff to Warren Beatty's senator in the political satire.</li>
+<li><strong>Lake Placid (1999):</strong> a wealthy crocodile enthusiast in the horror-comedy, one of his most quoted comic roles.</li>
+<li><strong>Frost/Nixon (2008):</strong> Bob Zelnick, part of David Frost's research team, in Ron Howard's film about the 1977 Nixon interviews.</li>
+<li><strong>Chef (2014):</strong> Ramsey Michel, the restaurant critic whose review sets the story in motion.</li>
+</ul>
+
 <h2>Notable television</h2>
 <ul>
 <li><strong>The West Wing</strong> (NBC): Oliver Babish, the White House counsel, in a recurring role that earned an Emmy nomination.</li>
@@ -31,11 +46,32 @@ related: high-school-musical-cast, the-wizard-of-oz-classic-movie-facts
 <li><strong>The Bear</strong> (FX/Hulu, from 2022): Jimmy "Cicero" Kalinowski, the family friend who funds the restaurant, a role many newer viewers know him for.</li>
 </ul>
 
+<!--FIG timeline | Oliver Platt career highlights | 1988=Film debut in Married to the Mob and a role in Working Girl;1990s=Flatliners, The Three Musketeers, Bulworth and Lake Placid;2000s=The West Wing, Huff and the Tony-nominated Shining City on Broadway;2015=Begins playing Dr. Daniel Charles on Chicago Med;2022=Joins The Bear as Jimmy "Cicero" Kalinowski | Selected highlights only. See his full credits on a film database.-->
+
+<h3>Starting points for new fans</h3>
+<p>If you only know Platt from <em>The Bear</em>, a good way into his earlier work is <em>Huff</em>, the Showtime series in which he plays Russell Tupper, a reckless, funny and loyal lawyer; the role earned him two Emmy nominations. For a film night, <em>Lake Placid</em> shows his comic timing, <em>Bulworth</em> his fast-talking energy, and <em>Frost/Nixon</em> his quieter dramatic side. Fans of medical dramas can watch his long run as Dr. Charles in <em>Chicago Med</em>, which began in 2015 and gave him one of the longest-running roles of his career.</p>
+
+<h2>Awards and nominations</h2>
+<p>Platt has received five Primetime Emmy Award nominations, including for <em>The West Wing</em>, for <em>Huff</em> in 2005 and 2006, and for <em>The Bear</em> in 2023 (Outstanding Guest Actor in a Comedy Series). He has also been nominated for a Golden Globe and a Tony Award, and he shared in the Screen Actors Guild Award won by the cast of <em>The Bear</em> for outstanding performance by an ensemble in a comedy series in 2024.</p>
+
+<h2>Working on two shows at once</h2>
+<p>Platt became known in recent years for appearing in two Chicago-set series at the same time: the network medical drama <em>Chicago Med</em> and the cable comedy-drama <em>The Bear</em>, which films partly on location in Chicago. He has said in interviews that the schedules were arranged so he could do both. Check the networks for the current status of each show, as casts and seasons change.</p>
+
 <h2>Stage work</h2>
-<p>Platt has also worked regularly in theater, including on Broadway and off-Broadway. The Internet Broadway Database lists his full stage credits.</p>
+<p>Platt has worked regularly in theater, including on Broadway and off-Broadway. He received a Tony Award nomination in 2006 for his role in Conor McPherson's play <em>Shining City</em>. The Internet Broadway Database lists his full stage credits.</p>
+
+<h2>Why critics like his work</h2>
+<p>Reviewers often describe Platt as a scene-stealer: an actor who can be very funny and then very moving within the same role. In <em>The Bear</em>, his character Jimmy is generous, short-tempered and deeply loyal to the family, and his scenes are often cited as some of the show's best. In <em>Chicago Med</em>, his psychiatrist character gives the drama a calmer, more reflective voice. That range, from broad comedy in films like <em>Lake Placid</em> to serious drama in <em>Frost/Nixon</em>, is a big reason he has worked steadily for more than 35 years.</p>
 
 <h2>Where to watch</h2>
 <p>Availability of his films and shows varies by country and changes often. <em>Chicago Med</em> streams on Peacock in the US, and <em>The Bear</em> on Hulu (and Disney+ in many other countries). For films, a streaming search service such as JustWatch shows current options.</p>
+
+<h2>If you like Oliver Platt, try these</h2>
+<ul>
+<li><strong>For comedy:</strong> <em>Huff</em>, <em>Lake Placid</em> and <em>Bulworth</em>.</li>
+<li><strong>For drama:</strong> <em>Frost/Nixon</em>, <em>The West Wing</em> and <em>Chicago Med</em>.</li>
+<li><strong>For both:</strong> <em>The Bear</em>, where his role mixes warmth, humor and pressure.</li>
+</ul>
 ===FAQ===
 Q: What is Oliver Platt best known for?
 A: Films such as Flatliners, The Three Musketeers, Bulworth and Lake Placid, and TV roles in The West Wing, Huff, Chicago Med and The Bear.
@@ -45,3 +81,7 @@ Q: Who does Oliver Platt play in Chicago Med?
 A: Dr. Daniel Charles, the head of psychiatry.
 Q: Where was Oliver Platt born?
 A: In Windsor, Ontario, Canada, on January 12, 1960.
+Q: Was Oliver Platt nominated for a Tony Award?
+A: Yes, in 2006 for the play Shining City on Broadway.
+Q: How many Emmy nominations does Oliver Platt have?
+A: Five Primetime Emmy nominations, including for The West Wing, Huff and The Bear.

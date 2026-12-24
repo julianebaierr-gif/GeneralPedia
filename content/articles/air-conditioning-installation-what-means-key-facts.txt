@@ -2,10 +2,13 @@ title: Air Conditioning Installation: Types, Sizing, Quotes and Tips
 h1: Air Conditioning Installation: Types, Sizing, Quotes and What to Ask
 desc: A homeowner's guide to air conditioning installation: central air, ductless mini-splits and heat pumps, proper sizing, efficiency ratings, quotes, permits and rebates.
 category: how-to
+icon: fan
 excerpt: A new air conditioner is a big purchase, and a good installation matters as much as the unit itself. Here is how to choose a system type, why sizing matters, and what to ask contractors.
 sources: US Department of Energy|https://www.energy.gov/;; ENERGY STAR|https://www.energystar.gov/;; EPA: Refrigerant transition|https://www.epa.gov/climate-hfcs-reduction/technology-transitions-hfc-restrictions-sector
 related: dryer-vent-cleaning-what-know-tips-easy, how-to-clean-a-dishwasher
 ---
+<p>Installing or replacing air conditioning is one of the biggest home improvement costs, and the decisions you make, from system type and size to the contractor you choose, affect your comfort and energy bills for 15 years or more. This guide explains the main types of system, why correct sizing matters, efficiency ratings, typical costs, the new refrigerant rules, what a good quote includes, and how to look after a new system.</p>
+
 <h2>Main system types</h2>
 <table><thead><tr><th>Type</th><th>Best for</th><th>Notes</th></tr></thead><tbody>
 <tr><td>Central air (split system)</td><td>Homes that already have ducts</td><td>Outdoor condenser plus an indoor coil on the furnace or air handler.</td></tr>
@@ -28,6 +31,21 @@ related: dryer-vent-cleaning-what-know-tips-easy, how-to-clean-a-dishwasher
 <h2>Refrigerant changes</h2>
 <p>Under US rules phasing down high-impact refrigerants, new air conditioners and heat pumps have moved from R-410A to lower-impact refrigerants such as R-454B and R-32. Ask which refrigerant the system uses and confirm the installer is trained and certified to handle it.</p>
 
+<h2>What it costs</h2>
+<p>National cost guides published in 2026 put a typical central air installation at roughly $5,000 to $12,000, and a full heat pump system often around $8,000 to $12,500 or more for an average-sized home. Prices are higher if new ductwork, electrical upgrades or a new furnace or air handler are needed, and labor costs vary a lot between regions. The table below shows ballpark installed costs by size from one 2026 cost guide; your local quotes are what count.</p>
+<!--FIG bars | Typical installed cost by AC size (upper end of range) | 1.5 tons=7000;2 tons=7600;3 tons=8000;5 tons=9300| | $ | Ballpark upper figures from a 2026 cost guide. Ductwork, electrical work and region change the price.-->
+<p>Residential systems usually range from about 1.5 to 5 tons of cooling capacity. A "ton" is 12,000 BTU per hour of cooling, an old term based on the cooling power of melting a ton of ice in a day.</p>
+
+<h3>Questions to ask contractors</h3>
+<ul>
+<li>Will you do a Manual J load calculation for my house?</li>
+<li>Will you test and inspect the ducts, and is sealing included?</li>
+<li>Is the equipment a matched system, and is it listed in the AHRI directory with its stated efficiency?</li>
+<li>Who pulls the permit, and is the final inspection included?</li>
+<li>What warranty covers the equipment and your labor, and do I need to register it?</li>
+<li>What maintenance plan do you recommend, and what does it cost?</li>
+</ul>
+
 <h2>Getting quotes</h2>
 <p>Get at least three written quotes from licensed, insured contractors. A good quote should include:</p>
 <ul>
@@ -36,7 +54,7 @@ related: dryer-vent-cleaning-what-know-tips-easy, how-to-clean-a-dishwasher
 <li>Duct inspection and any sealing, repairs or changes needed.</li>
 <li>Electrical work, thermostat, line set, pad and removal of the old unit.</li>
 <li>Permit and inspection.</li>
-<li>Warranty on equipment and on the installation labour, and whether the equipment must be registered to get the full warranty.</li>
+<li>Warranty on equipment and on the installation labor, and whether the equipment must be registered to get the full warranty.</li>
 </ul>
 <p>Prices vary widely by region, system type and how much ductwork or electrical work is needed, so compare like with like.</p>
 
@@ -44,7 +62,7 @@ related: dryer-vent-cleaning-what-know-tips-easy, how-to-clean-a-dishwasher
 <ul>
 <li>Most areas require a permit for a new system; the contractor usually arranges it.</li>
 <li>Utility companies and state energy programs often offer rebates for efficient heat pumps and air conditioners.</li>
-<li>Federal tax credits for home energy improvements have changed in recent years; check current rules on the IRS and ENERGY STAR websites before relying on one.</li>
+<li>The federal energy efficient home improvement credit, which covered qualifying heat pumps and central air conditioners, ended for equipment installed after December 31, 2025. Check irs.gov and ENERGY STAR for current rules, and look for state and utility rebates, which may still be available.</li>
 </ul>
 
 <h2>After installation</h2>
@@ -53,6 +71,16 @@ related: dryer-vent-cleaning-what-know-tips-easy, how-to-clean-a-dishwasher
 <li>Keep the outdoor unit clear of leaves and plants.</li>
 <li>Schedule a professional check-up yearly, ideally before the cooling season.</li>
 </ul>
+
+<h2>Signs your current system needs replacing</h2>
+<ul>
+<li>It is more than 12 to 15 years old and needs frequent repairs.</li>
+<li>It uses R-22 refrigerant, which is no longer produced in the US, making leaks expensive to fix.</li>
+<li>Energy bills have risen even though your use has not.</li>
+<li>Some rooms are much warmer than others, or humidity stays high.</li>
+<li>It makes loud grinding, squealing or banging noises.</li>
+</ul>
+<p>A good contractor will tell you honestly whether a repair makes more sense than replacement. A common rule of thumb is to consider replacement if a repair would cost more than about half the price of a new system, especially on an older unit.</p>
 ===FAQ===
 Q: How do I know what size air conditioner I need?
 A: A contractor should do a load calculation such as ACCA Manual J, based on your home's insulation, windows and climate, not just its floor area.
@@ -62,3 +90,7 @@ Q: What is SEER2?
 A: A rating of seasonal cooling efficiency. Higher SEER2 means lower running costs for the same cooling.
 Q: Do I need a permit to install air conditioning?
 A: Most areas require one. Your contractor usually handles the permit and inspection.
+Q: How much does it cost to install central air?
+A: National 2026 cost guides put typical installations at roughly $5,000 to $12,000, and more if ductwork or electrical upgrades are needed. Get several local quotes.
+Q: How long does an air conditioner last?
+A: Typically about 12 to 15 years with regular maintenance, and sometimes longer in mild climates.

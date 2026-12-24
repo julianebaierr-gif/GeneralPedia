@@ -2,16 +2,30 @@ title: 12mm to Inches: Converter, Exact Value and Common Uses
 h1: 12mm to Inches: Converter, Exact Value and Common Uses
 desc: 12 mm equals 0.4724 inches, just under half an inch. Convert any millimeter value, see a quick conversion chart, and learn where 12 mm sizes come up.
 category: tools
+icon: ruler
 tool: mm-inches
 excerpt: 12 millimeters is 0.4724 inches, a little under half an inch. Use the converter for any size, and see the chart for common nearby values.
 sources: NIST: Unit conversion|https://www.nist.gov/pml/owm/metric-si/unit-conversion;; NIST: Metric (SI) program|https://www.nist.gov/pml/owm/metric-si
 related: oz-to-gallon-explanations-practical-facts-overview, right-triangle-calculator
 ---
+<p>Whether you are matching a socket, buying a drill bit, ordering plywood or choosing jewelry, 12 mm is a size that comes up often, and it rarely lines up neatly with an inch fraction. Use the converter below for any value, then read on for the exact answer, the nearest fractions, a full chart of nearby sizes, and practical advice on when "close enough" is fine and when it is not.</p>
+
 <!--TOOL-->
 <h2>The exact answer</h2>
 <p>An inch is defined as exactly 25.4 millimeters. To convert millimeters to inches, divide by 25.4:</p>
 <p><strong>12 mm ÷ 25.4 = 0.4724 inches</strong> (to four decimal places).</p>
 <p>Half an inch is 12.7 mm, so 12 mm is 0.7 mm smaller than half an inch. As a fraction, 12 mm is closest to <strong>15/32 inch</strong> (0.469 in), and a little under 1/2 inch.</p>
+
+<!--FIG steps | Converting millimeters to inches by hand | Remember that 1 inch is exactly 25.4 mm;Divide the millimeter value by 25.4, for example 12 / 25.4 = 0.4724;For a fraction, multiply the decimal by 32 (or 64): 0.4724 x 32 = 15.1;Round to the nearest whole number to get 15/32 inch;Going the other way, multiply inches by 25.4: 0.5 x 25.4 = 12.7 mm | The same method works for any metric length.-->
+
+<h3>Fractions near 12 mm</h3>
+<table><thead><tr><th>Fraction</th><th>Decimal (in)</th><th>Millimeters</th><th>Difference from 12 mm</th></tr></thead><tbody>
+<tr><td>7/16 in</td><td>0.4375</td><td>11.11 mm</td><td>0.89 mm smaller</td></tr>
+<tr><td>15/32 in</td><td>0.4688</td><td>11.91 mm</td><td>0.09 mm smaller</td></tr>
+<tr><td>12 mm</td><td>0.4724</td><td>12.00 mm</td><td>exact</td></tr>
+<tr><td>31/64 in</td><td>0.4844</td><td>12.30 mm</td><td>0.30 mm larger</td></tr>
+<tr><td>1/2 in</td><td>0.5000</td><td>12.70 mm</td><td>0.70 mm larger</td></tr>
+</tbody></table>
 
 <h2>Quick conversion chart</h2>
 <table><thead><tr><th>Millimeters</th><th>Inches (decimal)</th><th>Nearest common fraction</th></tr></thead><tbody>
@@ -35,8 +49,44 @@ related: oz-to-gallon-explanations-practical-facts-overview, right-triangle-calc
 <li><strong>Bolts:</strong> M12 means a bolt with a 12 mm thread diameter; the wrench size for an M12 bolt head is usually 18 or 19 mm.</li>
 </ul>
 
+<!--FIG compare | 12 mm vs 1/2 inch | 12 mm=0.4724 inch,Common on metric bolts and car parts,M12 bolts have a 12 mm thread,12 mm plywood is about 15/32 inch;1/2 inch=12.7 mm,Common on US hardware and plumbing,A 1/2-inch socket is loose on a 12 mm nut,US 1/2-inch nominal plywood is often 15/32 inch thick | Close, but not the same. Use the right tool for the fastener.-->
+
+<h2>Sockets and wrenches: metric vs SAE</h2>
+<p>A 12 mm socket is common for car interior panels, battery terminals, brake parts and bicycle components. The closest SAE (inch) size is 15/32 inch, which is only about 0.09 mm smaller, but 15/32 sockets are uncommon in many tool sets. A 1/2-inch socket is 0.7 mm too big and can slip, rounding the corners of the nut. If you work on modern cars, a basic metric socket set from about 8 mm to 19 mm covers most jobs.</p>
+<p>Wrench sizes describe the distance across the flats of the nut or bolt head, not the thread size. An M12 bolt (12 mm thread) usually has an 18 or 19 mm head, while a 12 mm wrench fits a smaller bolt such as an M8 on some designs. Always check by trying the tool on the fastener.</p>
+
 <h2>Measuring 12 mm accurately</h2>
 <p>A ruler marked in millimeters is fine for most jobs. For tools, bolts and anything that needs a precise fit, use a caliper, which measures to a tenth or hundredth of a millimeter. For liquid volumes, see our <a href="/oz-to-gallon-explanations-practical-facts-overview">ounces to gallons converter</a>.</p>
+
+<h2>Where else you see 12 mm</h2>
+<ul>
+<li><strong>Rebar and anchors:</strong> 12 mm bars and anchors are standard in metric construction; in the US, the closest rebar is #4 (1/2 inch).</li>
+<li><strong>Tubing and hoses:</strong> metric tubing is sized by outside diameter, so a 12 mm tube will not fit a 1/2-inch fitting properly.</li>
+<li><strong>Camera and tech:</strong> some phone camera lenses and small fans are described in millimeters.</li>
+<li><strong>Watches:</strong> lug widths and strap widths are given in millimeters, and 12 mm is a common width for smaller watches.</li>
+</ul>
+<h2>Tips for mixing metric and inch parts</h2>
+<p>When you are working with both systems, label your tools and drawers clearly, write sizes with units every time (12 mm, not just "12"), and when ordering parts online, check the specification table rather than relying on a product title. For anything structural or safety-related, such as brake components, use the exact size the manufacturer specifies rather than an approximate equivalent.</p>
+
+<h2>Millimeters to inches: full chart from 1 to 25 mm</h2>
+<table><thead><tr><th>mm</th><th>Inches</th><th>Nearest 1/32</th><th>mm</th><th>Inches</th><th>Nearest 1/32</th></tr></thead><tbody>
+<tr><td>1</td><td>0.039</td><td>1/32</td><td>14</td><td>0.551</td><td>9/16 (18/32)</td></tr>
+<tr><td>2</td><td>0.079</td><td>3/32 (just under)</td><td>15</td><td>0.591</td><td>19/32</td></tr>
+<tr><td>3</td><td>0.118</td><td>1/8 (4/32)</td><td>16</td><td>0.630</td><td>5/8 (20/32)</td></tr>
+<tr><td>4</td><td>0.157</td><td>5/32</td><td>17</td><td>0.669</td><td>21/32</td></tr>
+<tr><td>5</td><td>0.197</td><td>3/16 (6/32)</td><td>18</td><td>0.709</td><td>23/32</td></tr>
+<tr><td>6</td><td>0.236</td><td>1/4 (8/32, just under)</td><td>19</td><td>0.748</td><td>3/4 (24/32)</td></tr>
+<tr><td>7</td><td>0.276</td><td>9/32</td><td>20</td><td>0.787</td><td>25/32</td></tr>
+<tr><td>8</td><td>0.315</td><td>5/16 (10/32)</td><td>21</td><td>0.827</td><td>13/16 (26/32)</td></tr>
+<tr><td>9</td><td>0.354</td><td>11/32</td><td>22</td><td>0.866</td><td>7/8 (28/32, just under)</td></tr>
+<tr><td>10</td><td>0.394</td><td>13/32</td><td>23</td><td>0.906</td><td>29/32</td></tr>
+<tr><td>11</td><td>0.433</td><td>7/16 (14/32)</td><td>24</td><td>0.945</td><td>15/16 (30/32)</td></tr>
+<tr><td>12</td><td>0.472</td><td>15/32</td><td>25</td><td>0.984</td><td>1 inch (just under)</td></tr>
+<tr><td>13</td><td>0.512</td><td>1/2 (16/32, just over)</td><td>25.4</td><td>1.000</td><td>1 inch exactly</td></tr>
+</tbody></table>
+<p>Decimals are rounded to three places. For precise engineering work, use the exact division by 25.4 rather than the nearest fraction.</p>
+<h2>A quick mental shortcut</h2>
+<p>For a rough estimate without a calculator, divide the millimeters by 25, then take off a little: 12 / 25 = 0.48, and the true value is 0.472. Another shortcut is that 25 mm is almost exactly one inch, so 12 to 13 mm is about half an inch, and 6 mm is about a quarter of an inch. These are handy in a hardware store, but measure properly before cutting or drilling.</p>
 ===FAQ===
 Q: How many inches is 12 mm?
 A: 12 mm is 0.4724 inches, just under half an inch.
@@ -46,3 +96,7 @@ Q: How do I convert mm to inches?
 A: Divide the number of millimeters by 25.4. For example, 12 divided by 25.4 is 0.4724.
 Q: Can I use a 1/2 inch socket on a 12 mm bolt?
 A: It is slightly too big and can slip and round off the bolt head. Use a 12 mm socket.
+Q: What fraction of an inch is 12 mm?
+A: 12 mm is closest to 15/32 inch (11.91 mm). It is a little under 1/2 inch, which is 12.7 mm.
+Q: What size bolt uses a 12 mm socket?
+A: It depends on the bolt design. On many cars, 12 mm heads are used on M7 or M8 bolts. The socket size measures the head, not the thread.

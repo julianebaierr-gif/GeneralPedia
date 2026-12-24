@@ -1,1 +1,0 @@
-Ford Explorer ST: Engine, Performance, Towing and Who It Suitsautomotive

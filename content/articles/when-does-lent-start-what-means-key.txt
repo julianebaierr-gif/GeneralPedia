@@ -2,10 +2,13 @@ title: When Does Lent Start? 2027 Dates, Ash Wednesday and Easter
 h1: When Does Lent Start? Dates for 2027, Ash Wednesday and Easter
 desc: Lent 2027 starts on Ash Wednesday, February 10, 2027, and leads to Easter on March 28, 2027. How the dates are set, what Lent means and common practices.
 category: culture
+icon: calendar
 excerpt: In Western churches, Lent 2027 begins on Ash Wednesday, February 10, 2027, and ends before Easter Sunday on March 28, 2027. Lent 2026 ran from February 18 to early April. Here is how the dates work.
 sources: United States Conference of Catholic Bishops: Lent|https://www.usccb.org/prayer-worship/liturgical-year/lent;; Church of England: Lent|https://www.churchofengland.org/our-faith/lent;; timeanddate.com: Ash Wednesday|https://www.timeanddate.com/holidays/us/ash-wednesday
 related: memorial-day-2026-dates-meaning-history-traditions, january-2026-calendar-dates-meaning-history-traditions
 ---
+<p>Lent is the season of prayer, fasting and giving that prepares Christians for Easter. Because Easter moves every year, so does Lent. In 2027, Lent begins on Ash Wednesday, February 10, and ends with Easter on March 28. Below are the dates for the next few years, how they are calculated, why Lent is called "forty days", the main traditions and fasting rules, and how the Orthodox calendar differs.</p>
+
 <h2>Lent dates</h2>
 <table><thead><tr><th>Year</th><th>Ash Wednesday (start)</th><th>Palm Sunday</th><th>Good Friday</th><th>Easter Sunday</th></tr></thead><tbody>
 <tr><td>2026</td><td>February 18</td><td>March 29</td><td>April 3</td><td>April 5</td></tr>
@@ -20,6 +23,8 @@ related: memorial-day-2026-dates-meaning-history-traditions, january-2026-calend
 <h2>Why "40 days" when it lasts 46?</h2>
 <p>Lent represents the 40 days Jesus spent fasting in the desert. In the Western tradition the six Sundays in Lent are not counted as fast days, so 46 calendar days minus 6 Sundays gives 40 days of fasting.</p>
 
+<!--FIG timeline | Lent and Holy Week 2027 (Western churches) | February 9=Shrove Tuesday (Mardi Gras), the day before Lent;February 10=Ash Wednesday, the first day of Lent;March 21=Palm Sunday, the start of Holy Week;March 25=Maundy Thursday, remembering the Last Supper;March 26=Good Friday, remembering the crucifixion;March 28=Easter Sunday | Orthodox churches celebrate Pascha on May 2 in 2027.-->
+
 <h2>What Lent means</h2>
 <p>Lent is a season of preparation for Easter, focused on prayer, fasting and almsgiving (giving to those in need). Christians use it to reflect, repent and grow in faith.</p>
 
@@ -31,10 +36,31 @@ related: memorial-day-2026-dates-meaning-history-traditions, january-2026-calend
 <li><strong>Charity</strong> and extra prayer or Bible reading.</li>
 </ul>
 
+<h2>A short history of Lent</h2>
+<p>Christians have prepared for Easter with fasting since the early centuries of the church. A forty-day period is mentioned at the Council of Nicaea in AD 325, and by the fourth and fifth centuries a season of about forty days was common, although the length and rules varied from place to place. The custom of marking foreheads with ashes on the first day spread in the Middle Ages. Medieval fasts were strict, often excluding meat, eggs and dairy for the whole season, which is one reason for pancake suppers and carnival feasts just before Lent, when households used up rich foods.</p>
+<h2>Carnival and Mardi Gras</h2>
+<p>The days before Ash Wednesday are celebrated with parties and parades in many places. Mardi Gras ("Fat Tuesday") in New Orleans, Carnival in Rio de Janeiro and Venice, and Fasching in Germany all fall just before Lent. In the UK and Ireland, Shrove Tuesday is known as Pancake Day. In 2027, Mardi Gras falls on February 9.</p>
+
+<h2>Fasting and abstinence rules</h2>
+<p>Rules differ between churches. In the Catholic Church, Ash Wednesday and Good Friday are days of fasting (one full meal and two smaller meals that together are less than a full meal) for adults aged 18 to 59, and days of abstinence from meat for those aged 14 and over. Catholics also abstain from meat on Fridays during Lent, which is why many restaurants offer fish specials. Many Protestant churches encourage fasting or giving something up but do not set fixed rules. Orthodox Christians traditionally follow a stricter fast during Great Lent, avoiding meat, dairy, eggs and often fish, wine and oil on many days. People who are ill, pregnant or have medical conditions are generally excused.</p>
+
+<h2>Orthodox Great Lent</h2>
+<p>Eastern Orthodox churches calculate Easter (Pascha) using the Julian calendar, so their Easter is often later than the Western date. Great Lent begins on Clean Monday, seven weeks before Pascha, rather than on a Wednesday, and Sundays are included in the count differently. In 2027, Orthodox Pascha falls on May 2, so Great Lent starts on Monday, March 15, 2027.</p>
+
 <h2>Before and after Lent</h2>
 <ul>
 <li>The day before Ash Wednesday is <strong>Shrove Tuesday</strong>, also known as Pancake Day or Mardi Gras ("Fat Tuesday"), traditionally a day to use up rich foods before the fast.</li>
 <li>Lent ends with <strong>Holy Week</strong>: Palm Sunday, Maundy Thursday, Good Friday and Holy Saturday, followed by Easter Sunday.</li>
+</ul>
+
+<p>Lent ends with Holy Week, the most important week of the Christian year, and Easter Sunday begins the joyful fifty-day season of Easter, which lasts until Pentecost.</p>
+
+<h2>Ideas for keeping Lent</h2>
+<ul>
+<li>Give up a habit such as snacking, social media or online shopping, and give the money or time saved to a good cause.</li>
+<li>Add something positive: daily prayer or reflection, reading, volunteering or calling someone who is lonely.</li>
+<li>Join a church's Lenten study group or attend Stations of the Cross on Fridays.</li>
+<li>Plan simple, meat-free Friday meals as a family.</li>
 </ul>
 ===FAQ===
 Q: When does Lent start in 2027?
@@ -45,3 +71,7 @@ Q: Why does the date of Lent change every year?
 A: Because it is tied to Easter, which is calculated from the first full moon after the spring equinox.
 Q: Is Orthodox Lent on the same dates?
 A: Usually not. Orthodox churches calculate Easter using the Julian calendar, so Great Lent usually starts later.
+Q: When is Ash Wednesday 2028?
+A: March 1, 2028, with Easter on April 16, 2028.
+Q: Can you eat meat on Fridays during Lent?
+A: Catholics aged 14 and over traditionally abstain from meat on Fridays in Lent. Other churches have different customs.

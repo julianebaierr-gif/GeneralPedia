@@ -1,1 +1,0 @@
-Right Triangle Calculator: Find a Missing Side, Angles and Areatools

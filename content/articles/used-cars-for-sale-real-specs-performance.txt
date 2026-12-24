@@ -2,12 +2,18 @@ title: Buying a Used Car: Where to Look, What to Check, How to Pay
 h1: Buying a Used Car: Where to Look, What to Check and How to Pay
 desc: A practical checklist for buying a used car: setting a budget, where to find cars for sale, history reports, test drives, inspections, negotiating and paperwork.
 category: automotive
+icon: car
 excerpt: Buying used can save a lot of money if you check the car carefully. This checklist walks through budgeting, finding cars for sale, history reports, test drives, independent inspections and the paperwork.
 sources: NMVTIS vehicle history (US Department of Justice)|https://vehiclehistory.bja.ojp.gov/;; NHTSA: Recalls lookup|https://www.nhtsa.gov/recalls;; fueleconomy.gov|https://www.fueleconomy.gov/
 related: sell-my-car, how-to-change-a-tire-meaning-background
 ---
+<p>Buying a used car can save you thousands of dollars compared with buying new, but it also carries more risk. Most used cars are sold "as is", so it is up to you to find any problems before you pay. This guide walks through the whole process in eight steps: budget, where to look, research, history checks, your own inspection, the test drive, a professional inspection, and negotiating and paperwork, plus warning signs of scams.</p>
+
 <h2>1. Set a total budget</h2>
 <p>Think about the full cost of owning the car, not just the price: tax and registration, insurance (get quotes before you buy), fuel, maintenance and repairs. If you are borrowing, get pre-approved by a bank or credit union first so you know your rate and can compare it with dealer finance.</p>
+
+<h3>Financing tips</h3>
+<p>Get pre-approved for a car loan by your bank or credit union before you shop. It shows you a realistic budget and gives you a rate to compare with dealer financing. Compare loans by APR and total cost, not just the monthly payment, and be cautious about very long loan terms of six or seven years, which mean paying more interest and owing more than the car is worth for longer.</p>
 
 <h2>2. Where to find used cars for sale</h2>
 <ul>
@@ -38,8 +44,21 @@ related: sell-my-car, how-to-change-a-tire-meaning-background
 <li>Check that the VIN on the dashboard and door match the paperwork.</li>
 </ul>
 
+<!--FIG checklist | Used car inspection checklist | Look at the car in daylight on a dry day;Check paint, panel gaps and rust for signs of accident repair;Check all tires, including the spare, for tread and uneven wear;Look under the hood for leaks and check oil and coolant;Test every light, window, lock, the AC and the screen;Make sure the VIN on the car matches the title and history report;Ask how many keys come with the car | Do this before the test drive, then again after.-->
+
 <h2>6. Test drive</h2>
 <p>Drive on different roads, including a faster road if possible. Start the car from cold. Listen for knocks, check the brakes stop straight, that gear changes are smooth, the steering does not pull, and no warning lights stay on.</p>
+
+<h3>What to check on the drive</h3>
+<ul>
+<li>Start the engine from cold and listen for rattles or knocking.</li>
+<li>Drive for at least 20 to 30 minutes on city streets and, if possible, at highway speed above 55 mph.</li>
+<li>Brake firmly on a quiet road: the car should stop straight without vibration or noise.</li>
+<li>On a straight road, the steering wheel should be centered and the car should not pull to one side.</li>
+<li>The transmission should shift smoothly without slipping, jerking or delays.</li>
+<li>Try parking to check visibility, the reversing camera and sensors.</li>
+<li>After the drive, look under the car for fresh drips and check for smoke or burning smells.</li>
+</ul>
 
 <h2>7. Get an independent inspection</h2>
 <p>Pay a trusted mechanic of your choosing for a <strong>pre-purchase inspection</strong>. It typically costs far less than repairing a problem you missed. A seller who refuses an inspection is a warning sign.</p>
@@ -52,6 +71,29 @@ related: sell-my-car, how-to-change-a-tire-meaning-background
 <li>For private sales, meet in a public place, pay by a traceable method, and complete the title transfer correctly with your state's motor vehicle agency.</li>
 </ul>
 <p>Selling your current car at the same time? See our guide on <a href="/sell-my-car">how to sell a car</a>.</p>
+
+<h2>Warning signs and scams</h2>
+<ul>
+<li><strong>Price far below market value</strong>, especially with pressure to pay a deposit quickly or by wire transfer, gift card or payment app.</li>
+<li><strong>Seller cannot show the title</strong>, or the name on the title does not match their ID.</li>
+<li><strong>Title brands</strong> such as salvage, rebuilt, flood or lemon law buyback, which reduce value and can affect insurance.</li>
+<li><strong>Refusal of an inspection</strong> or a long test drive.</li>
+<li><strong>Curbstoning:</strong> unlicensed dealers posing as private sellers, often selling several cars from the same phone number.</li>
+<li><strong>Odometer readings</strong> that do not fit the wear on pedals, seats and the steering wheel, or the history report.</li>
+</ul>
+<p>When in doubt, walk away. There will always be another car.</p>
+
+<h2>Certified pre-owned or regular used?</h2>
+<p>Certified pre-owned (CPO) cars are sold by franchised dealers, are usually only a few years old with lower mileage, and come with a manufacturer-backed inspection and an extended warranty. They often cost more than similar non-certified cars, so compare the price difference with what an independent extended warranty or a few years of repairs would cost. Read what the CPO warranty covers and for how long, because programs differ widely between brands.</p>
+<h2>Paperwork checklist</h2>
+<ul>
+<li>The signed title in the seller's name, with any lien released.</li>
+<li>A bill of sale showing the price, date, VIN, and buyer and seller details.</li>
+<li>An odometer disclosure, which federal law requires for most vehicles less than 20 years old.</li>
+<li>Any emissions or safety inspection certificate your state requires.</li>
+<li>Proof of insurance before you drive the car away.</li>
+</ul>
+<p>Register the car and pay any sales tax with your state's motor vehicle agency within the deadline, which is often 10 to 30 days.</p>
 ===FAQ===
 Q: What should I check when buying a used car?
 A: The vehicle history report, open recalls, service records, the car's condition in daylight, a proper test drive and an independent mechanic's inspection.
@@ -61,3 +103,7 @@ Q: What is a certified pre-owned car?
 A: A used car sold by a franchised dealer that has passed a manufacturer inspection and comes with an extended warranty, usually at a higher price.
 Q: Can I return a used car after buying it?
 A: Usually not. Most US states do not have a cooling-off period for car purchases, so check everything before you sign.
+Q: How many miles is too many for a used car?
+A: There is no single limit. A well-maintained car with 100,000 miles can be a better buy than a neglected one with 50,000. Service records and an inspection matter more than the number.
+Q: Should I buy a used car from a dealer or a private seller?
+A: Private sellers are often cheaper, while dealers offer more protections, financing and sometimes warranties. Either way, check the history and get an inspection.

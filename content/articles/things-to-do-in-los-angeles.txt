@@ -2,11 +2,14 @@ title: Things to Do in Los Angeles: Classic Sights, Beaches and Museums
 h1: Things to Do in Los Angeles: Classic Sights, Beaches, Museums and Tips
 desc: A practical guide to things to do in Los Angeles: Griffith Observatory, Hollywood, the Getty, beaches, theme parks, food markets, getting around and when to visit.
 category: culture
+icon: pin
 excerpt: Los Angeles is huge and spread out, so it pays to plan by area. Here are the classic sights, free museums, beaches and day trips, with tips on getting around and when to go.
 sources: Discover Los Angeles (official visitor site)|https://www.discoverlosangeles.com/;; Griffith Observatory|https://griffithobservatory.org/;; The Getty|https://www.getty.edu/visit/;; LA Metro|https://www.metro.net/
 related: 323-area-code-location-cities-served-lookup, 2026-winter-olympics-location-schedule-sports-updates
 ---
 <p>Opening hours, prices and reservation rules change, so check each place's official website before you go.</p>
+
+<!--FIG checklist | Free things to do in Los Angeles | Griffith Observatory building and grounds (parking is paid);The Getty Center and Getty Villa (timed reservations, paid parking);The Broad contemporary art museum (reserve free tickets);Santa Monica Pier and Venice Beach boardwalk;Hollywood Walk of Fame and TCL Chinese Theatre forecourt;Hiking in Griffith Park and the Santa Monica Mountains | Many top sights are free. Parking and special exhibitions usually cost extra.-->
 
 <h2>Hollywood and the hills</h2>
 <ul>
@@ -25,6 +28,8 @@ related: 323-area-code-location-cities-served-lookup, 2026-winter-olympics-locat
 <li><strong>The Huntington</strong> in San Marino: library, art collections and botanical gardens.</li>
 <li><strong>California Science Center</strong> in Exposition Park, home of the Space Shuttle Endeavour.</li>
 </ul>
+
+<p><strong>Tip:</strong> a Los Angeles Public Library card can give access to free museum passes through the library's Discover and Go program, plus other perks. Check the library website for current offers. New museums are also opening, including the Lucas Museum of Narrative Art in Exposition Park, which was scheduled to open in 2026; check its website for opening details and tickets.</p>
 
 <h2>Beaches</h2>
 <ul>
@@ -50,12 +55,34 @@ related: 323-area-code-location-cities-served-lookup, 2026-winter-olympics-locat
 <li>Day trips: Santa Barbara, Palm Springs, Joshua Tree National Park, or Catalina Island by ferry.</li>
 </ul>
 
+<h2>Sample three-day plan</h2>
+<!--FIG timeline | Three days in Los Angeles | Day 1, morning=Hollywood Walk of Fame and TCL Chinese Theatre before the crowds;Day 1, afternoon=Griffith Park hike and Griffith Observatory at sunset;Day 2, morning=The Getty Center for art, gardens and views;Day 2, afternoon=Santa Monica Pier and a walk or bike ride to Venice Beach;Day 3, morning=Downtown: Grand Central Market, The Broad and Walt Disney Concert Hall;Day 3, afternoon=Little Tokyo, Olvera Street or a studio tour | Group sights by area to cut down on driving time.-->
+
 <h2>Getting around</h2>
 <ul>
 <li>LA is spread out and traffic is heavy. Group your plans by area to reduce driving time.</li>
 <li><strong>LA Metro</strong> trains and buses reach downtown, Hollywood, Universal City, Santa Monica, Pasadena and other areas, and are usually much cheaper than taxis. Use a TAP card or contactless payment as supported.</li>
 <li>Ride-hailing apps are widely used; driving gives flexibility but expect to pay for parking at many attractions.</li>
 </ul>
+
+<h2>Where to stay</h2>
+<ul>
+<li><strong>Santa Monica:</strong> beach, walkable streets and the Metro E Line to downtown; usually more expensive.</li>
+<li><strong>Hollywood:</strong> central for sightseeing and nightlife, with a Metro B Line station.</li>
+<li><strong>Downtown LA:</strong> good transport links, museums, arenas and food halls.</li>
+<li><strong>West Hollywood and Beverly Hills:</strong> stylish, central and pricey.</li>
+<li><strong>Pasadena:</strong> quieter, with historic streets, the Rose Bowl and the Huntington nearby.</li>
+</ul>
+<h2>Safety and practical tips</h2>
+<ul>
+<li>Do not leave valuables visible in parked cars; car break-ins are common at tourist spots and trailheads.</li>
+<li>Carry water and sunscreen on hikes, and check fire warnings and trail closures in dry seasons.</li>
+<li>Book popular attractions, studio tours and timed museum entries ahead.</li>
+<li>Download the Transit or Google Maps app for Metro routes and real-time arrivals.</li>
+</ul>
+
+<h2>Sports and events</h2>
+<p>Los Angeles has teams in every major US league, including the Dodgers (baseball) at Dodger Stadium, the Lakers and Clippers (basketball), the Rams and Chargers (football) at SoFi Stadium in Inglewood, and the Kings (hockey). Big annual events include the Rose Parade in Pasadena on New Year's Day and awards season early in the year.</p>
 
 <h2>When to visit</h2>
 <p>LA is mild most of the year. Spring and fall usually bring pleasant temperatures and fewer crowds. Early summer can be gray near the coast ("June Gloom"), and late summer and fall can be hot inland, with occasional wildfire smoke. Winter is the rainy season, though rain is limited. The city will also host the <strong>2028 Summer Olympics</strong>.</p>
@@ -69,3 +96,7 @@ Q: Do I need a car in Los Angeles?
 A: Not always. LA Metro covers many visitor areas, but a car or ride-hailing is often needed for beaches, Malibu and day trips.
 Q: When is the best time to visit Los Angeles?
 A: Spring and fall usually offer the best weather and fewer crowds.
+Q: How many days do you need in Los Angeles?
+A: Three to four days covers the main sights if you group them by area. A week lets you add beaches, theme parks and day trips.
+Q: What is the best area to stay in Los Angeles for first-time visitors?
+A: Santa Monica, Hollywood and Downtown LA are popular for their transport links and sights. Choose based on whether you prefer beaches, nightlife or museums.

@@ -105,7 +105,7 @@ def load_articles():
             "excerpt": meta.get("excerpt", desc), "category": cat, "published": meta["published"],
             "updated": meta.get("updated", "2026-12-24"), "body": body.strip(), "faqs": faqs,
             "sources": sources, "words": words, "minutes": max(2, math.ceil(words / 230)),
-            "tool": meta.get("tool", ""), "related": [s.strip() for s in meta.get("related", "").split(",") if s.strip()],
+            "tool": meta.get("tool", ""), "icon": meta.get("icon", ""), "related": [s.strip() for s in meta.get("related", "").split(",") if s.strip()],
         })
     return arts
 
@@ -169,12 +169,13 @@ def page(path, title, desc, content, *, og_type="website", image=None, schema=No
 {ld}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap topbar-row"><span>Plain-English guides, checked against official sources</span><nav aria-label="Site"><a href="/about">About</a><a href="/editorial-guidelines">Editorial guidelines</a><a href="/contact">Contact</a></nav></div></div>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="logo" href="/" aria-label="{NAME} home"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1d3557"/><text x="16" y="23.5" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#fff">G</text></svg><span>General<b>Pedia</b></span></a>
-    <form class="search" action="/search" role="search"><input type="search" name="q" placeholder="Search GeneralPedia" aria-label="Search GeneralPedia" autocomplete="off"><button type="submit" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></form>
+    <a class="logo" href="/" aria-label="{NAME} home"><svg width="40" height="40" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1d3557"/><text x="16" y="23.5" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#fff">G</text></svg><span class="logo-text"><span>General<b>Pedia</b></span><small>{TAGLINE}</small></span></a>
+    <form class="search" action="/search" role="search"><input type="search" name="q" placeholder="Search articles" aria-label="Search GeneralPedia" autocomplete="off"><button type="submit" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></form>
   </div>
-  <nav class="wrap cat-nav" aria-label="Topics">{nav}</nav>
+  <nav class="main-nav" aria-label="Topics"><div class="wrap nav-row"><a href="/">Home</a>{nav}</div></nav>
 </header>
 <main id="main">
 {content}
@@ -194,12 +195,81 @@ def page(path, title, desc, content, *, og_type="website", image=None, schema=No
 """
 
 
+def thumb(a, cls="thumb", lazy=True):
+    lz = 'loading="lazy" ' if lazy else 'fetchpriority="high" '
+    return (f'<a class="{cls}" href="/{a["slug"]}" tabindex="-1" aria-hidden="true"><img src="/img/{a["slug"]}-thumb.webp" '
+            f'width="640" height="360" alt="" {lz}decoding="async"></a>')
+
+
 def card(a, small=False):
     cname, color, _ = CATS[a["category"]]
-    return (f'<article class="card{" card-sm" if small else ""}"><a class="card-cat" href="/category/{a["category"]}" style="--c:{color}">{esc(cname)}</a>'
+    return (f'<article class="card{" card-sm" if small else ""}">{thumb(a)}<div class="card-body">'
+            f'<a class="card-cat" href="/category/{a["category"]}" style="--c:{color}">{esc(cname)}</a>'
             f'<h3><a href="/{a["slug"]}">{esc(a["h1"])}</a></h3>'
             + ("" if small else f'<p>{esc(a["excerpt"])}</p>')
-            + f'<div class="card-meta">Updated {fmt_date(a["updated"])} · {a["minutes"]} min read</div></article>')
+            + f'<div class="card-meta">{fmt_date(a["updated"])} · {a["minutes"]} min read</div></div></article>')
+
+
+def post_row(a):
+    """Classic blog list item: thumbnail left, text right."""
+    cname, color, _ = CATS[a["category"]]
+    return (f'<article class="post-row">{thumb(a, "row-thumb")}<div class="row-body">'
+            f'<a class="card-cat" href="/category/{a["category"]}" style="--c:{color}">{esc(cname)}</a>'
+            f'<h2 class="row-title"><a href="/{a["slug"]}">{esc(a["h1"])}</a></h2>'
+            f'<div class="card-meta">By {NAME} team · {fmt_date(a["updated"])} · {a["minutes"]} min read</div>'
+            f'<p>{esc(a["excerpt"])}</p><a class="read-more" href="/{a["slug"]}">Read more<span class="sr"> about {esc(a["h1"])}</span> &rarr;</a></div></article>')
+
+
+def sidebar(arts, current=None, toc_html=""):
+    latest = sorted(arts, key=lambda x: (x["updated"], x["published"]), reverse=True)
+    recent = [x for x in latest if x["slug"] != current][:5]
+    rec = "".join(f'<li><a class="mini" href="/{x["slug"]}"><img src="/img/{x["slug"]}-thumb.webp" width="96" height="54" alt="" loading="lazy" decoding="async"><span>{esc(x["h1"])}</span></a></li>' for x in recent)
+    cats = "".join(f'<li><a href="/category/{c}">{esc(CATS[c][0])}</a><span>{sum(1 for x in arts if x["category"] == c)}</span></li>' for c in CAT_ORDER)
+    return f"""<aside class="sidebar">
+  {toc_html}
+  <section class="widget"><h2 class="widget-title">Search</h2><form class="search" action="/search" role="search"><input type="search" name="q" placeholder="Search articles" aria-label="Search articles"><button type="submit">Go</button></form></section>
+  <section class="widget"><h2 class="widget-title">Recent posts</h2><ul class="mini-list">{rec}</ul></section>
+  <section class="widget"><h2 class="widget-title">Categories</h2><ul class="cat-list">{cats}</ul></section>
+  <section class="widget widget-about"><h2 class="widget-title">About {NAME}</h2><p>We write plain-English guides to everyday questions and check them against official sources. <a href="/editorial-guidelines">How we work</a>.</p></section>
+</aside>"""
+
+
+FIG_RE = re.compile(r"<!--FIG\s+(\w+)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*-->", re.S)
+
+
+def render_figures(a, body):
+    import images
+    color = CATS[a["category"]][1]
+    n = [0]
+
+    def rep(m):
+        n[0] += 1
+        kind, title, data, cap = m.groups()
+        name = f"{a['slug']}-fig{n[0]}.webp"
+        path = os.path.join(OUT, "img", name)
+        sig = "|".join((kind, title, data, color, images.__dict__.get("VERSION", "1")))
+        stamp = os.path.join(ROOT, ".cache", name + ".sig")
+        if not (os.path.exists(path) and os.path.exists(stamp) and open(stamp, encoding="utf-8").read() == sig):
+            images.figure(path, kind, title, data, color)
+            open(stamp, "w", encoding="utf-8").write(sig)
+        from PIL import Image
+        w, h = Image.open(path).size
+        return (f'<figure class="fig"><img src="/img/{name}" width="{w}" height="{h}" loading="lazy" decoding="async" '
+                f'alt="{esc(title)}: {esc(cap)}"><figcaption>{esc(cap)}</figcaption></figure>')
+    return FIG_RE.sub(rep, body)
+
+
+def ensure_featured(a):
+    import images
+    cname, color, _ = CATS[a["category"]]
+    icon = a["icon"] or images.CAT_ICON[a["category"]]
+    p = os.path.join(OUT, "img", f"{a['slug']}.webp")
+    stamp = os.path.join(ROOT, ".cache", a["slug"] + ".sig")
+    sig = "|".join((a["h1"], cname, color, icon, getattr(images, "VERSION", "1")))
+    if not (os.path.exists(p) and os.path.exists(stamp) and open(stamp, encoding="utf-8").read() == sig):
+        images.featured(p, os.path.join(OUT, "og", f"{a['slug']}.png"), os.path.join(OUT, "img", f"{a['slug']}-thumb.webp"),
+                        a["h1"], cname, color, icon)
+        open(stamp, "w", encoding="utf-8").write(sig)
 
 
 def org_schema():
@@ -211,17 +281,21 @@ def org_schema():
 # ---------------------------------------------------------------- pages
 def build_article(a, arts_by_slug, all_arts):
     cname, color, _ = CATS[a["category"]]
-    body, toc = add_toc(a["body"])
-    toc_html = ""
+    ensure_featured(a)
+    body = render_figures(a, a["body"])
+    body, toc = add_toc(body)
+    toc_box = ""
     if len(toc) >= 3:
-        toc_html = '<nav class="toc" aria-label="On this page"><h2>On this page</h2><ol>' + \
-            "".join(f'<li><a href="#{h}">{esc(t)}</a></li>' for h, t in toc) + "</ol></nav>"
+        toc_box = ('<details class="toc-box" open><summary>Table of contents</summary><ol>' +
+                   "".join(f'<li><a href="#{h}">{esc(t)}</a></li>' for h, t in toc) + "</ol></details>")
+        first = body.find('<h2 id="')
+        body = body[:first] + toc_box + body[first:] if first >= 0 else toc_box + body
     notice = ""
     if a["category"] in YMYL:
         notice = f'<aside class="notice notice-{YMYL[a["category"]][0]}"><strong>Please note:</strong> {esc(YMYL[a["category"]][1])}</aside>'
     faq_html = ""
     if a["faqs"]:
-        faq_html = '<section class="faq"><h2 id="faq">Common questions</h2>' + "".join(
+        faq_html = '<section class="faq"><h2 id="faq">Frequently asked questions</h2>' + "".join(
             f'<details><summary>{esc(q)}</summary><p>{esc(ans)}</p></details>' for q, ans in a["faqs"]) + "</section>"
     src_html = ""
     if a["sources"]:
@@ -229,38 +303,51 @@ def build_article(a, arts_by_slug, all_arts):
             f'<li><a href="{esc(u)}" rel="noopener" target="_blank">{esc(l)}</a></li>' for l, u in a["sources"]) + "</ul></section>"
     rel = [arts_by_slug[s] for s in a["related"] if s in arts_by_slug]
     for x in all_arts:
-        if len(rel) >= 4:
+        if len(rel) >= 3:
             break
         if x["slug"] != a["slug"] and x["category"] == a["category"] and x not in rel:
             rel.append(x)
-    rel_html = '<section class="related"><h2>Related articles</h2><div class="grid grid-2">' + "".join(card(x, True) for x in rel[:4]) + "</div></section>" if rel else ""
+    for x in all_arts:
+        if len(rel) >= 3:
+            break
+        if x["slug"] != a["slug"] and x not in rel:
+            rel.append(x)
+    rel_html = '<section class="related"><h2>You may also like</h2><div class="grid grid-3">' + "".join(card(x, True) for x in rel[:3]) + "</div></section>"
     tool_html = ""
     if a["tool"]:
         tool_html = f'<div class="tool" data-tool="{esc(a["tool"])}"></div>'
         body = body.replace("<!--TOOL-->", tool_html) if "<!--TOOL-->" in body else tool_html + body
     published, updated = a["published"], a["updated"]
-    date_line = f'Updated <time datetime="{updated}">{fmt_date(updated)}</time>' if updated != published else f'Published <time datetime="{published}">{fmt_date(published)}</time>'
-    content = f"""<div class="wrap article-layout">
+    url = f"{SITE}/{a['slug']}"
+    share = (f'<div class="share"><span>Share:</span>'
+             f'<a href="https://www.facebook.com/sharer/sharer.php?u={url}" rel="noopener nofollow" target="_blank">Facebook</a>'
+             f'<a href="https://twitter.com/intent/tweet?url={url}" rel="noopener nofollow" target="_blank">X</a>'
+             f'<a href="https://www.linkedin.com/sharing/share-offsite/?url={url}" rel="noopener nofollow" target="_blank">LinkedIn</a>'
+             f'<a href="mailto:?subject={esc(a["h1"])}&amp;body={url}">Email</a></div>')
+    content = f"""<div class="wrap layout">
   <article class="article">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/category/{a["category"]}">{esc(cname)}</a></nav>
-    <a class="pill" href="/category/{a["category"]}" style="--c:{color}">{esc(cname)}</a>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>&rsaquo;</span> <a href="/category/{a["category"]}">{esc(cname)}</a></nav>
+    <a class="card-cat" href="/category/{a["category"]}" style="--c:{color}">{esc(cname)}</a>
     <h1>{esc(a["h1"])}</h1>
+    <div class="byline"><span class="avatar" aria-hidden="true">G</span><span>By <a href="/about">{NAME} team</a></span><span>Published <time datetime="{published}">{fmt_date(published)}</time></span><span>Updated <time datetime="{updated}">{fmt_date(updated)}</time></span><span>{a["minutes"]} min read</span></div>
+    <figure class="featured"><img src="/img/{a["slug"]}.webp" width="1200" height="675" alt="{esc(a["h1"])}" fetchpriority="high" decoding="async"></figure>
     <p class="dek">{esc(a["excerpt"])}</p>
-    <div class="byline">By <a href="/about">the {NAME} team</a> · {date_line} · {a["minutes"]} min read</div>
     {notice}
     <div class="prose">{body}</div>
     {faq_html}
     {src_html}
+    {share}
+    <section class="author-box"><span class="avatar avatar-lg" aria-hidden="true">G</span><div><h2>About the {NAME} team</h2><p>We are a small editorial team that writes and updates plain-English guides on everyday topics. Facts are checked against official and primary sources listed on each page, and articles are reviewed when rules or products change. <a href="/editorial-guidelines">Read our editorial guidelines</a>.</p></div></section>
     <p class="feedback">Spotted a mistake or something out of date? <a href="/contact">Tell us</a> and we will check it.</p>
     {rel_html}
   </article>
-  <aside class="sidebar">{toc_html}</aside>
+  {sidebar(all_arts, a["slug"])}
 </div>"""
-    url = f"{SITE}/{a['slug']}"
-    image = f"{SITE}/og/{a['slug']}.png"
+    image = f"{SITE}/img/{a['slug']}.webp"
     schema = [
         {"@context": "https://schema.org", "@type": "Article", "headline": a["h1"], "description": a["desc"],
-         "image": [image], "datePublished": published, "dateModified": updated, "inLanguage": "en",
+         "image": [image, f"{SITE}/og/{a['slug']}.png"], "datePublished": published, "dateModified": updated, "inLanguage": "en",
+         "wordCount": a["words"], "articleSection": cname,
          "mainEntityOfPage": url, "author": {"@type": "Organization", "name": f"{NAME} team", "url": SITE + "/about"},
          "publisher": {"@type": "Organization", "name": NAME, "logo": {"@type": "ImageObject", "url": SITE + "/apple-touch-icon.png"}}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -268,47 +355,55 @@ def build_article(a, arts_by_slug, all_arts):
             {"@type": "ListItem", "position": 2, "name": cname, "item": f"{SITE}/category/{a['category']}"},
             {"@type": "ListItem", "position": 3, "name": a["h1"], "item": url}]},
     ]
-    extra = ""
+    extra = '<link rel="preload" as="image" href="/img/' + a["slug"] + '.webp">'
     if a["tool"]:
-        extra = '<script src="/assets/tools.js?v=' + STYLE_VER + '" defer></script>'
-    return page(f"/{a['slug']}", a["title"], a["desc"], content, og_type="article", image=image, schema=schema, extra_head=extra)
+        extra += '<script src="/assets/tools.js?v=' + STYLE_VER + '" defer></script>'
+    return page(f"/{a['slug']}", a["title"], a["desc"], content, og_type="article", image=f"{SITE}/og/{a['slug']}.png", schema=schema, extra_head=extra)
 
 
 def build_home(arts):
     latest = sorted(arts, key=lambda x: (x["updated"], x["published"]), reverse=True)
-    tiles = ""
-    for c in CAT_ORDER:
-        items = [x for x in latest if x["category"] == c]
-        cname, color, cdesc = CATS[c]
-        tiles += (f'<section class="tile" style="--c:{color}"><h2><a href="/category/{c}">{esc(cname)}</a> <span>{len(items)}</span></h2>'
-                  f'<p>{esc(cdesc)}</p><ul>' + "".join(f'<li><a href="/{x["slug"]}">{esc(x["h1"])}</a></li>' for x in items[:4]) +
-                  f'</ul><a class="more" href="/category/{c}">All {esc(cname.lower())} articles</a></section>')
-    content = f"""<section class="hero"><div class="wrap">
-  <h1>{TAGLINE}</h1>
-  <p>Practical guides and explainers on cars, money, health, food, pets, culture and everyday tasks, written in plain English and checked against official sources.</p>
-  <form class="search search-lg" action="/search" role="search"><input type="search" name="q" placeholder="What do you want to know?" aria-label="Search GeneralPedia"><button type="submit">Search</button></form>
-</div></section>
-<div class="wrap">
-  <h2 class="section-title">Browse by topic</h2>
-  <div class="tiles">{tiles}</div>
-  <h2 class="section-title">Recently updated</h2>
-  <div class="grid grid-3">{"".join(card(x) for x in latest[:9])}</div>
+    top = latest[0]
+    cname, color, _ = CATS[top["category"]]
+    hero = (f'<article class="hero-post"><a class="hero-img" href="/{top["slug"]}" tabindex="-1" aria-hidden="true"><img src="/img/{top["slug"]}.webp" width="1200" height="675" alt="" fetchpriority="high" decoding="async"></a>'
+            f'<div class="hero-body"><a class="card-cat" href="/category/{top["category"]}" style="--c:{color}">{esc(cname)}</a>'
+            f'<h2><a href="/{top["slug"]}">{esc(top["h1"])}</a></h2><p>{esc(top["excerpt"])}</p>'
+            f'<div class="card-meta">By {NAME} team · {fmt_date(top["updated"])} · {top["minutes"]} min read</div></div></article>')
+    picks = "".join(card(x, True) for x in latest[1:4])
+    rows = "".join(post_row(x) for x in latest[4:24])
+    content = f"""<div class="wrap">
+  <h1 class="sr">{NAME}: {TAGLINE}</h1>
+  <section class="home-top">{hero}<div class="grid grid-3 picks">{picks}</div></section>
+</div>
+<div class="wrap layout">
+  <div class="main-col">
+    <h2 class="section-title">Latest articles</h2>
+    {rows}
+    <p class="more-cats">More in: {" · ".join(f'<a href="/category/{c}">{esc(CATS[c][0])}</a>' for c in CAT_ORDER)}</p>
+  </div>
+  {sidebar(arts)}
 </div>"""
     schema = [org_schema(), {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/",
                              "potentialAction": {"@type": "SearchAction", "target": SITE + "/search?q={search_term_string}",
                                                  "query-input": "required name=search_term_string"}}]
-    return page("/", f"{NAME}: {TAGLINE}", SITE_DESC[:155], content, schema=schema)
+    for x in latest[:6]:
+        ensure_featured(x)
+    return page("/", f"{NAME}: {TAGLINE}", SITE_DESC[:155], content, schema=schema,
+                extra_head=f'<link rel="preload" as="image" href="/img/{top["slug"]}.webp">')
 
 
 def build_category(c, arts):
     cname, color, cdesc = CATS[c]
-    items = sorted([x for x in arts if x["category"] == c], key=lambda x: x["h1"].lower())
+    items = sorted([x for x in arts if x["category"] == c], key=lambda x: (x["updated"], x["h1"]), reverse=True)
     note = f'<aside class="notice notice-{YMYL[c][0]}">{esc(YMYL[c][1])}</aside>' if c in YMYL else ""
-    content = f"""<div class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> {esc(cname)}</nav>
-  <header class="cat-head" style="--c:{color}"><h1>{esc(cname)}</h1><p>{esc(cdesc)}</p></header>
-  {note}
-  <div class="grid grid-2">{"".join(card(x) for x in items)}</div>
+    content = f"""<div class="wrap layout">
+  <div class="main-col">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>&rsaquo;</span> {esc(cname)}</nav>
+    <header class="cat-head" style="--c:{color}"><h1>{esc(cname)}</h1><p>{esc(cdesc)}</p></header>
+    {note}
+    {"".join(post_row(x) for x in items)}
+  </div>
+  {sidebar(arts)}
 </div>"""
     desc = f"{cdesc} {len(items)} articles on GeneralPedia."[:155]
     return page(f"/category/{c}", f"{cname} | {NAME}", desc, content,
@@ -447,23 +542,21 @@ def main():
     if os.path.exists(OUT):
         keep_og = os.path.join(OUT, "og")
         for name in os.listdir(OUT):
-            if name == "og":
+            if name in ("og", "img"):
                 continue
             p = os.path.join(OUT, name)
             shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
     os.makedirs(os.path.join(OUT, "og"), exist_ok=True)
+    os.makedirs(os.path.join(OUT, "img"), exist_ok=True)
+    os.makedirs(os.path.join(ROOT, ".cache"), exist_ok=True)
+    for a in arts:
+        ensure_featured(a)
     shutil.copytree(ASSETS, os.path.join(OUT, "assets"), dirs_exist_ok=True)
     for f in ["favicon.ico", "favicon.svg", "favicon.png", "apple-touch-icon.png", "site.webmanifest",
               "wte-verify-6dYhvM10FomDpzzmxHSDl4jUF09eIlFoWunNboaV.txt"]:
         shutil.copy(os.path.join(ROOT, "gp", "brand", f), os.path.join(OUT, f))
     for a in arts:
         write(f"{a['slug']}.html", build_article(a, by_slug, arts))
-        og = os.path.join(OUT, "og", f"{a['slug']}.png")
-        stamp = os.path.join(OUT, "og", f".{a['slug']}.sig")
-        sig = a["h1"] + a["category"]
-        if not os.path.exists(og) or not os.path.exists(stamp) or open(stamp, encoding="utf-8").read() != sig:
-            og_image(og, a["h1"], CATS[a["category"]][0], CATS[a["category"]][1])
-            open(stamp, "w", encoding="utf-8").write(sig)
     if not os.path.exists(os.path.join(OUT, "og", "default.png")):
         og_image(os.path.join(OUT, "og", "default.png"), TAGLINE, NAME, "#1d3557")
     write("index.html", build_home(arts))

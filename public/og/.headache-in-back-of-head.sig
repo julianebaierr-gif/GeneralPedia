@@ -1,1 +1,0 @@
-Headache in the Back of the Head: Common Causes, Relief and Warning Signshealth

@@ -2,10 +2,13 @@ title: Headache in the Back of the Head: Common Causes and Relief
 h1: Headache in the Back of the Head: Common Causes, Relief and Warning Signs
 desc: Why headaches happen at the back of the head, from tension and posture to migraine and occipital neuralgia, what helps, and when to get urgent care.
 category: health
+icon: medical
 excerpt: Pain at the back of the head is most often a tension-type headache linked to tight neck and shoulder muscles. Here are the common causes, what eases them, and the symptoms that mean you should get urgent help.
 sources: NHS: Headaches|https://www.nhs.uk/conditions/headaches/;; NHS: Tension headaches|https://www.nhs.uk/conditions/tension-headaches/;; NINDS: Headache|https://www.ninds.nih.gov/health-information/disorders/headache;; Cleveland Clinic: Occipital neuralgia|https://my.clevelandclinic.org/health/diseases/23072-occipital-neuralgia
 related: how-to-stop-snoring-what-do-common, sinus-infection-symptoms-main-causes-diagnosis-recovery
 ---
+<p>A headache at the back of the head is one of the most common kinds of head pain. In most people it comes from tight muscles in the neck and shoulders, poor posture or a tension-type headache, and it eases with simple measures. Less often it is caused by an irritated nerve, a migraine or, rarely, something that needs urgent care. This guide explains how the common causes feel, what you can do yourself, and the warning signs that mean you should get help straight away.</p>
+
 <aside class="keyfacts"><h2>Get urgent help</h2><p>Call your emergency number or go to an emergency department for a sudden, extremely severe headache ("the worst ever"), a headache after a head injury, or a headache with a stiff neck and fever, confusion, weakness, numbness, slurred speech, loss of vision, a seizure or fainting.</p></aside>
 
 <h2>Common causes</h2>
@@ -20,7 +23,11 @@ related: how-to-stop-snoring-what-do-common, sinus-infection-symptoms-main-cause
 <h3>Medication-overuse headache</h3>
 <p>Taking painkillers on many days each month can itself cause daily headaches. If you are using painkillers for headaches more than two or three days a week, talk to a doctor.</p>
 <h3>Other causes</h3>
-<p>Poor sleep, sleep apnoea (which can cause morning headaches, see our guide to <a href="/how-to-stop-snoring-what-do-common">snoring</a>), dehydration, high blood pressure in rare severe cases, and exercise or sex-related headaches. Rarely, a headache at the back of the head is a sign of something serious, which is why the warning signs above matter.</p>
+<p>Poor sleep, sleep apnea (which can cause morning headaches, see our guide to <a href="/how-to-stop-snoring-what-do-common">snoring</a>), dehydration, high blood pressure in rare severe cases, and exercise or sex-related headaches. Rarely, a headache at the back of the head is a sign of something serious, which is why the warning signs above matter.</p>
+
+<h2>Telling the common causes apart</h2>
+<!--FIG compare | Tension headache vs occipital neuralgia | Tension-type headache=Dull, pressing or tight band of pain,Both sides of the head and back of the neck,Builds slowly and can last hours or days,Linked to stress, posture and poor sleep,Usually eases with rest and simple painkillers;Occipital neuralgia=Sharp, shooting, electric or stabbing pain,Usually one side, from the base of the skull over the scalp,Comes in short bursts, often with a tender spot,Scalp can be sensitive to touch, such as brushing hair,Often needs a doctor's assessment | Two causes of pain at the back of the head that feel quite different.-->
+<p>A <strong>cervicogenic headache</strong> starts in the neck itself, from the joints, discs or muscles of the upper spine. The pain usually begins at the back of the neck on one side and spreads forwards, sometimes to the forehead or behind the eye, and it is often brought on or worsened by certain neck movements or holding the head in one position. Studies suggest tension-type headache is far more common than either occipital neuralgia or cervicogenic headache.</p>
 
 <h2>What helps</h2>
 <ul>
@@ -33,6 +40,21 @@ related: how-to-stop-snoring-what-do-common, sinus-infection-symptoms-main-cause
 <li>For frequent headaches, keeping a headache diary of timing, food, sleep and triggers helps you and your doctor find a pattern.</li>
 </ul>
 
+<h3>Posture and desk habits</h3>
+<!--FIG checklist | Desk and phone habits that ease neck-related headaches | Raise your screen so the top is level with your eyes;Keep your shoulders relaxed and elbows close to your body;Hold your phone up instead of looking down at it;Take a short break to move every 30 to 45 minutes;Use a pillow that keeps your neck in line with your spine;Do gentle neck and shoulder stretches each day | Small changes to posture reduce strain on the neck muscles at the base of the skull.-->
+<h3>Gentle stretches to try</h3>
+<p>If your doctor has ruled out a serious cause, these simple stretches can relieve tight neck muscles. Move slowly, stop if anything causes sharp pain, tingling or dizziness, and hold each position for 15 to 30 seconds.</p>
+<ul>
+<li><strong>Chin tuck:</strong> sit tall and gently draw your chin straight back, as if making a double chin, then relax.</li>
+<li><strong>Side bend:</strong> tilt your ear toward your shoulder without lifting the shoulder, then repeat on the other side.</li>
+<li><strong>Shoulder rolls:</strong> roll your shoulders up, back and down slowly, five to ten times.</li>
+<li><strong>Upper back stretch:</strong> clasp your hands in front of you and round your upper back, pushing your hands forward.</li>
+</ul>
+<p>A physical therapist can give you a program tailored to your neck, which is often one of the most effective treatments for cervicogenic headache.</p>
+
+<h3>Keep a headache diary</h3>
+<p>Writing down when headaches start, how long they last, what you were doing, what you ate and drank, how you slept, and what you took for the pain helps you spot triggers. It is also very useful for your doctor, especially if you are using painkillers on several days a week.</p>
+
 <h2>When to see a doctor</h2>
 <ul>
 <li>Headaches that are getting more frequent or severe, or wake you up.</li>
@@ -42,6 +64,9 @@ related: how-to-stop-snoring-what-do-common, sinus-infection-symptoms-main-cause
 <li>Headaches that do not respond to simple painkillers.</li>
 </ul>
 <p>Doctors diagnose most headaches from the description and an examination. Scans are only needed when there are warning signs.</p>
+
+<h2>Treatments a doctor may suggest</h2>
+<p>For frequent tension-type headaches, a doctor may suggest physical therapy, stress-management techniques, and, if needed, preventive medicine taken daily. For occipital neuralgia, options include nerve blocks (an injection of local anesthetic, sometimes with a steroid, near the nerve), and medicines originally developed for epilepsy or depression that calm nerve pain. Cervicogenic headache often responds to physical therapy and, in some cases, injections into the neck joints. Migraine has its own specific acute and preventive treatments. Your doctor will choose based on the type of headache, how often it happens and your general health.</p>
 ===FAQ===
 Q: What causes a headache at the back of the head?
 A: Most often a tension-type headache or strain from the neck and posture. Migraine and occipital neuralgia can also cause pain there.
@@ -51,3 +76,7 @@ Q: Can bad posture cause headaches?
 A: Yes. Long periods looking down at screens can strain the upper neck and cause pain that spreads to the back of the head.
 Q: Can painkillers make headaches worse?
 A: Taking them on many days each month can cause medication-overuse headaches. Talk to a doctor if you need them more than two or three days a week.
+Q: How do I know if my headache is from my neck?
+A: Neck-related headaches often start at the back of the neck, are worse with certain neck movements or positions, and may come with a stiff, tender neck. A doctor or physical therapist can confirm it.
+Q: What is occipital neuralgia?
+A: Irritation of the occipital nerves that run from the top of the neck over the scalp. It causes sharp, shooting pain at the base of the skull and over the back of the head.

@@ -2,10 +2,13 @@ title: How to Get Insurance Quotes and Compare Them Properly
 h1: How to Get Insurance Quotes and Compare Them Properly
 desc: How to get car, home and life insurance quotes, what information insurers ask for, how to compare coverage rather than just price, and ways to lower your premium.
 category: finance
+icon: shield
 excerpt: The cheapest insurance quote is not always the best deal. Here is how to gather quotes, what to have ready, how to compare like with like, and legitimate ways to bring the price down.
 sources: NAIC: Consumer insurance guides|https://content.naic.org/consumer.htm;; Insurance Information Institute: Auto insurance basics|https://www.iii.org/insurance-basics/auto-insurance;; USA.gov|https://www.usa.gov/
 related: whole-life-insurance-contribution-limits-rules-deadlines, professional-liability-insurance-contribution-limits-rules-deadlines
 ---
+<p>Insurance prices for the same driver, home or person can differ by hundreds of dollars a year between companies, because each insurer weighs risk differently. Shopping around is one of the simplest ways to save money, but only if you compare policies that cover the same things. This guide explains where to get quotes, what information to have ready, how to compare them fairly, and the honest ways to bring the price down.</p>
+
 <h2>Ways to get quotes</h2>
 <ul>
 <li><strong>Directly from insurers</strong>, online or by phone.</li>
@@ -22,6 +25,8 @@ related: whole-life-insurance-contribution-limits-rules-deadlines, professional-
 <h3>Life insurance</h3>
 <p>Age, health history, smoking, occupation and hobbies, the amount of cover and the term. Larger policies may need a medical exam.</p>
 <p>Answer honestly. Wrong information can lead to a claim being refused or a policy being canceled.</p>
+
+<!--FIG steps | Getting and comparing insurance quotes | Decide the coverage, limits and deductible you want before you start;Gather your details: drivers, vehicles, home features and claims history;Get at least three quotes from a mix of insurers, an agent and a comparison site;Line up the quotes with the same limits, deductibles and add-ons;Check each insurer's complaint record and financial strength;Ask about discounts, then choose and start the new policy before canceling the old one | Comparing like with like is the key to a fair comparison.-->
 
 <h2>Compare coverage, not just price</h2>
 <p>Two quotes can look similar but cover very different things. Line them up and check:</p>
@@ -43,11 +48,38 @@ related: whole-life-insurance-contribution-limits-rules-deadlines, professional-
 <li>Review cover each year and remove what you no longer need, such as collision cover on an old, low-value car.</li>
 </ul>
 
+<h2>What affects your price</h2>
+<p>Insurers use many factors to set prices, and the rules on which factors are allowed vary by state.</p>
+<ul>
+<li><strong>Car insurance:</strong> driving record, claims history, age and driving experience, the car's make and model, where you live and park, how far you drive, and in most states a credit-based insurance score.</li>
+<li><strong>Home insurance:</strong> the cost to rebuild your home, the age and condition of the roof, wiring and plumbing, the local risk of storms, wildfire or theft, distance to a fire station, past claims and, in many states, credit history.</li>
+<li><strong>Life insurance:</strong> age, health, family medical history, smoking, the amount and length of cover, and dangerous jobs or hobbies.</li>
+</ul>
+<p>Some factors you can change, such as your deductible, your coverage choices, home security and your driving habits; others, such as your age, you cannot. A few insurers offer usage-based car insurance, which uses an app or device to track driving and can lower prices for careful drivers.</p>
+
+<!--FIG compare | Higher vs lower deductible | Higher deductible=Lower premium every month,More to pay yourself when you claim,Suits people with an emergency fund,Encourages you to skip small claims;Lower deductible=Higher premium every month,Less to pay when you claim,Suits tight budgets with little savings,Can cost more overall if you rarely claim | Choose a deductible you could pay tomorrow without borrowing.-->
+
 <h2>Switching insurers</h2>
 <p>Do not cancel your old policy until the new one has started, to avoid a gap in cover. For car insurance, a lapse can raise future prices and, in most states, driving uninsured is illegal.</p>
 
 <h2>Where to get help</h2>
 <p>Each US state has an insurance department that licenses insurers and agents, handles complaints and publishes consumer guides. The National Association of Insurance Commissioners (NAIC) links to all of them.</p>
+
+<h2>Red flags when shopping</h2>
+<ul>
+<li>A price far below every other quote, which may mean missing coverage or an unlicensed seller. Check the company and agent are licensed with your state insurance department.</li>
+<li>Pressure to buy immediately or to pay in cash, gift cards or a money transfer app.</li>
+<li>Vague answers about what is excluded.</li>
+<li>Requests to leave out information, such as a driver in your household, to get a cheaper price. This can lead to a claim being refused.</li>
+</ul>
+
+<h2>How much coverage do you need?</h2>
+<h3>Car insurance</h3>
+<p>Every state except New Hampshire requires some form of liability insurance or proof that you can pay for damage you cause, and some states require extra coverage such as personal injury protection. State minimums are often low, for example $25,000 for injuries to one person, while the cost of a serious crash can be far higher. Many consumer guides suggest considering limits of at least $100,000 per person and $300,000 per accident if you can afford them, especially if you own a home or have savings to protect. Collision and comprehensive cover pay for damage to your own car and are usually required if you have a car loan or lease.</p>
+<h3>Home insurance</h3>
+<p>The dwelling limit should be enough to <em>rebuild</em> your home at today's building costs, which is not the same as its market value or the price you paid. Ask the insurer how they estimated the rebuild cost and whether the policy includes extended replacement cost for when prices rise after a disaster. Check personal property limits for valuables such as jewelry, and think about separate flood insurance, which standard policies do not cover. If you have a mortgage, your lender will set minimum requirements.</p>
+<h3>Life insurance</h3>
+<p>A common starting point is enough cover to replace several years of income and pay off major debts such as a mortgage, plus future costs like children's education. Term life insurance is usually the cheapest way to get a large amount of cover for a set number of years; see our guide to <a href="/whole-life-insurance-contribution-limits-rules-deadlines">whole life insurance</a> for how permanent policies compare.</p>
 ===FAQ===
 Q: How many insurance quotes should I get?
 A: At least three, from a mix of direct insurers, an independent agent and a comparison site, and again at renewal.
@@ -57,3 +89,9 @@ Q: Is the cheapest insurance quote the best?
 A: Not necessarily. Compare limits, deductibles, exclusions and the insurer's complaint record, not just the price.
 Q: When should I compare insurance quotes?
 A: Before buying, at each renewal, and after life changes such as moving, buying a car or adding a driver.
+Q: What information do I need for a car insurance quote?
+A: Details of each driver (license number, history, claims), each vehicle (year, make, model, VIN), where it is kept, yearly mileage and the coverage you want.
+Q: Does a higher deductible save money?
+A: It lowers your premium, but you pay more yourself when you claim. Choose a deductible you could afford to pay at short notice.
+Q: Does my credit affect my insurance price?
+A: In most states, insurers can use a credit-based insurance score to help set car and home insurance prices. A few states ban or limit this.

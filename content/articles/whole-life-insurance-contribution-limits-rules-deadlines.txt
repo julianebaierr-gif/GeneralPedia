@@ -2,10 +2,13 @@ title: Whole Life Insurance: How It Works, Costs and Term vs Whole
 h1: Whole Life Insurance: How It Works, Cash Value and Term vs Whole
 desc: Whole life insurance explained: fixed premiums, guaranteed death benefit, how cash value grows, policy loans, costs compared with term life, and who it suits.
 category: finance
+icon: shield
 excerpt: Whole life insurance covers you for life and builds a cash value, but costs many times more than term life for the same death benefit. Here is how it works and how to decide.
 sources: NAIC: Life insurance buyer's guide|https://content.naic.org/consumer.htm;; Insurance Information Institute: Life insurance basics|https://www.iii.org/insurance-basics/life-insurance;; FINRA: Investor information|https://www.finra.org/investors
 related: get-insurance-quotes-rates-financial-rules-key, roth-ira-calculator-how-works-formula-quick
 ---
+<p>Whole life insurance is often sold as both protection and savings in one product. That combination can be useful for some people, but it is also expensive and complicated, and policies are hard to compare. This guide explains how whole life works, how its cash value grows, what it costs compared with term life, the tax rules, the other types of permanent insurance, and the questions to ask before you sign anything.</p>
+
 <h2>What whole life insurance is</h2>
 <p>Whole life is a type of <strong>permanent life insurance</strong>. As long as you pay the premiums, it pays a death benefit whenever you die, and it builds up a savings element called <strong>cash value</strong>. It is different from <strong>term life insurance</strong>, which only covers you for a set period, such as 20 or 30 years, and has no cash value.</p>
 
@@ -25,19 +28,43 @@ related: get-insurance-quotes-rates-financial-rules-key, roth-ira-calculator-how
 <li><strong>Surrender the policy</strong> for its cash value, minus any surrender charges. Surrendering in the first years often returns less than you paid.</li>
 </ul>
 
+<!--FIG timeline | How cash value typically builds | Years 1 to 3=Most of the premium goes on commission, costs and insurance, cash value is small;Years 4 to 10=Cash value grows slowly, surrendering often returns less than you paid;Years 10 to 15=Cash value may finally exceed total premiums paid, depending on the policy;Later years=Guaranteed growth plus any dividends compound, loans become a larger option;At death=Beneficiaries receive the death benefit, minus any unpaid loans | A general pattern. Your policy illustration shows the real figures.-->
+
 <h2>Whole life vs term life</h2>
 <table><thead><tr><th></th><th>Term life</th><th>Whole life</th></tr></thead><tbody>
 <tr><td>Length of cover</td><td>Fixed period (e.g. 10 to 30 years)</td><td>Lifetime</td></tr>
 <tr><td>Premium for the same death benefit</td><td>Much lower</td><td>Many times higher</td></tr>
 <tr><td>Cash value</td><td>None</td><td>Yes, grows slowly</td></tr>
 <tr><td>Flexibility</td><td>Simple; can often convert to permanent</td><td>Loans and withdrawals possible</td></tr>
-<tr><td>Best for</td><td>Replacing income while children are young or a mortgage is outstanding</td><td>Lifelong needs such as estate planning or a dependant who needs care for life</td></tr>
+<tr><td>Best for</td><td>Replacing income while children are young or a mortgage is outstanding</td><td>Lifelong needs such as estate planning or a dependent who needs care for life</td></tr>
 </tbody></table>
+
+<h2>What it costs</h2>
+<p>For the same death benefit, whole life premiums are typically many times higher than term premiums. One published comparison for a healthy non-smoker buying $500,000 of cover put a whole life policy at about $540 a month against about $28 a month for a 20-year term policy. Exact prices depend on age, health, sex, the insurer and the policy design, so always get personalized quotes.</p>
+<!--FIG bars | Illustrative monthly premium for $500,000 of cover | 20-year term life=28;Whole life=540| | $ per month | Figures from one published comparison for a healthy non-smoker. Your quotes will differ.-->
+<p>The difference is the heart of the "buy term and invest the rest" argument: someone who buys term and invests the money they save each month in a retirement account may end up with more money and more cover during the years they need it most. The counter-argument is that whole life offers guarantees, forced saving and lifelong cover that term does not.</p>
+
+<h2>How cash value is taxed</h2>
+<ul>
+<li>Growth inside the policy is <strong>tax-deferred</strong>.</li>
+<li>The death benefit is generally paid to beneficiaries free of income tax.</li>
+<li>Policy loans are not usually taxable while the policy stays in force, but if the policy lapses or is surrendered with a loan outstanding, part of it can become taxable.</li>
+<li>Withdrawals up to the amount of premiums paid are generally tax-free; amounts above that can be taxable.</li>
+<li>If too much money is paid in too quickly, the policy can become a <strong>modified endowment contract (MEC)</strong>, which changes how loans and withdrawals are taxed and can add a 10% penalty before age 59 and a half.</li>
+</ul>
+
+<h2>Other types of permanent life insurance</h2>
+<ul>
+<li><strong>Universal life:</strong> flexible premiums and death benefit; cash value earns interest that can change.</li>
+<li><strong>Guaranteed universal life:</strong> mainly lifelong cover with little cash value, often cheaper than whole life.</li>
+<li><strong>Indexed universal life:</strong> cash value growth linked to a stock market index, with caps and floors.</li>
+<li><strong>Variable life:</strong> cash value invested in sub-accounts similar to mutual funds, with market risk.</li>
+</ul>
 
 <h2>Who whole life can suit</h2>
 <ul>
 <li>People who want cover that never expires, for example to leave money to heirs or pay estate costs.</li>
-<li>Parents of a dependant who will need support for life.</li>
+<li>Parents of a dependent who will need support for life.</li>
 <li>People who have already used other tax-advantaged savings, such as a 401(k) and <a href="/roth-ira-calculator-how-works-formula-quick">Roth IRA</a>, and want a conservative, guaranteed component.</li>
 </ul>
 <p>For most families whose main need is to replace income while children grow up, financial educators often point out that term life plus separate investing gives more cover for less money. The right answer depends on your goals, budget and health.</p>
@@ -50,6 +77,17 @@ related: get-insurance-quotes-rates-financial-rules-key, roth-ira-calculator-how
 <li>Most states give a "free look" period after purchase, often 10 to 30 days, to cancel for a full refund.</li>
 <li>Consider advice from a fee-only financial planner who does not earn a commission on the sale.</li>
 </ul>
+
+<h2>Questions to ask an agent</h2>
+<ul>
+<li>How much of my first-year premium goes to commission and costs?</li>
+<li>In which year does the guaranteed cash value exceed the total premiums I will have paid?</li>
+<li>What are the guaranteed and non-guaranteed values at 10, 20 and 30 years?</li>
+<li>What is the interest rate on policy loans, and how do loans affect dividends?</li>
+<li>What happens if I cannot pay the premium one year?</li>
+<li>How would the same death benefit cost with a term policy, and can that term policy be converted later?</li>
+</ul>
+<p>A good agent will answer these clearly and in writing. If the answers are vague, or you are pressured to replace an existing policy, take time to get a second opinion.</p>
 ===FAQ===
 Q: How does whole life insurance work?
 A: You pay fixed premiums for life. The policy pays a guaranteed death benefit and builds a cash value you can borrow against or withdraw.
@@ -59,3 +97,7 @@ Q: Can I cash out a whole life policy?
 A: Yes, by surrendering it for the cash value minus any surrender charges. In the early years this is often less than you paid in.
 Q: What happens if I stop paying whole life premiums?
 A: Options usually include using cash value to pay premiums, taking a reduced paid-up policy, or surrendering. The policy can lapse if cash value runs out.
+Q: How much more does whole life cost than term?
+A: Often many times more for the same death benefit. One published comparison put $500,000 of whole life at about $540 a month against about $28 for 20-year term.
+Q: Is whole life cash value taxed?
+A: Growth is tax-deferred, and the death benefit is usually income-tax free. Withdrawals above premiums paid, and loans on a lapsed policy, can be taxable.

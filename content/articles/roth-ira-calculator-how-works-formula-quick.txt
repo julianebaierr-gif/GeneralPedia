@@ -2,16 +2,17 @@ title: Roth IRA Calculator: Estimate Growth, Limits and Rules
 h1: Roth IRA Calculator: Estimate Your Growth and Understand the Rules
 desc: Estimate how a Roth IRA could grow with our simple calculator, plus the 2025 and 2026 contribution limits, income limits, and the rules for tax-free withdrawals.
 category: tools
+icon: calculator
 tool: roth-ira
 excerpt: A Roth IRA lets your savings grow and be withdrawn tax-free in retirement, if you follow the rules. Use the calculator to estimate growth, then check the contribution limits and withdrawal rules below.
 sources: IRS: Roth IRAs|https://www.irs.gov/retirement-plans/roth-iras;; IRS: Retirement topics, IRA contribution limits|https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits
 related: tax-brackets-2025-key-dates-holidays-full, whole-life-insurance-contribution-limits-rules-deadlines
 ---
 <aside class="notice notice-money"><strong>Please note:</strong> This page is general information, not financial or tax advice. The calculator shows an illustration based on the return you enter; real investment returns go up and down and are not guaranteed.</aside>
-<!--TOOL-->
 
 <h2>How the calculator works</h2>
 <p>It adds your yearly contribution at the start of each year and grows the balance by the return you enter, compounding once a year. For example, $7,000 a year for 30 years at an assumed 6% return grows to roughly $590,000, of which $210,000 is your contributions. At 4% it would be about $410,000. Small changes in return make a big difference over decades, so try a few different rates.</p>
+<!--TOOL-->
 
 <h2>What a Roth IRA is</h2>
 <p>A Roth IRA is an individual retirement account in the US. You contribute money you have already paid income tax on. Investments inside the account grow without yearly tax, and qualified withdrawals in retirement are tax-free. A traditional IRA works the other way round: contributions may be tax-deductible now, and withdrawals are taxed later.</p>
@@ -26,6 +27,18 @@ related: tax-brackets-2025-key-dates-holidays-full, whole-life-insurance-contrib
 <h2>Income limits</h2>
 <p>How much you can put into a Roth IRA depends on your modified adjusted gross income (MAGI). For 2025, the amount phases out between $150,000 and $165,000 for single filers and between $236,000 and $246,000 for married couples filing jointly; above the top of the range you cannot contribute directly. The ranges rise most years, so check the IRS page for the current year. Some higher earners use a "backdoor" Roth conversion, which has its own tax rules worth getting advice on.</p>
 
+<table><thead><tr><th>2026 filing status</th><th>Full contribution if MAGI is below</th><th>Partial contribution (phase-out)</th><th>No direct contribution at</th></tr></thead><tbody>
+<tr><td>Single or head of household</td><td>$153,000</td><td>$153,000 to $168,000</td><td>$168,000 or more</td></tr>
+<tr><td>Married filing jointly</td><td>$242,000</td><td>$242,000 to $252,000</td><td>$252,000 or more</td></tr>
+<tr><td>Married filing separately (lived with spouse)</td><td>None</td><td>$0 to $10,000</td><td>$10,000 or more</td></tr>
+</tbody></table>
+<p>Contributions for 2026 can be made until the tax filing deadline in April 2027.</p>
+
+<h2>How much a Roth IRA could grow</h2>
+<p>The biggest factors are how much you put in, how many years the money grows, and the return. The figures below assume $7,500 contributed at the start of every year for 30 years with a steady return, which real markets never deliver, so treat them as illustrations.</p>
+<!--FIG bars | $7,500 a year for 30 years at different returns | 4% a year=437460;6% a year=628512;8% a year=917595| | $ | Total contributed in each case: $225,000. Real returns go up and down.-->
+<p>Time matters even more than the return. At 6% a year, $7,500 a year from age 25 to 65 (40 years) grows to about $1.23 million, while starting at 35 (30 years) gives about $629,000. Ten extra years of saving adds $75,000 of contributions but roughly $600,000 more at the end.</p>
+
 <h2>Withdrawal rules</h2>
 <ul>
 <li><strong>Your contributions</strong> can be withdrawn at any time without tax or penalty.</li>
@@ -36,12 +49,34 @@ related: tax-brackets-2025-key-dates-holidays-full, whole-life-insurance-contrib
 
 <h2>Is a Roth IRA right for you?</h2>
 <p>A Roth often suits people who expect to be in a similar or higher tax bracket in retirement, younger savers, and anyone who values tax-free income later. A traditional IRA or workplace 401(k) can be better if you want a tax deduction now. Many people use both. Our guide to <a href="/tax-brackets-2025-key-dates-holidays-full">2025 tax brackets</a> can help you think about your current rate.</p>
+
+<h2>The five-year rules</h2>
+<p>Two different five-year rules apply. For earnings to be tax-free, your first Roth IRA must have been open for at least five tax years and you must be 59 and a half or meet another exception. Separately, money converted from a traditional IRA has its own five-year clock for the 10% penalty if you are under 59 and a half. Contributions themselves are never subject to either rule.</p>
+
+<h2>Backdoor Roth IRA</h2>
+<p>If your income is above the limit, a common strategy is the "backdoor Roth": you make a non-deductible contribution to a traditional IRA and then convert it to a Roth IRA. This is legal, but the pro-rata rule means existing pre-tax money in any traditional IRA can make part of the conversion taxable. Speak to a tax professional before trying it.</p>
+
+<h2>Roth IRA vs Roth 401(k)</h2>
+<p>Many employers offer a Roth option in their 401(k). It has much higher contribution limits than a Roth IRA, no income limit, and may come with an employer match (usually paid into the pre-tax side). A Roth IRA offers a wider choice of investments. Many people use both: first contribute enough to the 401(k) to get any match, then fund a Roth IRA, then add more to the 401(k).</p>
+
+<h2>How to open a Roth IRA</h2>
+<ol>
+<li>Choose a provider: most large brokerages, many banks and robo-advisors offer Roth IRAs, often with no account fee.</li>
+<li>Open the account online with your Social Security number, ID and bank details.</li>
+<li>Contribute, either as a lump sum or with automatic monthly transfers.</li>
+<li>Invest the money. Cash sitting in the account does not grow much; many people choose a low-cost target-date fund or broad index funds.</li>
+<li>Review once a year and increase your contribution when you get a raise.</li>
+</ol>
 ===FAQ===
 Q: How much can I put in a Roth IRA in 2026?
 A: $7,500, or $8,600 if you are 50 or older, subject to income limits and your earned income.
 Q: How much will my Roth IRA grow?
 A: It depends on how much you contribute, for how long, and investment returns, which vary. The calculator above gives an estimate for a steady return you choose.
 Q: Can I take money out of a Roth IRA early?
-A: You can withdraw your contributions at any time. Earnings withdrawn before age 59 and a half or before five years may be taxed and penalised unless an exception applies.
+A: You can withdraw your contributions at any time. Earnings withdrawn before age 59 and a half or before five years may be taxed and penalized unless an exception applies.
 Q: Do Roth IRAs have income limits?
 A: Yes. Direct contributions are reduced and then not allowed above certain income levels, which change each year.
+Q: What are the Roth IRA income limits for 2026?
+A: For single filers, contributions phase out between $153,000 and $168,000 of MAGI; for married couples filing jointly, between $242,000 and $252,000.
+Q: What is a backdoor Roth IRA?
+A: A non-deductible traditional IRA contribution that is then converted to a Roth IRA, used by people whose income is above the direct contribution limit.

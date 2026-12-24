@@ -2,10 +2,13 @@ title: Where Is Cape Verde? Location, Islands, Language and Facts
 h1: Where Is Cape Verde (Cabo Verde)? Location, Islands and Key Facts
 desc: Cape Verde (Cabo Verde) is an island country in the Atlantic Ocean off West Africa. Where it is, its islands, capital, language, climate, history and travel basics.
 category: culture
+icon: globe
 excerpt: Cabo Verde is a nation of ten volcanic islands in the Atlantic Ocean, about 570 km (350 miles) off the coast of Senegal in West Africa. Here are the key facts about its geography, people and history.
 sources: CIA World Factbook: Cabo Verde|https://www.cia.gov/the-world-factbook/countries/cabo-verde/;; Encyclopaedia Britannica: Cabo Verde|https://www.britannica.com/place/Cabo-Verde;; UNESCO: Cidade Velha|https://whc.unesco.org/en/list/1310
 related: 2026-winter-olympics-location-schedule-sports-updates, things-to-do-in-los-angeles
 ---
+<p>Cabo Verde (Cape Verde in English) is a small island nation off the coast of West Africa that many people have heard of but few can place on a map. It is known for its volcanic landscapes, beaches, music and large diaspora, and in recent years it has drawn more visitors and international attention, including in football. This guide explains where it is, its islands, climate, history, culture, economy and travel basics.</p>
+
 <div class="keyfacts"><h2>Quick facts</h2><ul>
 <li><strong>Official name:</strong> Republic of Cabo Verde (the government asked in 2013 that "Cabo Verde" be used in all languages)</li>
 <li><strong>Location:</strong> Atlantic Ocean, about 570 km (350 miles) west of Senegal</li>
@@ -27,6 +30,8 @@ related: 2026-winter-olympics-location-schedule-sports-updates, things-to-do-in-
 </ul>
 <p>Sal and Boa Vista are flat, with long sandy beaches and most of the beach resorts. Santo Antão is mountainous and green, popular for hiking. Fogo is dominated by Pico do Fogo, an active volcano and the country's highest point at about 2,829 m, which last erupted in 2014 to 2015. São Vicente's city of Mindelo is known for its music and its February Carnival.</p>
 
+<!--FIG facts | The islands of Cabo Verde | Sal=Flat and dry, long beaches, resorts and the main international airport;Boa Vista=Sand dunes, empty beaches and sea turtle nesting season;Santiago=The largest island, with the capital Praia and the old town of Cidade Velha;Fogo=Dominated by the active volcano Pico do Fogo, the country's highest point;Santo Antao=Green mountains and the best hiking;Sao Vicente=The port city of Mindelo, famous for music and Carnival | Brava, Maio and Sao Nicolau are quieter inhabited islands; Santa Luzia is uninhabited.-->
+
 <h2>Climate</h2>
 <p>The climate is warm and dry most of the year, with little rain and steady trade winds. The short rainy season, when rain does come, is usually around August to October. Droughts have shaped the islands' history, and many Cape Verdeans have emigrated, particularly to the United States (especially New England), Portugal and other European countries.</p>
 
@@ -36,12 +41,24 @@ related: 2026-winter-olympics-location-schedule-sports-updates, things-to-do-in-
 <h2>Culture</h2>
 <p>Cape Verdean culture blends African and Portuguese influences. Its best-known music is <strong>morna</strong>, a melancholy song style recognized by UNESCO as intangible cultural heritage and made world-famous by singer Cesária Évora. The national dish is <strong>cachupa</strong>, a slow-cooked stew of corn, beans and fish or meat.</p>
 
+<h2>Economy</h2>
+<p>With little farmland and few natural resources, Cabo Verde relies heavily on services. Tourism is the largest industry, accounting for around a quarter of the economy, and the World Bank reported strong economic growth in 2025 driven by record tourist arrivals. Money sent home by Cape Verdeans living abroad is also important, and the country has invested in renewable energy and desalination because fresh water is scarce. It is considered one of the more stable and better-governed countries in Africa.</p>
+
+<h2>Football and the world stage</h2>
+<p>Cabo Verde's national football team, nicknamed the Blue Sharks (Tubaroes Azuis), has become one of Africa's success stories, and in 2025 it qualified for the FIFA World Cup for the first time, earning a place at the 2026 tournament in North America. For a country of around half a million people, it was a historic achievement celebrated across the islands and the diaspora.</p>
+
+<h2>Food and drink</h2>
+<p>Besides cachupa, the national stew, visitors often try fresh grilled fish and lobster, <em>pastel com diabo dentro</em> (a spicy fish pastry), goat cheese from the mountain islands, and <em>grogue</em>, a strong rum made from sugarcane, especially on Santo Antao. Coffee is grown on Fogo, where vineyards on the slopes of the volcano also produce local wine.</p>
+
 <h2>Travel basics</h2>
 <ul>
 <li>Entry rules differ by nationality and change, so check the official government or embassy websites before you travel.</li>
 <li>Domestic flights and ferries connect the islands, though schedules can be limited.</li>
 <li>The escudo is pegged to the euro, and euros are often accepted in tourist areas.</li>
 </ul>
+
+<h2>Best time to visit</h2>
+<p>Cabo Verde is warm all year, with average temperatures roughly between the low 20s and high 20s Celsius (70s to 80s Fahrenheit). November to June is usually the driest period and the most popular for beach holidays. The windiest months, often from about December to March, are best for kitesurfing and windsurfing, especially on Sal and Boa Vista. The short rainy season, if rain comes, is usually around August to October, when the mountainous islands turn green. Boa Vista and Sal are known for loggerhead turtle nesting from about June to October.</p>
 ===FAQ===
 Q: Where is Cape Verde located?
 A: In the Atlantic Ocean, about 570 km (350 miles) off the coast of Senegal in West Africa.
@@ -51,3 +68,7 @@ Q: What language is spoken in Cape Verde?
 A: Portuguese is the official language, and Cape Verdean Creole is spoken by most people in daily life.
 Q: What is the capital of Cape Verde?
 A: Praia, on the island of Santiago.
+Q: Which Cape Verde island is best for beaches?
+A: Sal and Boa Vista have the longest sandy beaches and most of the resorts.
+Q: Did Cape Verde qualify for the World Cup?
+A: Yes. Cabo Verde qualified for the FIFA World Cup for the first time in 2025, for the 2026 tournament.

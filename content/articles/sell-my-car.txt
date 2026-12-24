@@ -2,10 +2,13 @@ title: How to Sell Your Car: Get the Best Price Safely
 h1: How to Sell Your Car: Valuing It, Choosing How to Sell and Doing It Safely
 desc: How to sell your car: working out its value, trade-in vs private sale vs instant offer sites, preparing the car, avoiding scams, and the paperwork to finish.
 category: automotive
+icon: car
 excerpt: You can sell a car by trading it in, accepting an instant offer online, or selling it privately. Each trades convenience for price. Here is how to value your car, choose a route and finish the sale safely.
 sources: NMVTIS vehicle history (US Department of Justice)|https://vehiclehistory.bja.ojp.gov/;; USA.gov: Car title and registration|https://www.usa.gov/motor-vehicle-services
 related: used-cars-for-sale-real-specs-performance, how-to-change-a-tire-meaning-background
 ---
+<p>Selling a car comes down to a trade-off between money and effort. A private sale usually gets you the most money, a dealer trade-in is the least work, and an instant online offer sits in between. This guide walks through valuing your car, choosing how to sell, preparing it, handling buyers and payment safely, and the paperwork that protects you once the car is gone.</p>
+
 <h2>1. Work out what your car is worth</h2>
 <ul>
 <li>Use several online valuation tools and enter the mileage, trim, options and honest condition.</li>
@@ -20,6 +23,11 @@ related: used-cars-for-sale-real-specs-performance, how-to-change-a-tire-meaning
 <tr><td>Private sale</td><td>Usually the highest price</td><td>Takes time; you deal with buyers, test drives and payment</td></tr>
 </tbody></table>
 <p>Getting two or three offers takes little time and gives you a baseline before you decide.</p>
+
+<!--FIG compare | Private sale vs trade-in | Private sale=Usually the highest price,You handle listing, calls and test drives,You manage payment, title and state paperwork,Can take days or weeks;Trade-in or instant offer=Lower price than a private sale,Quick: often done the same day,Dealer handles title and loan payoff,In many states trade-ins reduce sales tax on your next car | Instant online offers usually fall between a trade-in and a private sale price.-->
+
+<h3>Getting the best instant offer</h3>
+<p>Instant cash offer services ask for the VIN, mileage, options and condition, then give an offer that is usually valid for a limited time, often around a week, subject to an inspection. To get the most out of them, get offers from two or three services on the same day, describe the condition honestly (problems found at inspection reduce the offer), and have the title, ID, registration and loan details ready. Compare the best offer with what local dealers will pay as a trade-in on your next car, including any sales tax saving.</p>
 
 <h2>3. Prepare the car</h2>
 <ul>
@@ -38,6 +46,15 @@ related: used-cars-for-sale-real-specs-performance, how-to-change-a-tire-meaning
 <li>A buyer may want an independent inspection; that is reasonable.</li>
 </ul>
 
+<h3>Writing a listing that sells</h3>
+<ul>
+<li><strong>Title line:</strong> year, make, model, trim and mileage, for example "2019 Honda CR-V EX AWD, 68,000 miles".</li>
+<li><strong>Photos:</strong> 15 to 25 clear daylight photos, including the front, back, both sides, interior, dashboard with the mileage showing, tires and any damage.</li>
+<li><strong>Description:</strong> number of owners, service history, recent work such as new tires or brakes, what is included (spare keys, winter tires) and honest notes on any faults.</li>
+<li><strong>Price:</strong> set it slightly above the lowest you will accept to leave room for negotiation, and say whether you are firm.</li>
+</ul>
+<!--FIG checklist | Before you hand over the keys | Payment has fully cleared in your account or the bank verified the check;The title is signed correctly with the odometer reading;Both of you have a signed bill of sale;You have removed plates if your state requires it;You have filed the notice of sale or release of liability;You have canceled insurance and toll tags and erased personal data | Doing these in order protects you from scams and from fines after the sale.-->
+
 <h2>5. Getting paid safely</h2>
 <ul>
 <li>Safest options: a cashier's check verified by calling the issuing bank using a number you look up yourself, a bank transfer that has cleared, or completing the sale at the buyer's bank.</li>
@@ -54,6 +71,12 @@ related: used-cars-for-sale-real-specs-performance, how-to-change-a-tire-meaning
 <li>If you still owe money on a car loan, contact your lender to arrange payoff; the lender usually holds the title until the loan is paid.</li>
 </ul>
 <p>Buying your next car used? Our <a href="/used-cars-for-sale-real-specs-performance">used car buying checklist</a> covers what to look for.</p>
+
+<h2>Selling a car with a loan or lease</h2>
+<p>If you still owe money, ask your lender for a payoff quote, which can differ slightly from your statement balance because of daily interest. If the car is worth more than the payoff, the buyer or dealer pays the lender and you receive the difference. If it is worth less (negative equity), you must pay the gap, or a dealer may roll it into a new loan, which makes the new loan bigger. With a private buyer, completing the sale at your lender's branch makes things simpler and safer for both sides. Leased cars belong to the leasing company, so contact them for a buyout price before selling or trading in.</p>
+
+<h2>When a car is worth very little</h2>
+<p>For an old or damaged car, local scrap yards and online junk car buyers will often collect it and pay cash based on weight and parts. Donating it to a charity is another option; if you itemize deductions, the tax deduction rules depend on what the charity does with the car, so check IRS guidance on vehicle donations.</p>
 ===FAQ===
 Q: What is the best way to sell my car?
 A: A private sale usually gets the highest price, while a trade-in or instant offer is faster and simpler. Get a few offers and compare.
@@ -63,3 +86,7 @@ Q: Can I sell a car that still has a loan?
 A: Yes. Contact your lender for the payoff amount; the loan is paid from the sale before the title transfers.
 Q: How do I avoid scams when selling a car?
 A: Meet buyers in public, verify payment with the bank directly, refuse overpayments, and do not release the title until payment clears.
+Q: Should I fix my car before selling it?
+A: Fix small, cheap problems such as bulbs and wipers and clean it thoroughly. Large repairs rarely add as much to the price as they cost.
+Q: How long is an instant cash offer valid?
+A: It varies by service, but many offers are valid for about a week and depend on an inspection of the car.

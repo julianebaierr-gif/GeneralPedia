@@ -2,11 +2,14 @@ title: How to Clean a Dishwasher: Filter, Spray Arms and Smells
 h1: How to Clean a Dishwasher: Filter, Spray Arms, Seals and Smells
 desc: How to clean a dishwasher step by step: the filter, spray arms, door seals and a cleaning cycle, plus fixes for bad smells, cloudy glasses and poor cleaning.
 category: how-to
+icon: dish
 excerpt: A dirty filter is the most common reason a dishwasher smells or stops cleaning well. Here is a simple monthly routine that takes about 20 minutes, plus fixes for common problems.
 sources: Bosch Home Appliances (US)|https://www.bosch-home.com/us/;; ENERGY STAR: Dishwashers|https://www.energystar.gov/products/dishwashers;; GE Appliances|https://www.geappliances.com/
 related: dryer-vent-cleaning-what-know-tips-easy, air-conditioning-installation-what-means-key-facts
 ---
 <p>Always check your dishwasher's manual first, because filter designs and recommended cleaners vary by brand. The routine below works for most modern machines.</p>
+
+<p>A dishwasher cleans your dishes, but it needs cleaning too. Food scraps, grease and hard-water minerals build up in the filter, spray arms and seals, which leads to bad smells, cloudy glasses and dishes that come out dirty. A full clean takes about 20 minutes of work plus one cycle. This guide covers what to clean, how to do it with or without vinegar, how often, and how to fix the most common problems.</p>
 
 <h2>What you need</h2>
 <ul>
@@ -29,6 +32,8 @@ related: dryer-vent-cleaning-what-know-tips-easy, air-conditioning-installation-
 </ol>
 <p>Manufacturers commonly recommend cleaning the filter about once a month, more often if you do not rinse plates.</p>
 
+<!--FIG steps | Cleaning a dishwasher filter | Make sure the dishwasher is empty and cool;Remove the bottom rack and find the filter, usually under the lower spray arm;Twist or unclip the filter as shown in your manual and lift it out;Tip any debris into the trash, then rinse under warm running water;Scrub gently with a soft brush and dish soap, or soak in warm soapy water;Wipe the filter housing and refit the filter until it locks | Do this about once a month, or more often if you do not rinse plates.-->
+
 <h2>Step 3: Clear the spray arms</h2>
 <p>Take off the spray arms (most unclip or unscrew) and check the small holes. Push out any blockages with a toothpick and rinse the arms under the tap. Make sure they spin freely when refitted.</p>
 
@@ -40,6 +45,10 @@ related: dryer-vent-cleaning-what-know-tips-easy, air-conditioning-installation-
 <li><strong>Commercial cleaner:</strong> follow the pack instructions, usually on a hot cycle with the dishwasher empty.</li>
 <li><strong>Vinegar:</strong> place a dishwasher-safe cup of white vinegar upright on the top rack and run the hottest cycle with the machine empty. Some manufacturers advise against frequent vinegar use because it can wear rubber seals over time, so check your manual.</li>
 </ul>
+
+<h3>Vinegar, baking soda or a commercial cleaner?</h3>
+<p>White vinegar is cheap and helps dissolve light mineral deposits and freshen the machine. A popular method is to run a hot cycle with a cup of vinegar standing upright on the top rack, then sprinkle about a cup of baking soda across the bottom and run a short hot cycle to deodorize. Use them in separate cycles, not together, because they neutralize each other. Some manufacturers advise against frequent vinegar use because it may affect rubber seals over time, and they recommend their own descaling products instead, so check your manual. Never use bleach in a dishwasher with a stainless steel interior, and never mix bleach with vinegar or other cleaners.</p>
+<!--FIG compare | Vinegar vs commercial dishwasher cleaner | White vinegar=Very cheap and easy to find,Good for light mineral deposits and odors,Use occasionally, as some manufacturers advise,Run on its own hot cycle;Commercial cleaner=Designed for dishwashers,Better for heavy limescale and grease,Costs more per cycle,Follow the pack instructions | Either works for a routine monthly clean. Check your dishwasher's manual.-->
 
 <h2>Fixing common problems</h2>
 <h3>Bad smell</h3>
@@ -62,6 +71,17 @@ related: dryer-vent-cleaning-what-know-tips-easy, air-conditioning-installation-
 <li>Monthly: clean the filter, spray arms and seals and run a cleaning cycle.</li>
 </ul>
 <p>While you are maintaining appliances, a <a href="/dryer-vent-cleaning-what-know-tips-easy">clean dryer vent</a> is important for fire safety.</p>
+
+<h2>Habits that keep it clean longer</h2>
+<ul>
+<li>Scrape food into the trash before loading; you do not need to pre-rinse with most modern detergents.</li>
+<li>Run the garbage disposal before starting the dishwasher if they share a drain.</li>
+<li>Use the right amount of detergent and keep the rinse aid topped up.</li>
+<li>Leave the door slightly open after a cycle to let moisture escape.</li>
+<li>Run the dishwasher regularly; a machine that sits unused can develop smells.</li>
+</ul>
+<h2>When to call a technician</h2>
+<p>If the dishwasher still smells like sewage after cleaning, will not drain, leaks onto the floor, shows an error code, or the door seal is cracked, it may need a repair. Check the drain hose for kinks and make sure the air gap or high loop is in place, as described in the installation guide. For anything involving the pump, wiring or water supply, switch off the power and call a qualified technician.</p>
 ===FAQ===
 Q: How often should I clean my dishwasher filter?
 A: About once a month for most households, or more often if you do not scrape plates before loading.
@@ -71,3 +91,7 @@ Q: Why does my dishwasher smell?
 A: Usually food trapped in the filter or drain. Cleaning the filter and running a hot cycle normally fixes it.
 Q: Why are my glasses cloudy after the dishwasher?
 A: Usually hard water deposits. Use rinse aid and, if your machine has one, keep the water softener salt topped up.
+Q: Can I use bleach to clean my dishwasher?
+A: Only if the manufacturer allows it, and never in a stainless steel interior. Never mix bleach with vinegar or other cleaners, as this can release dangerous gas.
+Q: How long does it take to clean a dishwasher?
+A: About 20 minutes of hands-on work to clean the filter, spray arms and seals, plus one hot cycle.

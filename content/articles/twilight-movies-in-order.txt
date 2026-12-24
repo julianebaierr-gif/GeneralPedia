@@ -2,10 +2,13 @@ title: Twilight Movies in Order: Release Dates and Where to Watch
 h1: Twilight Movies in Order: Release Dates, Story and Where to Watch
 desc: All five Twilight Saga films in order with release dates, a spoiler-light summary of each, the main cast, the books they are based on, and where to find them.
 category: culture
+icon: film
 excerpt: There are five Twilight Saga films, released from 2008 to 2012. Watch them in release order, which is also story order. Here is the list, a quick summary of each and the books they adapt.
 sources: Lionsgate: The Twilight Saga|https://www.lionsgate.com/;; Stephenie Meyer (official site)|https://stepheniemeyer.com/;; JustWatch: Twilight streaming search|https://www.justwatch.com/
 related: high-school-musical-cast, where-watch-summer-i-turned
 ---
+<p>The Twilight Saga became one of the biggest film franchises of its era, turning Kristen Stewart and Robert Pattinson into household names and earning more than $3 billion at the worldwide box office. If you are planning a rewatch or seeing them for the first time, here is the order, a spoiler-light summary of each film, the cast, how the films compare with Stephenie Meyer's books, where they were filmed, and how to find them to stream.</p>
+
 <h2>The films in order</h2>
 <table><thead><tr><th>#</th><th>Film</th><th>US release</th><th>Director</th></tr></thead><tbody>
 <tr><td>1</td><td>Twilight</td><td>November 2008</td><td>Catherine Hardwicke</td></tr>
@@ -25,6 +28,8 @@ related: high-school-musical-cast, where-watch-summer-i-turned
 <li><strong>Breaking Dawn, Part 2:</strong> the Cullens gather allies when the powerful Volturi come to Forks.</li>
 </ul>
 
+<!--FIG timeline | The Twilight Saga release timeline | 2008=Twilight;2009=The Twilight Saga: New Moon;2010=The Twilight Saga: Eclipse;2011=The Twilight Saga: Breaking Dawn, Part 1;2012=The Twilight Saga: Breaking Dawn, Part 2 | Release order and story order are the same.-->
+
 <h2>Main cast</h2>
 <ul>
 <li>Kristen Stewart as Bella Swan</li>
@@ -35,12 +40,29 @@ related: high-school-musical-cast, where-watch-summer-i-turned
 <li>Michael Sheen and Dakota Fanning among the Volturi</li>
 </ul>
 
+<h2>Films vs books</h2>
+<p>The films follow the books' main story closely, but they leave out many side plots and inner thoughts, since the novels are told from Bella's point of view. The biggest change comes at the end of <em>Breaking Dawn, Part 2</em>, which adds a dramatic sequence that is not in the book; to avoid spoilers, we will just say that viewers who know the book are often surprised. The fourth novel was split into two films, a common choice for final books in big franchises at the time.</p>
+
+<h2>Where the cast went next</h2>
+<p>The films launched long careers. Robert Pattinson moved into independent films such as <em>Good Time</em> and <em>The Lighthouse</em> before playing the title role in <em>The Batman</em> (2022). Kristen Stewart became a respected art-house actor and was nominated for the Academy Award for Best Actress for playing Princess Diana in <em>Spencer</em> (2021). Taylor Lautner continued acting in film and TV, and many of the supporting cast, including Anna Kendrick, who played Bella's friend Jessica, went on to major roles.</p>
+
 <h2>The books</h2>
 <p>The films adapt Stephenie Meyer's four novels: <em>Twilight</em> (2005), <em>New Moon</em> (2006), <em>Eclipse</em> (2007) and <em>Breaking Dawn</em> (2008). The last book was split into two films. Meyer later published <em>Midnight Sun</em> (2020), which retells the first book from Edward's point of view; it has not been filmed.</p>
+
+<h2>Where it was filmed</h2>
+<p>The story is set in Forks, a small town on Washington's Olympic Peninsula, which has become a tourist destination for fans, with themed shops and an annual celebration around Bella's birthday in September. However, much of the first film was shot in Oregon, around Portland, St. Helens and the Columbia River Gorge, while the later films used locations in British Columbia, Canada, and studios in Louisiana. Fans also visit Volterra, the Italian town where the Volturi live in the story, though the New Moon scenes set there were filmed in nearby Montepulciano.</p>
+
+<h2>The soundtracks</h2>
+<p>The Twilight soundtracks were a big part of the franchise's success. The first film featured Paramore's "Decode" and Muse's "Supermassive Black Hole" in the famous baseball scene, and Christina Perri's "A Thousand Years" from <em>Breaking Dawn, Part 1</em> became a popular wedding song.</p>
 
 <h2>Where to watch</h2>
 <p>Streaming rights for the Twilight films move between services and differ by country. The simplest way to find them is a streaming search site such as JustWatch, or to check the main services in your region. The films are also usually available to rent or buy digitally and on Blu-ray and DVD.</p>
 <p>Like teen romance on screen? See <a href="/where-watch-summer-i-turned">where to watch The Summer I Turned Pretty</a>.</p>
+
+<h2>A marathon plan</h2>
+<p>The five films run to roughly ten hours in total. A comfortable plan is two films on the first day (<em>Twilight</em> and <em>New Moon</em>) and three on the second (<em>Eclipse</em> and both parts of <em>Breaking Dawn</em>). Streaming services and channels often add the films around Halloween, so check JustWatch or your services in October for the best options, or rent them from digital stores at any time.</p>
+<h2>Beyond the films</h2>
+<p>Stephenie Meyer published <em>Midnight Sun</em> in 2020, which retells the first book from Edward's point of view, and Lionsgate has announced plans for a Twilight television series. Check recent entertainment news for its status. For another hit romance adaptation, see <a href="/where-watch-summer-i-turned">The Summer I Turned Pretty</a>.</p>
 ===FAQ===
 Q: What order should I watch the Twilight movies in?
 A: Twilight, New Moon, Eclipse, Breaking Dawn Part 1, and Breaking Dawn Part 2, the order they were released.
@@ -50,3 +72,7 @@ Q: Are the Twilight movies based on books?
 A: Yes, on Stephenie Meyer's four novels. The final book, Breaking Dawn, was split into two films.
 Q: Will Midnight Sun be made into a movie?
 A: No film of Midnight Sun has been made. Check official announcements for any future adaptations.
+Q: How long are all the Twilight movies together?
+A: Roughly ten hours for all five films.
+Q: Where was Twilight filmed?
+A: The story is set in Forks, Washington, but much of the first film was shot in Oregon, with later films using British Columbia and Louisiana.

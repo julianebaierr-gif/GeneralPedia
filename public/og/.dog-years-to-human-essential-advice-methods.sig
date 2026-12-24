@@ -1,1 +1,0 @@
-Dog Years to Human Years: Calculator, Chart and Why the "7 Years" Rule Is Wronglifestyle

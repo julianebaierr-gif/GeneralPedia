@@ -2,10 +2,13 @@ title: Can Dogs Eat Bananas? Safe Amounts, Benefits and Risks
 h1: Can Dogs Eat Bananas? How Much Is Safe, Benefits and Risks
 desc: Yes, dogs can eat bananas in moderation. How much banana is safe by dog size, why the peel is a problem, benefits, risks for diabetic dogs, and healthy ways to serve it.
 category: lifestyle
+icon: paw
 excerpt: Bananas are safe for most dogs as an occasional treat. They are high in sugar, so keep portions small, remove the peel, and check with your vet if your dog has diabetes or kidney problems.
 sources: American Kennel Club: Can dogs eat bananas?|https://www.akc.org/expert-advice/nutrition/can-dogs-eat-bananas/;; ASPCA: People foods to avoid feeding pets|https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets;; ASPCA Animal Poison Control|https://www.aspca.org/pet-care/animal-poison-control
 related: giardia-in-dogs-practical-tips-guide-solutions, dog-years-to-human-essential-advice-methods
 ---
+<p>Bananas are one of the most popular human foods to share with dogs, and the good news is that they are safe for most dogs in small amounts. The details matter, though: how much, how often, whether the peel is a problem, and which dogs should skip them. This guide answers those questions with vet-backed guidance, plus easy treat ideas and a list of fruits that are safe and unsafe.</p>
+
 <div class="keyfacts"><h2>Quick answer</h2><p>Yes. Peeled banana is safe for most healthy dogs in small amounts. Treats of any kind should make up no more than about 10% of your dog's daily calories.</p></div>
 
 <h2>How much banana is safe?</h2>
@@ -16,13 +19,31 @@ related: giardia-in-dogs-practical-tips-guide-solutions, dog-years-to-human-esse
 </tbody></table>
 <p>These are general guides, not rules. Start with a small piece to see how your dog's stomach copes, and adjust for your dog's size, activity and diet.</p>
 
+<!--FIG bars | Rough daily banana guide by dog size | Toy (under 10 lb)=1;Small (10 to 20 lb)=2;Medium (21 to 50 lb)=4;Large (51 to 90 lb)=6;Giant (over 90 lb)=8| | thin slices | A guide only. Treats of all kinds should stay under 10% of daily calories. Ask your vet about your own dog.-->
+
+<h3>The 10% rule</h3>
+<p>Vets commonly recommend that treats of every kind, including fruit, make up no more than about 10% of a dog's daily calories, with the rest from a complete and balanced dog food. A medium banana contains roughly 105 calories, which is a large share of the daily allowance for a small dog: a 10-pound dog may need only about 200 to 300 calories a day in total. That is why a whole banana is too much for most small dogs, and why a few slices is plenty.</p>
+
 <h2>Benefits</h2>
 <ul>
-<li>A low-fat, low-salt alternative to many shop-bought treats.</li>
+<li>A low-fat, low-salt alternative to many store-bought treats.</li>
 <li>Contains potassium, vitamin B6, vitamin C and fiber.</li>
 <li>Soft and easy to chew for older dogs.</li>
 </ul>
 <p>A balanced commercial dog food already provides the nutrients dogs need, so banana is a treat, not a supplement.</p>
+
+<h3>Bananas for an upset stomach?</h3>
+<p>Bland, easily digested foods are sometimes suggested for dogs with mild belly upsets, and a little banana is occasionally included because it is soft and contains some soluble fiber. It is not a treatment. If your dog has diarrhea for more than a day, any blood in the stool, repeated vomiting, or seems lethargic, contact your vet rather than trying home remedies.</p>
+
+<h3>What is in a banana</h3>
+<table><thead><tr><th>Per medium banana (about 118 g)</th><th>Approximate amount</th></tr></thead><tbody>
+<tr><td>Calories</td><td>105</td></tr>
+<tr><td>Sugars</td><td>14 g</td></tr>
+<tr><td>Fiber</td><td>3 g</td></tr>
+<tr><td>Potassium</td><td>about 420 mg</td></tr>
+<tr><td>Fat</td><td>under 0.5 g</td></tr>
+</tbody></table>
+<p>Figures based on USDA food data for a raw banana. The low fat content is a plus compared with many treats, but the sugar is the reason to keep portions small.</p>
 
 <h2>Risks</h2>
 <ul>
@@ -41,12 +62,31 @@ related: giardia-in-dogs-practical-tips-guide-solutions, dog-years-to-human-esse
 </ul>
 <p>Avoid banana bread, chips, desserts and anything with added sugar, chocolate, raisins or the sweetener <strong>xylitol</strong>, which is highly toxic to dogs.</p>
 
+<h2>Frozen banana treat recipe</h2>
+<!--FIG steps | Two-ingredient frozen banana bites | Mash half a ripe banana with 2 tablespoons of plain, unsweetened yogurt (no xylitol);Spoon small dots onto a tray lined with parchment paper, or into a silicone mold;Freeze for about 2 hours until firm;Store in a sealed container in the freezer for up to a month;Give one or two bites at a time, counting them as part of the daily treat allowance | Skip the yogurt for dogs that do not tolerate dairy; plain banana freezes well too.-->
+<p>You can also stuff mashed banana into a rubber chew toy and freeze it overnight. This keeps many dogs busy for a while and is useful when you need to leave your dog for a short time.</p>
+
+<h2>Dogs that should skip bananas</h2>
+<ul>
+<li>Dogs with <strong>diabetes</strong>, because of the natural sugar.</li>
+<li>Dogs on a <strong>low-potassium diet</strong>, for example some dogs with kidney disease.</li>
+<li>Dogs that are <strong>overweight</strong> or on a weight-loss plan; choose lower-calorie treats such as green beans or cucumber.</li>
+<li>Dogs on a <strong>prescription diet</strong> for allergies or digestive problems, where any extra food can affect results.</li>
+<li>Dogs that have shown <strong>stomach upset</strong> after eating banana before.</li>
+</ul>
+
 <h2>Fruits that are and are not safe</h2>
 <ul>
 <li><strong>Generally safe in moderation:</strong> apple (no core or seeds), blueberries, watermelon (no seeds or rind), strawberries, pear (no seeds).</li>
 <li><strong>Do not feed:</strong> grapes, raisins, currants and sultanas (can cause kidney failure), cherries (pits), and avocado in large amounts.</li>
 </ul>
 <p>If your dog eats something toxic, contact your vet or an animal poison control service straight away. If your dog has ongoing diarrhea, see our guide to <a href="/giardia-in-dogs-practical-tips-guide-solutions">giardia in dogs</a>.</p>
+
+<h2>What to do if your dog ate a banana peel</h2>
+<p>A small piece of peel usually passes without problems, though it may cause mild vomiting or diarrhea. A whole peel is more of a concern for small dogs because it can cause a blockage. Watch for repeated vomiting, a swollen or painful belly, straining to poop, loss of appetite or unusual tiredness over the next day or two, and call your vet if you see any of these. Do not try to make your dog vomit unless a vet tells you to.</p>
+
+<h2>Healthy treat alternatives</h2>
+<p>If you want to vary your dog's treats, many vets suggest low-calorie vegetables such as green beans, carrot sticks, cucumber slices and plain cooked pumpkin. They give crunch and volume with very few calories, which is useful for dogs that need to lose weight. Introduce any new food a little at a time, and stop if your dog's stools change.</p>
 ===FAQ===
 Q: Can dogs eat bananas every day?
 A: A few small pieces a day is fine for most healthy dogs, as long as treats stay under about 10% of daily calories.
@@ -56,3 +96,7 @@ Q: Are bananas good for dogs with an upset stomach?
 A: A small amount of plain banana is sometimes suggested, but persistent vomiting or diarrhea needs a vet.
 Q: Can puppies eat bananas?
 A: Yes, in very small amounts once they are eating solid food. Introduce new foods gradually.
+Q: How many banana slices can a dog have?
+A: As a rough guide, one or two thin slices for small dogs and up to about half a banana for large dogs, keeping all treats under 10% of daily calories.
+Q: Can dogs eat frozen bananas?
+A: Yes. Frozen banana slices are a popular summer treat. Cut them small enough for your dog to chew safely.

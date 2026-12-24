@@ -2,16 +2,24 @@ title: Rogue Credit Union: Membership, Services and How Credit Unions Work
 h1: Rogue Credit Union: Membership, Services and How Credit Unions Work
 desc: What Rogue Credit Union is, who can join, the main services, how deposit insurance works for credit unions, and how to compare its rates with banks.
 category: finance
+icon: coin
 excerpt: Rogue Credit Union is a member-owned credit union based in Medford, Oregon. Here is who can join, what it offers, how your savings are protected, and how credit unions differ from banks.
 sources: Rogue Credit Union (official site)|https://www.roguecu.org/;; NCUA: Share insurance coverage|https://ncua.gov/support-services/share-insurance-fund;; MyCreditUnion.gov (NCUA)|https://mycreditunion.gov/
 related: aspire-credit-card, get-insurance-quotes-rates-financial-rules-key
 ---
+<p>If you live in southern Oregon, you have probably seen Rogue Credit Union branches around Medford, Grants Pass and the south coast. This guide explains what kind of institution it is, who can join, the services it offers, how your deposits are protected, and how to compare its rates and fees with banks and other credit unions before you open an account. It is an independent overview, not an advertisement, and we have no connection with the credit union.</p>
+
 <h2>About Rogue Credit Union</h2>
 <p>Rogue Credit Union is a not-for-profit financial cooperative headquartered in Medford, in southern Oregon. It is one of the larger credit unions in Oregon, with a network of branches in the region. Because it is member-owned, profits are returned to members through rates, lower fees and services rather than paid to shareholders.</p>
 <p>Rates, fees, branch locations and membership rules change, so treat this page as background and check the details on the credit union's own website.</p>
 
 <h2>Who can join</h2>
 <p>Like all credit unions, Rogue has a defined "field of membership". In general this covers people who live, work, worship or attend school in the areas it serves, plus family members of existing members. You usually open a basic savings (share) account with a small deposit to become a member. Check the official site for the current eligible areas.</p>
+
+<h3>Where it operates</h3>
+<p>According to the credit union, eligibility covers people who live, work, worship or attend school in selected counties of Oregon, Idaho and Northern California. Its headquarters is at 1370 Center Drive in Medford, Oregon, and it has branches across southern Oregon, including the Rogue Valley, Klamath County and the south coast, plus locations in western Idaho and Del Norte County in California. In a recent press release it reported nearly 249,000 members. Branch lists change as locations open or close, so use the branch finder on roguecu.org for current addresses and opening hours.</p>
+
+<!--FIG steps | How to join a credit union like Rogue | Check you qualify through where you live, work, worship or study, or through a family member;Have a government photo ID, your Social Security number and proof of address ready;Apply online or at a branch and agree to a credit check if you also apply for credit;Open a membership savings account with the small minimum deposit required;Add checking, cards or loans once your membership is open | Exact documents and deposit amounts are listed on the credit union's website.-->
 
 <h2>Main services</h2>
 <ul>
@@ -21,6 +29,9 @@ related: aspire-credit-card, get-insurance-quotes-rates-financial-rules-key
 <li>Business accounts and loans.</li>
 <li>Online and mobile banking, and access to shared ATM and branch networks.</li>
 </ul>
+
+<h3>Accounts and products in more detail</h3>
+<p><strong>Checking:</strong> credit unions usually offer a basic checking account with a debit card, online bill pay and mobile check deposit, and sometimes a premium account that pays interest or rewards if you meet conditions such as a number of debit card purchases each month. <strong>Savings and certificates:</strong> a membership savings account is required to join; certificates lock your money for a set term in return for a fixed rate, with a penalty for early withdrawal. <strong>Loans:</strong> auto loans are a particular strength of many credit unions, and pre-approval before you visit a car dealer gives you a firm rate to compare with dealer financing. <strong>Mortgages:</strong> ask whether the credit union keeps and services its own home loans, which means you keep dealing with a local lender after closing.</p>
 
 <h2>Is your money safe?</h2>
 <p>Federally insured credit unions are covered by the National Credit Union Share Insurance Fund, run by the NCUA, a US government agency. Deposits are insured up to $250,000 per member, per insured credit union, for each ownership category, the same level of protection the FDIC gives bank customers. You can confirm a credit union's insurance status with the NCUA's online lookup tool.</p>
@@ -34,6 +45,8 @@ related: aspire-credit-card, get-insurance-quotes-rates-financial-rules-key
 <tr><td>Who can join</td><td>Limited to a field of membership</td><td>Anyone</td></tr>
 </tbody></table>
 
+<!--FIG compare | Credit union vs big national bank | Credit union=Owned by members, not-for-profit,Often lower loan rates and fees,Local decision-making and service,Membership limited to a field,Deposits insured by the NCUA;National bank=Owned by shareholders,Wide branch and ATM network nationwide,Often more advanced apps and products,Open to anyone,Deposits insured by the FDIC | Both types insure deposits up to $250,000 per depositor, per ownership category.-->
+
 <h2>How to compare rates</h2>
 <ul>
 <li>Compare the <strong>APY</strong> on savings and certificates, and the <strong>APR</strong> on loans, with other local credit unions, banks and online banks.</li>
@@ -42,6 +55,27 @@ related: aspire-credit-card, get-insurance-quotes-rates-financial-rules-key
 <li>Read the account disclosure documents, which list all fees.</li>
 </ul>
 <p>If you are rebuilding credit, credit unions often offer secured cards and credit-builder loans that can be cheaper than subprime credit cards. See our article on the <a href="/aspire-credit-card">Aspire credit card</a> for what to watch for with those.</p>
+
+<h2>Questions to ask before opening an account</h2>
+<ul>
+<li>What is the minimum deposit to open membership, and is any of it a non-refundable fee?</li>
+<li>Does the checking account have a monthly fee, and how can it be waived?</li>
+<li>What are the overdraft and non-sufficient funds fees, and is overdraft protection opt-in?</li>
+<li>How many free ATMs can I use, and does the credit union refund other banks' ATM fees?</li>
+<li>Can I use shared branches at other credit unions when traveling?</li>
+<li>What current rates apply to the auto loan, mortgage or certificate I am interested in, for my credit score?</li>
+</ul>
+
+<h2>Using a credit union to improve your finances</h2>
+<p>Credit unions are often a good place to refinance a high-interest car loan or credit card debt, because their rates are frequently lower. Many also offer free financial counseling, first-time homebuyer programs and savings accounts for children. If you are new to credit, ask about a secured card or credit-builder loan. Whichever institution you choose, set up direct deposit, use automatic savings transfers and turn on account alerts to avoid fees.</p>
+
+<h2>Switching from a bank</h2>
+<ol>
+<li>Open your new account and order a debit card.</li>
+<li>Move your direct deposit and update automatic payments and subscriptions.</li>
+<li>Keep the old account open with a small balance for a month or two until every payment has moved.</li>
+<li>Close the old account in writing and keep the confirmation.</li>
+</ol>
 ===FAQ===
 Q: Where is Rogue Credit Union based?
 A: In Medford, Oregon. Check its website for the current list of branches.
@@ -51,3 +85,7 @@ Q: Is my money insured at a credit union?
 A: Federally insured credit unions are covered by the NCUA up to $250,000 per member per ownership category, similar to FDIC cover at banks.
 Q: Are credit union rates better than banks?
 A: Often, especially on loans, because credit unions are not-for-profit. Compare current rates and fees before deciding.
+Q: How do I join Rogue Credit Union?
+A: Check that you qualify through where you live, work, worship or study, then apply online or in a branch with photo ID, your Social Security number and proof of address.
+Q: Does Rogue Credit Union operate outside Oregon?
+A: Yes. According to the credit union, its field of membership includes selected counties in Idaho and Northern California as well as Oregon.

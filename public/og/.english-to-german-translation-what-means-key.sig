@@ -1,1 +1,0 @@
-English to German Translation: Tools, Tips and Common Mistakeshow-to

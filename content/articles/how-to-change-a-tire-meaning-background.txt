@@ -2,10 +2,13 @@ title: How to Change a Flat Tire Safely: Step-by-Step Guide
 h1: How to Change a Flat Tire Safely, Step by Step
 desc: How to change a flat tire safely: finding a safe spot, the tools you need, loosening the lug nuts, jacking up the car, fitting the spare, and driving on a space-saver.
 category: automotive
+icon: tire
 excerpt: Changing a tire takes about 15 to 30 minutes once you know the steps. Safety comes first: get well away from traffic before you start. Here is the full process.
 sources: NHTSA: Tires|https://www.nhtsa.gov/equipment/tires;; NHTSA: Tire safety|https://www.nhtsa.gov/vehicle-safety/tires;; AAA Exchange|https://exchange.aaa.com/
 related: used-cars-for-sale-real-specs-performance, sell-my-car
 ---
+<p>A flat tire is one of the most common breakdowns, and changing it yourself takes about 15 to 30 minutes once you know the steps. This guide covers the tools you need, a safe step-by-step method, what to do after you fit the spare, how to use a tire repair kit if your car has no spare, and how to spot tire problems before they leave you stranded.</p>
+
 <aside class="keyfacts"><h2>Safety first</h2><p>If you are on a highway or busy road, or you do not feel safe, do not change the tire yourself. Pull as far away from traffic as you can, turn on your hazard lights, get passengers out on the side away from traffic, and call roadside assistance or the emergency number.</p></aside>
 
 <h2>What you need</h2>
@@ -22,7 +25,7 @@ related: used-cars-for-sale-real-specs-performance, sell-my-car
 <li><strong>Stop somewhere safe and level,</strong> away from traffic. Turn on your hazard lights and apply the parking brake. Put an automatic in Park, or a manual in first or reverse.</li>
 <li><strong>Place a warning triangle</strong> well behind the car if it is safe to do so. Chock the wheel diagonally opposite the flat with a rock or wheel chock.</li>
 <li><strong>Remove the hubcap</strong> if fitted.</li>
-<li><strong>Loosen the lug nuts</strong> about half a turn each, turning anticlockwise, while the wheel is still on the ground. Do not remove them yet. If they are tight, use your foot on the wrench with steady pressure.</li>
+<li><strong>Loosen the lug nuts</strong> about half a turn each, turning counterclockwise, while the wheel is still on the ground. Do not remove them yet. If they are tight, use your foot on the wrench with steady pressure.</li>
 <li><strong>Position the jack</strong> at the jacking point closest to the flat, as shown in the manual. Using the wrong spot can damage the car or let it slip.</li>
 <li><strong>Raise the car</strong> until the flat tire is about 5 cm (2 inches) off the ground. Never put any part of your body under the car.</li>
 <li><strong>Remove the lug nuts</strong> fully and keep them together, then pull the wheel straight off.</li>
@@ -32,6 +35,10 @@ related: used-cars-for-sale-real-specs-performance, sell-my-car
 <li><strong>Store the flat, tools and jack</strong> securely so they cannot fly around in a sudden stop.</li>
 </ol>
 
+<!--FIG steps | Changing a tire in brief | Park on firm, level ground away from traffic with hazards on and parking brake set;Loosen each lug nut about half a turn while the wheel is on the ground;Jack the car at the correct jacking point until the flat is just off the ground;Remove the nuts and the flat, fit the spare and hand-tighten the nuts;Lower the car until the tire touches the ground and tighten in a star pattern;Lower fully, remove the jack, and check the spare's pressure soon | Check your owner's manual for the exact jacking points and tools.-->
+
+<!--FIG facts | Star pattern for tightening lug nuts | 4 nuts=Tighten in a cross: top, bottom, left, right;5 nuts=Skip one each time, like drawing a star;6 nuts=Work across the wheel to the opposite nut each time;Why it matters=Even tightening seats the wheel flat and prevents warped brake rotors;Final step=Torque to the figure in the owner's manual with a torque wrench | Never tighten nuts in a circle one after another.-->
+
 <h2>After changing the tire</h2>
 <ul>
 <li>Check the spare's tire pressure as soon as you can; spares are often under-inflated.</li>
@@ -40,6 +47,19 @@ related: used-cars-for-sale-real-specs-performance, sell-my-car
 <li>Get the flat repaired or replaced promptly. Many punctures in the tread can be repaired; damage to the sidewall usually means a new tire.</li>
 </ul>
 
+<h2>If your car has a tire repair kit instead of a spare</h2>
+<p>Many newer cars, especially EVs and hybrids, carry a sealant and air compressor kit instead of a spare. These work for small punctures in the tread, such as a nail or screw, but not for large cuts, sidewall damage or a tire that has come off the rim. Typical steps are: leave any nail in place, connect the sealant bottle to the valve and the compressor to the car's power outlet, inflate to the pressure on the door label, then drive a few miles at low speed so the sealant spreads, and check the pressure again. Sealant can make a tire harder to repair, so tell the tire shop you used it. Follow your car's manual, as kits differ.</p>
+
+<h2>When to call for help instead</h2>
+<ul>
+<li>You are on a highway shoulder, a bend, or anywhere you are close to fast traffic.</li>
+<li>The ground is soft, sloping or uneven.</li>
+<li>The lug nuts will not move, or you do not have the wheel lock key.</li>
+<li>The spare is also flat or missing.</li>
+<li>It is dark, the weather is bad, or you feel unsafe.</li>
+</ul>
+<p>Roadside assistance may be included with your car insurance, a new-car warranty, a credit card or a motoring club membership. Save the number in your phone before you need it.</p>
+
 <h2>Preventing flats</h2>
 <ul>
 <li>Check tire pressures monthly and before long trips, using the figures on the label inside the driver's door.</li>
@@ -47,6 +67,9 @@ related: used-cars-for-sale-real-specs-performance, sell-my-car
 <li>Rotate tires as recommended in the manual.</li>
 </ul>
 <p>If you are buying a used car, check the condition of all five tires, including the spare. See our <a href="/used-cars-for-sale-real-specs-performance">used car checklist</a>.</p>
+
+<h2>Reading your tires</h2>
+<p>The sidewall shows the tire size (for example 225/65R17), a load and speed rating, and a four-digit date code showing the week and year it was made (for example 2324 means the 23rd week of 2024). Many manufacturers recommend replacing tires older than six to ten years even if the tread looks fine, because rubber ages. Tread depth of 2/32 of an inch is the legal minimum in most US states, but grip on wet roads drops well before that, so many experts suggest replacing tires at around 4/32. The penny test is a quick check: put a penny into the tread with Lincoln's head upside down; if you can see the top of his head, the tread is worn out.</p>
 ===FAQ===
 Q: How long does it take to change a tire?
 A: About 15 to 30 minutes for most people once they know the steps.
@@ -56,3 +79,7 @@ Q: How fast can I drive on a spare tire?
 A: Space-saver spares are usually limited to about 50 mph (80 km/h) and short distances. Check the label on the spare.
 Q: What if my car has no spare tire?
 A: Many newer cars carry a sealant and compressor kit instead. Follow the instructions in the manual, or call roadside assistance.
+Q: Can I drive on a flat tire to a safe place?
+A: Only a very short distance at very low speed. Driving on a flat can ruin the tire and damage the wheel, so stop as soon as it is safe.
+Q: How tight should lug nuts be?
+A: Tighten them to the torque in your owner's manual with a torque wrench. Many cars use somewhere around 80 to 100 lb-ft, but always use the manual's figure.

@@ -2,10 +2,13 @@ title: Tax Refund Status: How to Check Where's My Refund and Timing
 h1: How to Check Your Tax Refund Status and How Long Refunds Take
 desc: How to check your federal tax refund status with the IRS Where's My Refund tool, what the three status stages mean, typical timing, and common reasons for delays.
 category: finance
+icon: receipt
 excerpt: The IRS issues most e-filed refunds within 21 days. Here is how to check your status online or in the app, what each stage means, and what can slow a refund down.
 sources: IRS: Where's My Refund?|https://www.irs.gov/wheres-my-refund;; IRS: Tax season refund frequently asked questions|https://www.irs.gov/refunds/tax-season-refund-frequently-asked-questions;; IRS: IRS2Go app|https://www.irs.gov/newsroom/irs2goapp
 related: tax-brackets-2025-key-dates-holidays-full
 ---
+<p>Once your tax return is filed, the most common question is simple: where is my refund? The IRS has an official tracker that answers it for most people within a day of e-filing. This guide explains how to use it, what each stage means, how long refunds normally take, the most common causes of delays, and what to do if your refund is missing or smaller than expected.</p>
+
 <aside class="keyfacts"><h2>Beware of scams</h2><p>The IRS does not contact people by email, text or social media to ask for personal or financial information about a refund. Only use irs.gov or the official IRS2Go app to check your status.</p></aside>
 
 <h2>How to check your federal refund</h2>
@@ -22,6 +25,8 @@ related: tax-brackets-2025-key-dates-holidays-full
 <li><strong>Refund approved:</strong> processing is complete and the IRS has confirmed the refund amount. A date for sending it is usually shown.</li>
 <li><strong>Refund sent:</strong> the money has been sent to your bank or a check has been mailed. Banks can take a few days to post a direct deposit.</li>
 </ul>
+
+<!--FIG steps | The three refund stages | Return received: the IRS has your return and is processing it;Refund approved: the amount is confirmed and a send date is usually shown;Refund sent: the money is on its way to your bank or by mail as a check | Where's My Refund updates once a day, usually overnight.-->
 
 <h2>How long refunds take</h2>
 <ul>
@@ -40,14 +45,41 @@ related: tax-brackets-2025-key-dates-holidays-full
 <li>Filing a paper return, or mailing it close to the deadline when volumes are highest.</li>
 </ul>
 
+<!--FIG bars | Typical refund timing | E-filed with direct deposit=21;E-filed, check by mail=28;Paper return=42;Amended return=112| | days or more | Approximate upper times from IRS guidance. Many refunds arrive sooner.-->
+
+<h2>If your refund is smaller than expected</h2>
+<p>The IRS may adjust your refund if it finds a math error or a credit you did not qualify for, and it will send a notice explaining the change. If part or all of your refund was used to pay a past-due debt, such as back taxes, child support, a federal student loan or state unemployment debt, the Bureau of the Fiscal Service sends a separate offset notice that names the agency that received the money. Contact that agency, not the IRS, if you think the debt is wrong.</p>
+
+<h2>If the refund was sent but never arrived</h2>
+<ol>
+<li>Check that the bank account and routing numbers on your return were correct.</li>
+<li>Ask your bank whether a deposit was received or returned.</li>
+<li>If 5 days have passed since a direct deposit date, or 4 weeks since a check was mailed (6 weeks for a forwarding address, 9 weeks for a foreign address), you can ask the IRS for a <strong>refund trace</strong>, using Form 3911 or by calling the IRS.</li>
+</ol>
+<p>The automated refund hotline is 800-829-1954. You can also see your refund, payments and notices in your IRS online account at irs.gov.</p>
+
 <h2>Should you call the IRS?</h2>
 <p>Only if Where's My Refund tells you to, or if it has been more than 21 days since e-filing (six weeks for paper returns) with no update. Have a copy of your return ready. If you receive a letter, follow its instructions, as it may ask you to verify your identity online.</p>
+
+<h2>What you need before you check</h2>
+<ul>
+<li>Your Social Security number or Individual Taxpayer Identification Number (ITIN).</li>
+<li>Your filing status (single, married filing jointly, married filing separately, head of household or qualifying surviving spouse).</li>
+<li>The exact refund amount in whole dollars, as shown on your return.</li>
+</ul>
+<p>If the tool says your information does not match, check for a typo in the refund amount, which is the most common cause, and make sure you are checking the right tax year. Where's My Refund shows the current year and the two previous years.</p>
+
+<h2>Messages you might see</h2>
+<p>Sometimes the tool shows a message instead of the progress bar. "Your tax return is still being processed" usually means it needs more time or a manual review. A message telling you to verify your identity means you must follow the instructions in the letter you received (often Letter 5071C) before the refund can be released. If the tool shows a "topic" or reference code, the IRS website explains what it means. Do not file a second return while the first is being processed, as this can slow things down.</p>
 
 <h2>State refunds</h2>
 <p>State refunds are handled separately by each state's tax department, which has its own "where's my refund" page.</p>
 
 <h2>Getting it faster next year</h2>
 <p>File electronically, choose direct deposit, double-check names, numbers and bank details, and file early in the season. Changing your withholding with a new W-4 can also mean a smaller refund but more money in each paycheck. Our page on <a href="/tax-brackets-2025-key-dates-holidays-full">2025 tax brackets</a> explains how your tax is calculated.</p>
+
+<h2>A note on refund advance loans</h2>
+<p>Some tax preparers offer a refund advance, a short-term loan based on your expected refund. Some are free; others charge fees or interest, and a refund transfer product that pays the preparer's fees from your refund often has its own charge. Read the terms carefully. Filing electronically with direct deposit is usually the fastest no-cost way to get your money.</p>
 ===FAQ===
 Q: How do I check my tax refund status?
 A: Use Where's My Refund on irs.gov or the IRS2Go app with your Social Security number, filing status and exact refund amount.
@@ -57,3 +89,7 @@ Q: Why does my refund say still processing?
 A: The return may need extra review, have an error, or include credits such as the EITC that delay refunds until mid-February. Check for an IRS letter.
 Q: Can I speed up my refund by calling the IRS?
 A: No. Phone staff see the same information as the online tool. Only call if the tool asks you to or the normal time has passed.
+Q: What does "refund approved" mean?
+A: The IRS has finished processing your return and confirmed the refund amount. The tool usually shows the date it will be sent.
+Q: Who do I contact if my refund was taken for a debt?
+A: The agency named on the offset notice from the Bureau of the Fiscal Service, not the IRS.

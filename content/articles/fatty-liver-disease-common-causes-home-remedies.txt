@@ -2,6 +2,7 @@ title: Fatty Liver Disease: Causes, Symptoms and What Helps
 h1: Fatty Liver Disease: Causes, Symptoms and What Actually Helps
 desc: Fatty liver disease explained: the new name MASLD, common causes, why it often has no symptoms, how it is diagnosed, and the changes that help.
 category: health
+icon: heart
 excerpt: Fatty liver disease means too much fat has built up in the liver. It is very common, often causes no symptoms, and in most people improves with steady weight loss, activity and less alcohol.
 sources: NHS: Non-alcoholic fatty liver disease|https://www.nhs.uk/conditions/non-alcoholic-fatty-liver-disease/;; NIDDK: NAFLD and NASH|https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash;; American Liver Foundation: MASLD|https://liverfoundation.org/liver-diseases/fatty-liver-disease/
 related: ast-blood-test-main-causes-diagnosis-recovery
@@ -13,6 +14,8 @@ related: ast-blood-test-main-causes-diagnosis-recovery
 <li>Most people have no symptoms. It is often found by chance on a blood test or scan.</li>
 <li>Losing weight steadily is the most effective treatment for most people.</li>
 </ul></div>
+
+<p>Fatty liver disease is one of the most common liver conditions in the world. Estimates suggest that around a quarter to a third of adults have some degree of it, and many of them do not know. The good news is that it is usually found early, and the main treatments are things you can start yourself. This guide explains the new names, who is at risk, how doctors check how serious it is, and which changes make a real difference.</p>
 
 <h2>Types and names</h2>
 <p>In 2023, international liver societies agreed new names to describe the condition more accurately:</p>
@@ -32,8 +35,10 @@ related: ast-blood-test-main-causes-diagnosis-recovery
 <li>Some medicines, rapid weight loss, and certain genetic factors.</li>
 </ul>
 
+<!--FIG timeline | How fatty liver can progress | Stage 1=Simple fatty liver (steatosis): extra fat, little or no inflammation;Stage 2=MASH: fat plus inflammation and liver cell damage;Stage 3=Fibrosis: scar tissue starts to form;Stage 4=Cirrhosis: widespread scarring that changes how the liver works | Most people stay at the first stage. Earlier stages can improve with weight loss and less alcohol.-->
+
 <h2>Symptoms</h2>
-<p>Early fatty liver usually causes no symptoms at all. Some people notice tiredness or a dull ache in the upper right side of the tummy. If the liver becomes badly scarred, symptoms can include yellowing of the skin and eyes, itching, swelling in the legs or tummy, and easy bruising. These need prompt medical attention.</p>
+<p>Early fatty liver usually causes no symptoms at all. Some people notice tiredness or a dull ache in the upper right side of the belly. If the liver becomes badly scarred, symptoms can include yellowing of the skin and eyes, itching, swelling in the legs or belly, and easy bruising. These need prompt medical attention.</p>
 
 <h2>How it is diagnosed</h2>
 <p>Fatty liver is often suspected after a blood test shows raised liver enzymes such as ALT or AST (see our <a href="/ast-blood-test-main-causes-diagnosis-recovery">AST test guide</a>) or after an ultrasound done for another reason. Doctors then assess how much scarring there may be, using scores calculated from routine blood tests (such as FIB-4), a special scan called transient elastography (FibroScan), or occasionally a biopsy.</p>
@@ -52,8 +57,30 @@ related: ast-blood-test-main-causes-diagnosis-recovery
 <h3>Medicines</h3>
 <p>For people with MASH and significant scarring, specific medicines have started to become available in some countries, and some diabetes and weight-loss medicines can help. These are prescribed by specialists after assessment. Be cautious with supplements marketed as "liver detox"; some herbal products can harm the liver.</p>
 
+<h2>A simple week-by-week plan</h2>
+<!--FIG steps | Starting changes that help a fatty liver | Swap sugary drinks and juice for water, sparkling water or unsweetened tea;Walk briskly for 30 minutes on most days, building up gradually;Fill half your plate with vegetables and add beans, lentils or fish;Cut down alcohol and ask your doctor what limit, if any, is safe for you;Aim to lose about 0.5 to 1 kg (1 to 2 lb) a week if you are overweight;Recheck blood tests or a scan when your doctor advises | Small changes kept up for months work better than strict short-term diets.-->
+
+<p>Coffee comes up often in research on fatty liver: several large studies have linked regular coffee drinking with lower liver scarring, though this does not prove cause and effect. If you already drink coffee without lots of sugar and it suits you, there is no need to stop. Avoid "liver cleanse" products, which are not proven and can contain ingredients that harm the liver.</p>
+
+<h2>How doctors check how serious it is</h2>
+<p>The key question is not how much fat is in the liver but whether there is scarring. Doctors usually start with a <strong>FIB-4 score</strong>, calculated from your age and routine blood tests (AST, ALT and platelets). A low score means advanced scarring is unlikely. If the score is in the middle or high range, the next step is often a <strong>FibroScan</strong>, a painless ultrasound-based scan that measures liver stiffness, or a similar blood test such as ELF. A liver biopsy is now needed only in a minority of cases.</p>
+
+<h2>Medicines for MASH</h2>
+<p>In March 2024 the US Food and Drug Administration approved resmetirom (Rezdiffra) for adults with MASH and moderate to advanced scarring (stage F2 to F3), used together with diet and exercise. Some medicines used for type 2 diabetes and weight loss, such as GLP-1 receptor agonists, have also shown benefits for liver fat and inflammation, and their use for MASH has been under review. Vitamin E is sometimes used by specialists for selected people without diabetes. All of these are prescription decisions made after assessment.</p>
+
 <h2>Can it be reversed?</h2>
 <p>Yes, in many people. Fat in the liver and early inflammation can improve or disappear with weight loss and lifestyle changes. Scarring can also improve if the cause is removed early, while advanced cirrhosis is usually permanent, which is why early action matters.</p>
+
+<h2>Fatty liver in children</h2>
+<p>Fatty liver is now the most common liver disease in children in many countries, mostly linked to excess weight. It is often found when a child's blood tests or ultrasound are done for another reason. Treatment focuses on the whole family's eating and activity habits rather than strict diets for the child. A pediatrician will guide follow-up.</p>
+
+<h2>When to see a doctor</h2>
+<ul>
+<li>A blood test showed raised liver enzymes and you have not had them rechecked.</li>
+<li>You have type 2 diabetes, obesity or high cholesterol and have never had your liver assessed.</li>
+<li>You drink alcohol regularly above recommended limits.</li>
+<li>Urgently, if you notice yellow skin or eyes, a swollen belly, vomiting blood or black stools, or confusion.</li>
+</ul>
 ===FAQ===
 Q: Is fatty liver disease serious?
 A: Most people with fatty liver never develop serious liver damage, but a minority develop inflammation and scarring. It also signals higher risk of heart disease, so it is worth acting on.
@@ -63,3 +90,7 @@ Q: How much weight do I need to lose?
 A: Losing around 5 percent of body weight can reduce liver fat, and around 7 to 10 percent is linked to improvement in inflammation. Your doctor can give a target for you.
 Q: Can thin people get fatty liver?
 A: Yes. People of normal weight can develop it, especially with diabetes, high cholesterol or a genetic tendency.
+Q: Is coffee good for a fatty liver?
+A: Studies link regular coffee drinking with less liver scarring, but this does not prove coffee treats it. Plain coffee is fine for most people; avoid lots of added sugar.
+Q: How long does it take to reverse fatty liver?
+A: Liver fat can start to fall within weeks of steady weight loss and more activity. Improvements in inflammation and scarring take months to years and are checked with follow-up tests.

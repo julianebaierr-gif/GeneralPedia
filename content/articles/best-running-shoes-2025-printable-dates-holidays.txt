@@ -2,11 +2,14 @@ title: How to Choose Running Shoes: Types, Fit and Popular Models
 h1: How to Choose the Best Running Shoes for You
 desc: How to choose running shoes: neutral vs stability, cushioning, drop, trail vs road, getting the right fit, when to replace them, and well-known models to try on.
 category: how-to
+icon: shoe
 excerpt: The best running shoe is the one that fits your foot and feels comfortable on your runs. Here is how to understand shoe types, get the fit right, and narrow down which models to try.
 sources: American Academy of Podiatric Sports Medicine|https://www.aapsm.org/;; American Podiatric Medical Association|https://www.apma.org/;; NHS: Running for beginners|https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/get-running-with-couch-to-5k/
 related: how-to-stop-snoring-what-do-common
 ---
 <p>We have not lab-tested shoes, so this is a guide to choosing, not a ranking. Comfort is the best predictor of a good shoe for most runners; research has not found that one particular type prevents injuries for everyone.</p>
+
+<p>There is no single best running shoe for everyone, which is why "best of" lists rarely agree. The right shoe depends on your foot shape, how you run, where you run and what feels comfortable. This guide explains the main types of running shoe, the terms you will see on product pages, how to get the fit right, popular models worth trying on, how much to expect to pay, and when to replace them.</p>
 
 <h2>Know the main types</h2>
 <ul>
@@ -23,6 +26,8 @@ related: how-to-stop-snoring-what-do-common
 <li><strong>Stack height:</strong> how much material is under your foot.</li>
 <li><strong>Toe box:</strong> the front of the shoe. Your toes should be able to spread.</li>
 </ul>
+
+<!--FIG compare | Neutral vs stability running shoes | Neutral shoes=For runners whose feet roll inward a normal amount,Cushioned but flexible,Most runners start here,Examples include daily trainers from most brands;Stability shoes=For runners whose feet roll inward a lot (overpronation),Firmer support or guide rails on the inner side,Can help some runners feel more stable,Not needed for everyone | Comfort is the best guide. A gait check at a running store can help you decide.-->
 
 <h2>Getting the fit right</h2>
 <ol>
@@ -44,14 +49,36 @@ related: how-to-stop-snoring-what-do-common
 </ul>
 <p>Brands update these models most years, and changes between versions can alter the fit, so try the current version on.</p>
 
+<h2>How much to spend</h2>
+<p>Most popular daily trainers from major brands cost roughly $120 to $160 at full price in the US, while carbon-plated racing shoes often cost $200 or more. Older versions of the same model are often discounted heavily when a new version arrives, which can be good value if the older version fits you well. Beginners do not need racing shoes; a comfortable, durable daily trainer is the best first buy.</p>
+
+<!--FIG checklist | Running shoe fitting checklist | Shop later in the day when feet are slightly bigger;Wear the socks you run in;Leave about a thumb's width of space in front of the longest toe;Check the heel does not slip and the midfoot feels snug;Jog in the shoes before deciding, if the store allows;Choose on comfort, not on color or brand | A comfortable shoe from the first try is a better sign than one that needs "breaking in".-->
+
 <h2>When to replace running shoes</h2>
 <p>A common guideline is every 300 to 500 miles (about 500 to 800 km), but it depends on your weight, running style and the shoe. Signs they are worn out include flattened, creased midsoles, worn-through outsole rubber, and new aches after runs that go away with a fresh pair.</p>
+
+<h3>Signs your shoes are worn out</h3>
+<ul>
+<li>The midsole looks creased or compressed, and the shoe feels flat.</li>
+<li>The outsole tread is worn smooth in places.</li>
+<li>New aches in your feet, shins or knees after runs that used to feel fine.</li>
+<li>The shoe tilts when placed on a flat surface.</li>
+</ul>
+<h3>Making shoes last longer</h3>
+<p>Use your running shoes only for running, untie them rather than kicking them off, let them air-dry away from direct heat if they get wet, and rotate two pairs if you run most days. Many runners keep a note of the date they started using a pair, or use a running app that tracks mileage per shoe.</p>
 
 <h2>Tips for new runners</h2>
 <ul>
 <li>Build up slowly, for example with a walk-run plan such as the NHS Couch to 5K.</li>
 <li>If you have foot pain, previous injuries or conditions such as diabetes, ask a podiatrist for advice before choosing shoes.</li>
 </ul>
+
+<h2>Road, trail or treadmill?</h2>
+<p>Road shoes work well on pavement, tracks and treadmills. If you run on muddy or rocky trails, trail shoes add grippy lugs, a tougher upper and sometimes a rock plate to protect your feet. For light gravel paths and park trails, a road shoe is usually fine. Treadmill running is slightly easier on the legs than pavement, and any comfortable road shoe works.</p>
+
+<h2>A simple start for new runners</h2>
+<p>Beginners often get injured by doing too much too soon rather than by wearing the "wrong" shoe. A walk-run approach builds fitness gradually: for example, start with three sessions a week of one minute running and two minutes walking, repeated for 20 to 30 minutes, and lengthen the running intervals each week as it feels easier. Many free plans, such as Couch to 5K, follow this pattern over about nine weeks. Rest days matter as much as running days, because muscles, tendons and bones adapt during recovery.</p>
+<p>If a new pain does not ease after a few days of rest, or makes you limp, stop running and see a doctor or physical therapist.</p>
 ===FAQ===
 Q: How do I choose the right running shoes?
 A: Pick the type for your running (road, trail, daily training or racing), then try several on in the afternoon with your running socks and choose the most comfortable.
@@ -61,3 +88,7 @@ Q: How often should I replace running shoes?
 A: Roughly every 300 to 500 miles, or when the cushioning feels flat and the outsole is worn.
 Q: Do I need stability running shoes?
 A: Only if you feel more comfortable with support or have been advised to use them. Most runners do well in neutral shoes.
+Q: How much should I spend on running shoes?
+A: Most good daily trainers cost about $120 to $160 at full price, and previous versions are often discounted. Beginners do not need expensive racing shoes.
+Q: Can I use running shoes for walking?
+A: Yes. Running shoes are comfortable for walking, though dedicated walking shoes can be firmer and last longer for heavy daily walking.

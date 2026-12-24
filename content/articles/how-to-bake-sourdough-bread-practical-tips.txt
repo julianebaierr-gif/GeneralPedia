@@ -2,10 +2,13 @@ title: How to Bake Sourdough Bread: Simple Beginner Recipe
 h1: How to Bake Sourdough Bread: A Simple Beginner Recipe and Schedule
 desc: A beginner sourdough recipe with gram measurements: an active starter, mixing, stretch and folds, bulk fermentation, shaping, cold proof and baking in a Dutch oven.
 category: lifestyle
+icon: bread
 excerpt: Sourdough needs only flour, water, salt and a lively starter, plus time. This beginner recipe makes one loaf, with a simple schedule and the signs to look for at each stage.
 sources: King Arthur Baking: Sourdough baking guide|https://www.kingarthurbaking.com/recipes/sourdough;; King Arthur Baking: Sourdough starter|https://www.kingarthurbaking.com/recipes/sourdough-starter-recipe;; USDA FSIS: Food safety basics|https://www.fsis.usda.gov/food-safety
 related: how-cook-bacon-oven, oz-to-gallon-explanations-practical-facts-overview
 ---
+<p>Sourdough bread uses just flour, water, salt and a starter, but the process can feel mysterious the first time. The secret is that time and temperature do most of the work. This guide gives a reliable beginner recipe with weights, a realistic schedule, step-by-step method, how to tell when each stage is done, and fixes for the most common problems.</p>
+
 <h2>Ingredients (one loaf)</h2>
 <table><thead><tr><th>Ingredient</th><th>Amount</th><th>Baker's %</th></tr></thead><tbody>
 <tr><td>Bread flour (or 450 g bread flour + 50 g whole wheat)</td><td>500 g</td><td>100%</td></tr>
@@ -29,6 +32,8 @@ related: how-cook-bacon-oven, oz-to-gallon-explanations-practical-facts-overview
 <tr><td>Next morning</td><td>Bake straight from the fridge</td></tr>
 </tbody></table>
 
+<!--FIG timeline | A two-day sourdough schedule | Day 1, evening=Feed your starter so it peaks the next morning;Day 2, 9:00=Mix flour and water and rest (autolyse);Day 2, 10:00=Add starter and salt and mix well;Day 2, 10:30 to 12:00=Three or four sets of stretch and folds;Day 2, afternoon=Bulk fermentation until the dough grows about 50% to 75%;Day 2, evening=Shape and place in the fridge overnight;Day 3, morning=Bake straight from the fridge | Timings assume a kitchen around 75°F. Cooler kitchens need longer.-->
+
 <h2>Method</h2>
 <ol>
 <li><strong>Autolyse:</strong> mix the flour with 320 g of the water until no dry flour remains. Cover and rest 30 to 60 minutes. This makes the dough easier to work.</li>
@@ -42,6 +47,12 @@ related: how-cook-bacon-oven, oz-to-gallon-explanations-practical-facts-overview
 <li><strong>Cool</strong> on a rack for at least an hour before slicing; the inside is still cooking.</li>
 </ol>
 
+<h2>Water temperature and your kitchen</h2>
+<p>Fermentation speeds up as dough gets warmer. Many bakers aim for a dough temperature of about 75 to 78°F (24 to 26°C) after mixing. In a cool kitchen, use warmer water (around 85 to 95°F); in a hot kitchen, use cooler water. An inexpensive kitchen thermometer makes your timings much more predictable. If your kitchen is cold, an oven with just the light on, or a spot near (not on) a warm appliance, can keep the dough cozy.</p>
+
+<h2>Baking without a Dutch oven</h2>
+<p>A covered Dutch oven traps steam, which helps the loaf rise and gives a crisp crust. If you do not have one, bake on a preheated baking stone or heavy baking sheet and create steam: put an empty metal pan on the bottom rack while the oven preheats, then pour in a cup of hot water just after you load the bread (protect your hands and face from the steam). Remove the pan after 20 minutes so the crust can brown.</p>
+
 <h2>Troubleshooting</h2>
 <ul>
 <li><strong>Dense, flat loaf:</strong> usually under-fermented. Let bulk fermentation go longer, and make sure the starter is active.</li>
@@ -51,6 +62,9 @@ related: how-cook-bacon-oven, oz-to-gallon-explanations-practical-facts-overview
 <li><strong>Pale crust:</strong> bake longer with the lid off.</li>
 </ul>
 <p>Use a hot oven safely: oven gloves, and lower the dough on its parchment paper rather than dropping it into the pot. For a cooked breakfast to go with it, see <a href="/how-cook-bacon-oven">how to cook bacon in the oven</a>.</p>
+
+<h2>Storing sourdough</h2>
+<p>Let the loaf cool for at least an hour before slicing, because the inside is still setting. Store it cut side down on a board, or in a paper or cloth bag, for two to three days. Plastic bags keep it soft but make the crust chewy. For longer storage, slice the loaf and freeze it in a freezer bag, then toast slices straight from frozen.</p>
 ===FAQ===
 Q: How long does sourdough take to make?
 A: About 24 hours from mixing to baking with an overnight cold proof, though most of that time is waiting.
@@ -60,3 +74,7 @@ Q: Why is my sourdough dense?
 A: Most often the dough was under-fermented or the starter was not active enough. Let bulk fermentation run longer.
 Q: Can I bake sourdough without a Dutch oven?
 A: Yes. Bake on a hot baking stone or tray and add steam with a tray of boiling water on the oven floor for the first 20 minutes.
+Q: What hydration is best for beginner sourdough?
+A: Around 65% to 70% water to flour is easier to handle. Higher hydration doughs are more open but stickier to shape.
+Q: How do I know bulk fermentation is done?
+A: The dough has grown by about half to three quarters, looks domed and bubbly at the edges, and feels airy and jiggly when you move the bowl.

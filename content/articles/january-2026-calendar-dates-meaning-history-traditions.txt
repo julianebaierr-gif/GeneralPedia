@@ -2,10 +2,13 @@ title: January 2026 Calendar: Holidays, Key Dates and Observances
 h1: January 2026 Calendar: US Holidays, Key Dates and Observances
 desc: January 2026 at a glance: the calendar grid, US federal holidays (New Year's Day and Martin Luther King Jr. Day), other observances, and quick facts about the month.
 category: tools
+icon: calendar
 excerpt: January 2026 starts on a Thursday and ends on a Saturday. It has two US federal holidays: New Year's Day on Thursday, January 1, and Martin Luther King Jr. Day on Monday, January 19.
 sources: OPM: Federal holidays|https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/;; timeanddate.com: January 2026 calendar|https://www.timeanddate.com/calendar/monthly.html?year=2026&month=1&country=1
 related: when-does-lent-start-what-means-key, memorial-day-2026-dates-meaning-history-traditions
 ---
+<p>January 2026 began on a Thursday, with New Year's Day giving many people a four-day weekend, and Martin Luther King Jr. Day on Monday, January 19. Below you will find the full calendar, US federal holidays, religious and cultural observances, night-sky events, the history of the month's name, and planning tips, plus a quick look at the same dates for January 2027.</p>
+
 <h2>January 2026 at a glance</h2>
 <table><thead><tr><th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr></thead><tbody>
 <tr><td></td><td></td><td></td><td></td><td><strong>1</strong></td><td>2</td><td>3</td></tr>
@@ -32,8 +35,34 @@ related: when-does-lent-start-what-means-key, memorial-day-2026-dates-meaning-hi
 </ul>
 <p>Lunar New Year falls on February 17 in 2026, so it is not in January this year.</p>
 
+<h2>Night sky in January 2026</h2>
+<!--FIG timeline | January 2026 sky events | January 3=Full Wolf Moon, the first full moon of 2026 and a supermoon;January 3 to 4=Quadrantid meteor shower peaks, though bright moonlight made it harder to see;January 18=New moon, the darkest skies of the month;January 25=First quarter moon | Times vary by location. Almanac and astronomy sources list exact times for your time zone.-->
+<p>The name "Wolf Moon" for January's full moon comes from North American and European folklore, which linked it with wolves howling in midwinter. Other traditional names include Cold Moon and Ice Moon.</p>
+
 <h2>About January</h2>
 <p>January is named after Janus, the Roman god of beginnings and doorways, usually shown with two faces looking forward and back. It became the first month of the year in the Roman calendar reforms and remained so in the Gregorian calendar used today.</p>
+
+<h2>Awareness months and weeks</h2>
+<ul>
+<li><strong>Whole month:</strong> January is widely observed in the US as National Blood Donor Month, National Mentoring Month and Cervical Health Awareness Month, among others.</li>
+<li><strong>Dry January:</strong> a popular challenge to give up alcohol for the month, which began in the UK and has spread widely.</li>
+<li><strong>Veganuary:</strong> a campaign encouraging people to try a plant-based diet for January.</li>
+<li><strong>New Year's resolutions:</strong> January is the most common time for gym sign-ups and fitness goals.</li>
+</ul>
+
+<h2>Why the year starts on January 1</h2>
+<p>The Romans originally began their year in March. In 153 BC they moved the start of the civil year to January 1, when new consuls took office, and Julius Caesar's calendar reform in 46 BC kept that date. In medieval Europe, many countries began the year on other dates, such as March 25. The Gregorian calendar, introduced in 1582, restored January 1 as New Year's Day, and Britain and its American colonies adopted it in 1752.</p>
+<h2>Martin Luther King Jr. Day</h2>
+<p>President Ronald Reagan signed the law creating the holiday in 1983, and it was first observed nationally in 1986. By 2000, all 50 states observed it. In 1994, Congress designated it a national day of service, encouraging Americans to volunteer in their communities. The holiday falls on the third Monday of January, close to Dr. King's birthday on January 15, 1929.</p>
+
+<h2>January symbols and quick facts</h2>
+<ul>
+<li><strong>Birthstone:</strong> garnet, usually deep red.</li>
+<li><strong>Birth flowers:</strong> carnation and snowdrop.</li>
+<li><strong>Zodiac signs:</strong> Capricorn (to about January 19) and Aquarius (from about January 20).</li>
+<li><strong>Season:</strong> midwinter in the Northern Hemisphere and midsummer in the Southern Hemisphere, where January is often the hottest month.</li>
+<li><strong>Earth and Sun:</strong> Earth reaches perihelion, its closest point to the Sun, in early January each year. Winter is caused by the tilt of Earth's axis, not by distance from the Sun.</li>
+</ul>
 
 <h2>Planning tips</h2>
 <ul>
@@ -41,6 +70,18 @@ related: when-does-lent-start-what-means-key, memorial-day-2026-dates-meaning-hi
 <li>Banks and post offices close on federal holidays, so allow for delays to transfers and mail.</li>
 </ul>
 <p>Looking further ahead? See when <a href="/when-does-lent-start-what-means-key">Lent starts</a> and the date of <a href="/memorial-day-2026-dates-meaning-history-traditions">Memorial Day</a>.</p>
+
+<h2>Looking ahead: January 2027</h2>
+<table><thead><tr><th>Date</th><th>Day</th><th>Event</th></tr></thead><tbody>
+<tr><td>January 1, 2027</td><td>Friday</td><td>New Year's Day (federal holiday), giving a three-day weekend</td></tr>
+<tr><td>January 6, 2027</td><td>Wednesday</td><td>Epiphany</td></tr>
+<tr><td>January 7, 2027</td><td>Thursday</td><td>Orthodox Christmas (Julian calendar churches)</td></tr>
+<tr><td>January 18, 2027</td><td>Monday</td><td>Martin Luther King Jr. Day (federal holiday, third Monday)</td></tr>
+<tr><td>January 27, 2027</td><td>Wednesday</td><td>International Holocaust Remembrance Day</td></tr>
+</tbody></table>
+<p>The federal holiday rules are set by law: New Year's Day is always January 1 (observed on the nearest weekday if it falls on a weekend), and Martin Luther King Jr. Day is always the third Monday in January. You can check the official list each year on the US Office of Personnel Management website.</p>
+<h2>Printable calendar tips</h2>
+<p>If you print the grid above for planning, add school term dates, bill due dates and birthdays at the start of the month. Many people also mark tax-related dates: W-2 forms are due to employees by January 31, and the final quarterly estimated tax payment for the previous year is usually due in mid-January.</p>
 ===FAQ===
 Q: What day does January 2026 start on?
 A: Thursday, January 1, 2026.
@@ -50,3 +91,7 @@ Q: What federal holidays are in January 2026?
 A: New Year's Day on January 1 and Martin Luther King Jr. Day on January 19.
 Q: Is Lunar New Year in January 2026?
 A: No. Lunar New Year 2026 falls on February 17.
+Q: When was the full moon in January 2026?
+A: The Wolf Moon was full on January 3, 2026, and it was a supermoon.
+Q: When is Martin Luther King Jr. Day 2027?
+A: Monday, January 18, 2027, the third Monday of January.

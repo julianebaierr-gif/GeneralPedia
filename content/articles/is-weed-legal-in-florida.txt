@@ -1,54 +1,93 @@
-title: Is Weed Legal in Florida? Medical Marijuana and the Law
+title: Is Weed Legal in Florida? Medical Marijuana and the Law in 2026
 h1: Is Weed Legal in Florida? Medical Marijuana, Recreational Use and the Law
-desc: Recreational marijuana is still illegal in Florida, but medical marijuana is legal for qualifying patients. What the law allows, how to get a card, and penalties.
+desc: Recreational marijuana is still illegal in Florida in 2026; medical marijuana is legal for registered patients. Penalties, how to get a card, and rules for visitors.
 category: finance
-excerpt: Recreational marijuana remains illegal in Florida. Medical marijuana is legal for patients with a qualifying condition and a state ID card. Here is what is allowed and what is not.
-sources: Florida Office of Medical Marijuana Use|https://knowthefactsmmj.com/;; Florida Statutes 893.13 (drug offenses)|http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0800-0899/0893/Sections/0893.13.html;; Florida Division of Elections: Initiatives|https://dos.fl.gov/elections/
+icon: scale
+excerpt: Recreational marijuana remains illegal in Florida. Medical marijuana is legal for patients with a qualifying condition and a state ID card. Here is what is allowed, what the penalties are, where legalization efforts stand in 2026, and what visitors should know.
+sources: Florida Office of Medical Marijuana Use|https://knowthefactsmmj.com/;; Florida Statutes 893.13 (drug offenses)|http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0800-0899/0893/Sections/0893.13.html;; Florida Statutes 381.986 (medical use of marijuana)|https://m.flsenate.gov/statutes/381.986;; Florida Division of Elections: Initiatives|https://dos.fl.gov/elections/
 related: truck-accident-attorney
 ---
-<p class="dek">This is general information about Florida law, not legal advice. Laws change, and federal law also applies. For your situation, speak to a Florida-licensed lawyer.</p>
+<p>This is general information about Florida law as of December 2026, not legal advice. Laws change, local policies differ, and federal law also applies. For your own situation, speak to a Florida-licensed lawyer.</p>
 
 <h2>The short answer</h2>
 <ul>
-<li><strong>Recreational marijuana:</strong> illegal in Florida.</li>
-<li><strong>Medical marijuana:</strong> legal for registered patients with a qualifying condition, bought from licensed treatment centers.</li>
-<li><strong>Federal law:</strong> marijuana is still illegal under federal law, which matters on federal land and for things such as firearm purchases and some jobs.</li>
+<li><strong>Recreational marijuana:</strong> illegal in Florida for everyone, residents and visitors.</li>
+<li><strong>Medical marijuana:</strong> legal for registered patients with a qualifying condition, bought only from licensed Medical Marijuana Treatment Centers.</li>
+<li><strong>Hemp-derived CBD:</strong> legal if it contains no more than 0.3% delta-9 THC and meets Florida's labeling and testing rules.</li>
+<li><strong>Federal law:</strong> marijuana remains federally controlled, which matters on federal land, at airports, for firearm purchases and for some jobs.</li>
 </ul>
 
-<h2>Recreational use</h2>
-<p>Possessing, selling or growing marijuana without a medical card is a criminal offence in Florida. In November 2024, Amendment 3, which would have legalized adult recreational use, received a majority of votes but fell short of the 60% that Florida requires for constitutional amendments, so it did not pass. Campaigners have continued efforts for future ballots; check the Florida Division of Elections for current initiatives.</p>
-<p>Under state law, possessing <strong>20 grams or less</strong> of cannabis is generally a first-degree misdemeanor, which can carry up to a year in jail and a fine. Possessing more than 20 grams is generally a felony. Selling, trafficking and possession near schools carry heavier penalties. Some Florida cities and counties have policies allowing civil citations for small amounts, but this does not make possession legal. A drug conviction can also lead to a driving license suspension.</p>
+<!--FIG compare | What is and is not legal in Florida | Legal=Medical marijuana for registered patients,Buying from licensed treatment centers,Hemp CBD with 0.3% delta-9 THC or less,Caregivers helping registered patients;Not legal=Recreational possession or use,Selling or sharing without a license,Growing plants at home,Smoking in public places,Driving under the influence | A quick summary of Florida's rules in 2026.-->
 
-<h2>Medical marijuana</h2>
-<p>Florida voters approved medical marijuana through Amendment 2 in 2016. To use it legally, you need:</p>
-<ol>
-<li>A <strong>qualifying condition</strong>, such as cancer, epilepsy, glaucoma, HIV/AIDS, PTSD, Crohn's disease, Parkinson's disease, multiple sclerosis, ALS, chronic nonmalignant pain related to a qualifying condition, or another condition a physician believes is comparable.</li>
-<li>Certification from a <strong>qualified Florida physician</strong> registered with the state.</li>
-<li>Registration with the state's Medical Marijuana Use Registry and a <strong>Medical Marijuana Use Registry ID card</strong>, which must be renewed.</li>
-<li>Purchases only from licensed Medical Marijuana Treatment Centers.</li>
-</ol>
-<p>Patients must be Florida residents (or seasonal residents who meet the rules). Minors can qualify with a parent or guardian as caregiver and additional requirements.</p>
+<h2>Recreational use and penalties</h2>
+<p>Possessing, selling or growing marijuana without a valid medical card is a criminal offence in Florida. Under state law, possessing <strong>20 grams or less</strong> of cannabis is generally a first-degree misdemeanor, which can carry up to a year in jail and a fine of up to $1,000. Possessing more than 20 grams is generally a third-degree felony. Selling, trafficking, and possession within 1,000 feet of a school or certain other places carry heavier penalties.</p>
+<p>Some Florida cities and counties have civil citation programs that let police issue a fine instead of an arrest for small amounts. These programs reduce the consequences in some cases, but they do not make possession legal, and they do not apply everywhere. A drug conviction can also affect a driving license, student financial aid, housing and immigration status.</p>
+
+<h2>Where legalization stands in 2026</h2>
+<p>Florida changes its constitution through ballot amendments that need <strong>60% of the vote</strong>, not a simple majority.</p>
+
+<!--FIG timeline | Florida cannabis law timeline | 2014=Medical marijuana amendment gets 58% of the vote and fails;2016=Amendment 2 passes with about 71%, legalizing medical marijuana;2017=Legislature writes the medical marijuana rules into law;2024=Amendment 3 for adult recreational use gets about 56% and fails;2026=New ballot drive falls short of verified signatures, no 2026 vote | Recreational use has come close but has never reached the 60% Florida requires.-->
+
+<p>In November 2024, Amendment 3, which would have legalized recreational use for adults 21 and over, won about 56% of the vote, short of the 60% needed. Supporters launched a new petition for the 2026 ballot, but state officials reported that it did not reach the required number of verified signatures, and court challenges did not put it back on the ballot. The 2026 legislative session also ended without changing cannabis laws. For the current status of any initiative, check the Florida Division of Elections.</p>
+<p>At the federal level, there have been moves in 2025 and 2026 to reclassify marijuana under federal drug schedules. Rescheduling would affect medical research and how businesses are taxed. It would not, on its own, make recreational marijuana legal in Florida.</p>
+
+<h2>Medical marijuana: who qualifies</h2>
+<p>Medical marijuana is governed by the Florida Constitution and section 381.986 of the Florida Statutes. Qualifying conditions include:</p>
+<ul>
+<li>Cancer</li>
+<li>Epilepsy</li>
+<li>Glaucoma</li>
+<li>HIV and AIDS</li>
+<li>Post-traumatic stress disorder (PTSD)</li>
+<li>Amyotrophic lateral sclerosis (ALS)</li>
+<li>Crohn's disease</li>
+<li>Parkinson's disease</li>
+<li>Multiple sclerosis</li>
+<li>Medical conditions of the same kind or class as, or comparable to, those listed</li>
+<li>A terminal condition diagnosed by a physician</li>
+<li>Chronic nonmalignant pain caused by, or originating from, a qualifying condition</li>
+</ul>
+
+<h2>How to get a Florida medical marijuana card</h2>
+
+<!--FIG steps | Getting a medical marijuana card in Florida | Book an in-person exam with a qualified physician registered with the state;The physician certifies your qualifying condition and enters it in the Medical Marijuana Use Registry;Apply for your Registry ID card online and pay the state fee;Once approved, buy only from licensed Medical Marijuana Treatment Centers;Renew your certification and ID card before they expire | The process is run by the Office of Medical Marijuana Use (OMMU).-->
+
+<p>You must be a Florida resident, or a seasonal resident who meets the state's definition, and you need proof of residence. Patients under 18 can qualify with a parent or legal guardian registered as their caregiver and additional requirements, including a second physician's agreement in some cases. Physician fees are set by each clinic and are separate from the state card fee. Check the Office of Medical Marijuana Use website for the current fee and renewal rules.</p>
 
 <h2>Rules for card holders</h2>
 <ul>
-<li>Smoking is not allowed in public places, and use in public generally is restricted.</li>
-<li>Driving under the influence is illegal, card or no card.</li>
-<li>Home growing is not allowed.</li>
-<li>There are limits on how much you can buy in a given period, set by your physician's certification and state rules.</li>
-<li>Employers can still have drug-free workplace policies.</li>
+<li><strong>Where you can use it:</strong> not in public places, on public transport, at work without permission, or on school grounds. Smoking is not allowed in enclosed indoor workplaces.</li>
+<li><strong>Driving:</strong> driving under the influence of marijuana is illegal whether or not you have a card.</li>
+<li><strong>Growing:</strong> home cultivation is not allowed.</li>
+<li><strong>Amounts:</strong> the amount you can buy in a given period is limited by your physician's certification and state rules.</li>
+<li><strong>Carry your card:</strong> keep your Registry ID card with you when you have medical marijuana, and keep products in their original packaging.</li>
+<li><strong>Jobs and housing:</strong> employers can keep drug-free workplace policies, and landlords may have their own rules.</li>
+<li><strong>Firearms:</strong> federal law restricts gun purchases by people who use marijuana, which creates conflicts for some card holders. Get legal advice if this affects you.</li>
 </ul>
 
-<h2>CBD and hemp</h2>
-<p>Hemp-derived CBD products with no more than 0.3% delta-9 THC are legal under federal and Florida law, provided they meet Florida's labeling and testing rules. Products marketed as hemp can still contain intoxicating amounts of other cannabinoids, and laws on these products have been changing, so buy from reputable retailers and check the lab results.</p>
+<h2>CBD, hemp and delta-8</h2>
+<p>Hemp-derived CBD products with no more than 0.3% delta-9 THC by dry weight are legal under federal and Florida law, provided they meet Florida's labeling, testing and packaging rules. Products sold as hemp can still contain intoxicating cannabinoids such as delta-8 THC, and the rules for these products, including age limits, have been changing. Buy from reputable retailers, check that the product has a batch-specific lab certificate (often via a QR code), and avoid products with no clear labeling.</p>
 
-<h2>Traveling</h2>
-<p>Carrying marijuana across state lines is a federal offence, even between states where it is legal, and it is not allowed on flights. A Florida medical card is not generally recognized in other states.</p>
+<h2>Visitors and travel</h2>
+<ul>
+<li>A medical card or recreational purchase from another state does <strong>not</strong> make possession legal in Florida. Florida does not accept out-of-state medical cards.</li>
+<li>Carrying marijuana across state lines is a federal offence, even between states where it is legal.</li>
+<li>Do not take marijuana through airport security or onto cruise ships, which are subject to federal and international rules.</li>
+<li>National parks, military bases and other federal land in Florida follow federal law, so even card holders can be cited there.</li>
+</ul>
+
+<h2>If you are charged</h2>
+<p>A first-time possession charge may be eligible for a pretrial diversion program in some counties, which can lead to the charge being dropped if you complete the conditions. Outcomes depend on the amount, the location and your record. Speak to a criminal defense lawyer or the public defender's office as soon as possible, and do not discuss the case with police without legal advice.</p>
 ===FAQ===
-Q: Is recreational weed legal in Florida?
-A: No. Recreational marijuana is illegal. A 2024 ballot measure to legalize it won a majority but not the 60% required.
+Q: Is recreational weed legal in Florida in 2026?
+A: No. Recreational marijuana is illegal. A 2024 ballot measure won about 56% but not the 60% required, and no recreational measure is on the 2026 ballot.
 Q: Is medical marijuana legal in Florida?
 A: Yes, for patients with a qualifying condition, a physician certification and a state Medical Marijuana Use Registry ID card.
 Q: What is the penalty for possessing a small amount of weed in Florida?
-A: Possessing 20 grams or less is generally a first-degree misdemeanor, punishable by up to a year in jail and a fine.
+A: Possessing 20 grams or less is generally a first-degree misdemeanor, punishable by up to a year in jail and a fine of up to $1,000.
+Q: Can tourists buy weed in Florida?
+A: No. Recreational sales are illegal, and Florida does not accept medical marijuana cards from other states.
 Q: Is CBD legal in Florida?
 A: Hemp-derived CBD with no more than 0.3% delta-9 THC is legal if it meets Florida's labeling and testing rules.
+Q: Can you grow marijuana at home in Florida?
+A: No. Home cultivation is not allowed, even for medical patients.

@@ -2,12 +2,15 @@ title: Right Triangle Calculator: Find Any Side, Angles and Area
 h1: Right Triangle Calculator: Find a Missing Side, Angles and Area
 desc: Free right triangle calculator: enter two sides to find the third, both angles, area and perimeter. Includes the Pythagorean theorem, worked examples and SOH CAH TOA.
 category: tools
+icon: calculator
 tool: right-triangle
 excerpt: Enter any two sides of a right triangle to find the third side, the two acute angles, the area and the perimeter. The formulas and worked examples are explained below.
 sources: Khan Academy: Pythagorean theorem|https://www.khanacademy.org/math/geometry/hs-geo-trig/hs-geo-pyth-theorem/a/pythagorean-theorem-review;; Khan Academy: Trigonometric ratios in right triangles|https://www.khanacademy.org/math/geometry/hs-geo-trig/hs-geo-trig-ratios-intro/a/finding-trig-ratios-in-right-triangles
 related: 12mm-to-inches-meaning-background-practical-facts, roth-ira-calculator-how-works-formula-quick
 ---
+<p>Right triangles appear everywhere: in roof pitches, ramps, ladders, screen sizes, map distances and homework. Enter any two sides in the calculator below to find the third side, both angles, the area and the perimeter. Below it you will find the formulas it uses, worked examples, the special right triangles worth memorizing, and real-life uses.</p>
 <!--TOOL-->
+
 <h2>The parts of a right triangle</h2>
 <ul>
 <li>One angle is exactly <strong>90 degrees</strong>.</li>
@@ -33,6 +36,11 @@ related: 12mm-to-inches-meaning-background-practical-facts, roth-ira-calculator-
 </ul>
 <p>To get the angle, use the inverse function on a calculator. In the 3-4-5 triangle, with a = 3 opposite angle A: tan A = 3 ÷ 4 = 0.75, so A = tan⁻¹(0.75) ≈ <strong>36.87°</strong>, and B = 90 − 36.87 = <strong>53.13°</strong>.</p>
 
+<!--FIG steps | Solving a right triangle from two legs | Write the legs as a and b, for example a = 6 and b = 8;Find the hypotenuse: c = square root of (6 squared + 8 squared) = square root of 100 = 10;Find angle A: tan A = 6 / 8 = 0.75, so A = inverse tan(0.75) = 36.87 degrees;Find angle B: 90 - 36.87 = 53.13 degrees;Area = 6 x 8 / 2 = 24, perimeter = 6 + 8 + 10 = 24 | The 6-8-10 triangle is simply the 3-4-5 triangle doubled.-->
+
+<h3>When you know one side and an angle</h3>
+<p>If you know one side and one of the acute angles, the Pythagorean theorem alone is not enough, but the trigonometric ratios solve it. For example, a ladder 12 feet long leaning at 75 degrees to the ground reaches a height of 12 x sin 75 = about 11.6 feet, and its foot is 12 x cos 75 = about 3.1 feet from the wall.</p>
+
 <h2>Area and perimeter</h2>
 <ul>
 <li><strong>Area</strong> = (a × b) ÷ 2. For 3-4-5: 3 × 4 ÷ 2 = 6.</li>
@@ -45,6 +53,17 @@ related: 12mm-to-inches-meaning-background-practical-facts, roth-ira-calculator-
 <tr><td>30-60-90</td><td>1 : √3 : 2</td><td>Half of an equilateral triangle</td></tr>
 </tbody></table>
 
+<h3>Common Pythagorean triples</h3>
+<p>A Pythagorean triple is a set of three whole numbers that form a right triangle. Any multiple of a triple is also a triple.</p>
+<table><thead><tr><th>Triple</th><th>Check</th></tr></thead><tbody>
+<tr><td>3, 4, 5</td><td>9 + 16 = 25</td></tr>
+<tr><td>5, 12, 13</td><td>25 + 144 = 169</td></tr>
+<tr><td>8, 15, 17</td><td>64 + 225 = 289</td></tr>
+<tr><td>7, 24, 25</td><td>49 + 576 = 625</td></tr>
+<tr><td>20, 21, 29</td><td>400 + 441 = 841</td></tr>
+</tbody></table>
+<!--FIG facts | Special right triangles | 45-45-90=Legs x and x, hypotenuse x times the square root of 2 (about 1.414x);30-60-90=Short leg x, long leg x times the square root of 3 (about 1.732x), hypotenuse 2x;3-4-5=The simplest whole-number right triangle, angles about 36.87 and 53.13 degrees | Memorizing these saves time on tests and building projects.-->
+
 <h2>Everyday uses</h2>
 <ul>
 <li>Working out the length of a ladder needed to reach a height safely.</li>
@@ -53,6 +72,32 @@ related: 12mm-to-inches-meaning-background-practical-facts, roth-ira-calculator-
 <li>Calculating roof pitch and rafter length.</li>
 </ul>
 <p>Need to convert units first? Use our <a href="/12mm-to-inches-meaning-background-practical-facts">mm to inches converter</a>.</p>
+
+<h2>Practical examples</h2>
+<ul>
+<li><strong>Squaring a corner:</strong> builders mark 3 feet along one wall and 4 feet along the other. If the diagonal between the marks is exactly 5 feet, the corner is square. For bigger layouts, use 6-8-10 or 9-12-15.</li>
+<li><strong>TV and screen size:</strong> screen sizes are measured diagonally. A 16:9 screen 48 inches wide and 27 inches tall has a diagonal of about 55 inches.</li>
+<li><strong>Ramps:</strong> US accessibility guidelines generally limit wheelchair ramps to a slope of 1:12, meaning 12 inches of length for every inch of rise. A 24-inch rise needs about 24 feet of ramp.</li>
+<li><strong>Roof pitch:</strong> a 6/12 roof rises 6 inches for every 12 inches across, an angle of about 26.6 degrees.</li>
+</ul>
+<p>Measuring tasks like these often mix metric and inch units; see our <a href="/12mm-to-inches-meaning-background-practical-facts">millimeters to inches converter</a> if you need to switch.</p>
+
+<h2>How to use the calculator</h2>
+<ol>
+<li>Enter any two of the three sides. Leave the one you want to find empty.</li>
+<li>Use the same unit for every side, for example all in inches or all in centimeters. The answer is in the same unit.</li>
+<li>Read the missing side, the two acute angles in degrees, the area (in square units) and the perimeter.</li>
+</ol>
+<p>If you enter a leg that is longer than the hypotenuse, there is no real triangle, because the hypotenuse is always the longest side. Check your numbers if the calculator cannot give an answer.</p>
+<h2>Common mistakes</h2>
+<ul>
+<li><strong>Adding sides instead of squares:</strong> 3 + 4 is not 5; it is 3 squared plus 4 squared that equals 5 squared.</li>
+<li><strong>Calculator in the wrong mode:</strong> scientific calculators can work in degrees or radians. Make sure yours is in degrees for everyday problems.</li>
+<li><strong>Mixing units:</strong> a 3-foot side and a 4-inch side cannot be combined without converting one of them first.</li>
+<li><strong>Using the theorem on other triangles:</strong> a² + b² = c² works only when there is a 90-degree angle. For other triangles, use the law of sines or the law of cosines.</li>
+</ul>
+<h2>A short history</h2>
+<p>The theorem is named after the Greek mathematician Pythagoras, who lived around 500 BC, but the relationship was known much earlier. A Babylonian clay tablet known as Plimpton 322, dated to around 1800 BC, lists sets of numbers related to right triangles, and builders in ancient Egypt and India used right-angle rules in construction. Today there are hundreds of known proofs of the theorem.</p>
 ===FAQ===
 Q: How do I find the hypotenuse of a right triangle?
 A: Square both legs, add them, and take the square root: c equals the square root of a squared plus b squared.
@@ -62,3 +107,7 @@ Q: What is a 3-4-5 triangle?
 A: A right triangle with legs 3 and 4 and hypotenuse 5. It is used to check that corners are exactly square.
 Q: Do the angles in a right triangle always add to 180 degrees?
 A: Yes, like all triangles. The right angle is 90 degrees, so the other two add up to 90.
+Q: How do I find a missing leg of a right triangle?
+A: Use a = square root of (c squared minus b squared). For a hypotenuse of 13 and a leg of 5, the other leg is the square root of 169 minus 25, which is 12.
+Q: What is the 3-4-5 rule in building?
+A: Measuring 3 and 4 units along two lines from a corner and checking that the diagonal is 5 units confirms the corner is a right angle.

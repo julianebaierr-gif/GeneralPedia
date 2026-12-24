@@ -2,12 +2,15 @@ title: Ounces to Gallons Converter: How Many Ounces in a Gallon?
 h1: Ounces to Gallons: How Many Ounces in a Gallon? (US and UK)
 desc: There are 128 US fluid ounces in a US gallon. Convert ounces to gallons and back, see a quick chart, and learn how US and UK (imperial) measures differ.
 category: tools
+icon: calculator
 tool: oz-gallon
 excerpt: A US gallon holds 128 US fluid ounces. A UK imperial gallon is bigger, holding 160 imperial fluid ounces. Use the converter and chart below.
 sources: NIST: Office of Weights and Measures|https://www.nist.gov/pml/owm;; NIST: Unit conversion|https://www.nist.gov/pml/owm/metric-si/unit-conversion
 related: 12mm-to-inches-meaning-background-practical-facts, how-cook-bacon-oven
 ---
+<p>How many ounces are in a gallon? In the United States the answer is 128 fluid ounces. That one number lets you convert water bottles, recipes, milk jugs, paint, cleaning products and drink targets in seconds. Use the converter below, then see the chart, the difference between US and UK gallons, and the common mistake of mixing up fluid ounces and weight ounces.</p>
 <!--TOOL-->
+
 <h2>The basic rule</h2>
 <ul>
 <li><strong>1 US gallon = 128 US fluid ounces</strong> = 3.785 liters.</li>
@@ -26,6 +29,19 @@ related: 12mm-to-inches-meaning-background-practical-facts, how-cook-bacon-oven
 </tbody></table>
 <p>A common health guideline example: drinking eight 8-ounce glasses of water is 64 ounces, which is half a gallon.</p>
 
+<!--FIG facts | US liquid measures at a glance | 1 gallon=4 quarts = 8 pints = 16 cups = 128 fl oz;1 half gallon=2 quarts = 4 pints = 8 cups = 64 fl oz;1 quart=2 pints = 4 cups = 32 fl oz;1 pint=2 cups = 16 fl oz;1 cup=8 fl oz = 16 tablespoons;1 fl oz=2 tablespoons = about 29.6 ml | All figures are US customary liquid measures.-->
+
+<h3>Water bottles in a gallon</h3>
+<table><thead><tr><th>Bottle size</th><th>Bottles per US gallon</th></tr></thead><tbody>
+<tr><td>8 fl oz</td><td>16</td></tr>
+<tr><td>12 fl oz</td><td>about 10.7</td></tr>
+<tr><td>16.9 fl oz (500 ml)</td><td>about 7.6</td></tr>
+<tr><td>20 fl oz</td><td>6.4</td></tr>
+<tr><td>24 fl oz</td><td>about 5.3</td></tr>
+<tr><td>32 fl oz</td><td>4</td></tr>
+<tr><td>40 fl oz</td><td>3.2</td></tr>
+</tbody></table>
+
 <h2>US vs UK gallons</h2>
 <p>The US and the UK both use "gallons" and "fluid ounces", but the units are different sizes:</p>
 <table><thead><tr><th></th><th>US</th><th>UK (imperial)</th></tr></thead><tbody>
@@ -36,8 +52,24 @@ related: 12mm-to-inches-meaning-background-practical-facts, how-cook-bacon-oven
 </tbody></table>
 <p>So a recipe or fuel figure from the UK in gallons means about 20% more liquid than the same number of US gallons. Most other countries use liters.</p>
 
+<h2>Everyday examples</h2>
+<ul>
+<li><strong>Milk:</strong> a standard US gallon jug of milk holds 128 fl oz; a half-gallon carton holds 64 fl oz.</li>
+<li><strong>Water bottles:</strong> a common 16.9 fl oz bottle is 500 ml, so you need about seven and a half of them to make a gallon.</li>
+<li><strong>Coffee:</strong> a "large" coffee of 20 fl oz is about a sixth of a gallon.</li>
+<li><strong>Paint:</strong> a US gallon of paint typically covers about 350 to 400 square feet with one coat, depending on the surface; a quart (32 fl oz) covers about a quarter of that.</li>
+<li><strong>Aquariums and buckets:</strong> a standard bucket is often 5 gallons, or 640 fl oz.</li>
+<li><strong>Cars:</strong> fuel economy in miles per gallon uses the US gallon in the US, while UK figures use the larger imperial gallon, so UK mpg numbers look higher for the same car.</li>
+</ul>
+<p>When converting a large number of ounces, it can help to convert to quarts first: 96 fl oz divided by 32 is 3 quarts, which is three quarters of a gallon.</p>
+
 <h2>Fluid ounces vs weight ounces</h2>
 <p>A <strong>fluid ounce</strong> measures volume; an ordinary <strong>ounce</strong> (avoirdupois) measures weight. They only match closely for water and similar liquids. A fluid ounce of honey weighs more than an ounce, and a fluid ounce of oil weighs less. When a recipe gives ounces for a dry ingredient, it usually means weight; use kitchen scales.</p>
+
+<!--FIG bars | Fluid ounces in common containers | Cup=8;Pint=16;Quart=32;Half gallon=64;Gallon=128| | US fl oz | Each step up doubles, except quart to half gallon and half gallon to gallon.-->
+
+<h2>A trick for remembering</h2>
+<p>Many people remember the US system with the "Gallon Man" picture taught in schools: a big G for gallon, with four Qs (quarts) inside it, two Ps (pints) inside each quart, and two Cs (cups) inside each pint. That gives 4 quarts, 8 pints and 16 cups in a gallon. Since each cup is 8 fluid ounces, 16 cups x 8 = 128 fluid ounces.</p>
 
 <h2>Handy conversions</h2>
 <ul>
@@ -46,6 +78,27 @@ related: 12mm-to-inches-meaning-background-practical-facts, how-cook-bacon-oven
 <li>1 US gallon = 4 quarts = 8 pints = 16 cups</li>
 </ul>
 <p>For length conversions, see our <a href="/12mm-to-inches-meaning-background-practical-facts">millimeters to inches converter</a>.</p>
+
+<h2>Dry gallons and other measures</h2>
+<p>The US also has a dry gallon, used rarely today for things like grain and fruit, which is about 4.4 liters, slightly larger than the liquid gallon. Recipes and drinks always use the liquid gallon. Fuel is sold in liquid gallons in the US. Outside the US, most countries use liters; a liter is about 33.8 US fluid ounces, just over a quart.</p>
+<h2>Daily water intake</h2>
+<p>You may see goals such as "drink a gallon of water a day". Fluid needs vary with body size, activity, climate and health, and food also provides water. The US National Academies have suggested total daily water intake from all drinks and food of about 3.7 liters (about 125 fl oz) for men and 2.7 liters (about 91 fl oz) for women as an adequate amount for most healthy adults. If you have heart or kidney conditions, ask your doctor how much you should drink.</p>
+
+<h2>Gallons to ounces chart</h2>
+<table><thead><tr><th>US gallons</th><th>US fluid ounces</th><th>Liters (approx.)</th></tr></thead><tbody>
+<tr><td>1/4 gallon</td><td>32</td><td>0.95</td></tr>
+<tr><td>1/2 gallon</td><td>64</td><td>1.89</td></tr>
+<tr><td>3/4 gallon</td><td>96</td><td>2.84</td></tr>
+<tr><td>1 gallon</td><td>128</td><td>3.79</td></tr>
+<tr><td>2 gallons</td><td>256</td><td>7.57</td></tr>
+<tr><td>3 gallons</td><td>384</td><td>11.36</td></tr>
+<tr><td>5 gallons</td><td>640</td><td>18.93</td></tr>
+<tr><td>10 gallons</td><td>1,280</td><td>37.85</td></tr>
+</tbody></table>
+<h2>Smaller kitchen measures</h2>
+<p>In US cooking, 1 fluid ounce equals 2 tablespoons, and 1 tablespoon equals 3 teaspoons. So a gallon holds 256 tablespoons or 768 teaspoons. These are volume measures; for baking, weighing ingredients in grams is more accurate, because a cup of flour can weigh quite different amounts depending on how it is scooped.</p>
+<h2>Converting UK recipes</h2>
+<p>Older British recipes may use imperial pints (20 fl oz) and imperial gallons (160 imperial fl oz). One imperial pint is about 568 ml, compared with about 473 ml for a US pint, so using US pints for a UK recipe gives about 17% less liquid. If a recipe is from the UK, Ireland, Australia or New Zealand, check whether it uses metric or imperial units before converting.</p>
 ===FAQ===
 Q: How many ounces are in a gallon?
 A: 128 US fluid ounces in a US gallon, or 160 imperial fluid ounces in a UK gallon.
@@ -55,3 +108,7 @@ Q: Is 64 oz half a gallon?
 A: Yes. 64 US fluid ounces is exactly half a US gallon.
 Q: Is a UK gallon bigger than a US gallon?
 A: Yes. An imperial gallon is about 4.546 liters, compared with about 3.785 liters for a US gallon.
+Q: How many cups are in a gallon?
+A: 16 US cups. Each cup is 8 fluid ounces, so 16 x 8 = 128 fluid ounces.
+Q: How many 16.9 oz water bottles make a gallon?
+A: About 7.6 bottles, since 128 divided by 16.9 is about 7.57.

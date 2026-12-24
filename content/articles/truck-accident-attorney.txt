@@ -2,6 +2,7 @@ title: Truck Accident Attorney: When You Need One and How to Choose
 h1: Truck Accident Attorney: When You Need One and How to Choose
 desc: Why truck accident claims differ from car crashes, steps to take after a crash, who can be liable, how truck accident lawyers charge, and how to choose one.
 category: finance
+icon: scale
 excerpt: Crashes with large commercial trucks often cause serious injuries and involve several companies and federal safety rules. Here is what to do after a crash, how these claims work, and how to find a lawyer.
 sources: FMCSA: Federal Motor Carrier Safety Administration|https://www.fmcsa.dot.gov/;; NHTSA: Large trucks traffic safety facts|https://www.nhtsa.gov/research-data/traffic-safety-facts;; American Bar Association: Find legal help|https://www.americanbar.org/groups/legal_services/flh-home/
 related: used-cars-for-sale-real-specs-performance, sell-my-car
@@ -19,6 +20,8 @@ related: used-cars-for-sale-real-specs-performance, sell-my-car
 <li><strong>Keep everything:</strong> medical bills, repair estimates, time off work, and a diary of symptoms.</li>
 </ol>
 
+<!--FIG checklist | At the scene of a truck crash, if you can do so safely | Move to a safe place and call 911;Get checked by a medical professional, even if you feel fine;Photograph all vehicles, the road, skid marks, signs and your injuries;Note the trucking company name, USDOT number and trailer number;Get names and phone numbers of witnesses;Do not admit fault or sign anything from an insurer at the scene | Evidence gathered in the first hour is often the hardest to replace later.-->
+
 <h2>Why truck crashes are different</h2>
 <ul>
 <li><strong>More serious injuries:</strong> a loaded tractor-trailer can weigh up to 80,000 pounds, many times more than a passenger car.</li>
@@ -28,11 +31,36 @@ related: used-cars-for-sale-real-specs-performance, sell-my-car
 <li><strong>Larger insurance policies</strong> and experienced insurance defense teams.</li>
 </ul>
 
+<h2>Federal trucking rules that often matter</h2>
+<p>Commercial trucks used in interstate commerce must follow the Federal Motor Carrier Safety Regulations. Breaking these rules does not automatically decide who is at fault, but it can be strong evidence. Areas that commonly come up in truck crash cases include:</p>
+<ul>
+<li><strong>Hours of service:</strong> limits on how long a driver can drive and be on duty before taking a rest break. Electronic logging devices (ELDs) record driving time.</li>
+<li><strong>Drug and alcohol testing:</strong> after certain crashes, such as those involving a death, or an injury or towed vehicle where the truck driver received a citation, the carrier must test the driver. Alcohol tests should be done within hours and drug tests within 32 hours.</li>
+<li><strong>Driver qualifications:</strong> commercial driver's license (CDL), medical certificate and the company's driver qualification file.</li>
+<li><strong>Inspection and maintenance:</strong> brakes, tires, lights and other parts must be inspected and maintained, with records kept.</li>
+<li><strong>Cargo securement and weight:</strong> loads must be secured properly and stay within weight limits.</li>
+</ul>
+<p>You can look up a carrier's safety record, inspection results and crash history by its USDOT number on the FMCSA's public website.</p>
+
+<h2>Who might be responsible</h2>
+<!--FIG facts | Possible liable parties in a truck crash | Truck driver=Speeding, distraction, fatigue, impairment or a traffic violation;Trucking company=Unsafe schedules, poor hiring or training, or failing to maintain the truck;Truck or trailer owner=If different from the carrier, for poorly maintained equipment;Cargo loader=Overloaded, unbalanced or unsecured cargo that shifted or fell;Maintenance company=Faulty repairs to brakes, tires or other systems;Manufacturer=Defective parts such as brakes or tires | Several parties can share responsibility, depending on the facts and state law.-->
+
 <h2>What compensation can cover</h2>
 <p>Depending on state law, a claim may include medical costs (now and future), lost wages and earning capacity, property damage, pain and suffering, and in fatal crashes, wrongful death damages for the family. Some states reduce compensation if you were partly at fault.</p>
 
 <h2>Deadlines</h2>
 <p>Every state has a <strong>statute of limitations</strong>, a deadline for filing a lawsuit, often two or three years for personal injury but shorter in some states and for claims against government entities. Do not wait; evidence is easier to secure early.</p>
+
+<h2>How a truck accident claim usually unfolds</h2>
+<ol>
+<li><strong>Medical treatment and recovery:</strong> the first priority. Claims are often valued once your doctors know the long-term outlook.</li>
+<li><strong>Investigation:</strong> gathering the police report, photos, witness statements, the truck's electronic data, driver logs and maintenance records.</li>
+<li><strong>Insurance claim:</strong> a demand is sent to the trucking company's insurer with evidence of fault and losses.</li>
+<li><strong>Negotiation:</strong> most claims settle without a trial. Insurers may make an early low offer; it is worth understanding the full value before accepting.</li>
+<li><strong>Lawsuit:</strong> if no fair settlement is reached, a lawsuit is filed before the statute of limitations runs out. Many cases still settle before trial.</li>
+</ol>
+<h3>Fault rules differ by state</h3>
+<p>Most states use some form of comparative negligence, where your compensation is reduced by your share of the blame, and in many states you cannot recover if you were 50% or 51% or more at fault. A few states use stricter rules. Some states have no-fault car insurance systems that affect how injury claims start, though serious injuries can usually still be claimed against the at-fault party. A lawyer in your state can explain how this applies to you.</p>
 
 <h2>How truck accident lawyers charge</h2>
 <p>Most personal injury lawyers work on a <strong>contingency fee</strong>: they are paid a percentage of any settlement or award, often around a third, and nothing if there is no recovery. Ask how case costs (expert witnesses, records, court fees) are handled and whether the percentage changes if the case goes to trial. Get the agreement in writing.</p>
@@ -46,6 +74,15 @@ related: used-cars-for-sale-real-specs-performance, sell-my-car
 <li>Be cautious of anyone who contacts you uninvited soon after a crash; many states restrict this kind of solicitation.</li>
 </ul>
 <p>Most offer a free first consultation. Bring the police report, photos, insurance letters and medical records.</p>
+
+<h2>Mistakes to avoid after a truck accident</h2>
+<ul>
+<li>Waiting to see a doctor, which creates gaps the insurer may use to argue you were not hurt.</li>
+<li>Posting about the crash or your injuries on social media.</li>
+<li>Accepting a quick settlement before you know the full cost of your injuries.</li>
+<li>Signing a medical records release or a settlement form without reading it carefully.</li>
+<li>Missing the filing deadline in your state.</li>
+</ul>
 ===FAQ===
 Q: Do I need a lawyer after a truck accident?
 A: Not always, but truck claims often involve serious injuries, several companies and federal rules, so many people get a free consultation with a lawyer experienced in truck cases.
@@ -55,3 +92,7 @@ Q: How long do I have to file a truck accident claim?
 A: It depends on the state. Many states allow two or three years for injury lawsuits, but some deadlines are shorter, so act early.
 Q: Who is liable in a truck accident?
 A: It can be the driver, the trucking company, the cargo loader, a maintenance company or a parts manufacturer, depending on what caused the crash.
+Q: What should I do right after a truck accident?
+A: Get to safety, call 911, get medical care, photograph the scene and the truck's company details, collect witness information and avoid admitting fault.
+Q: Can I check a trucking company's safety record?
+A: Yes. Search by the USDOT number on the FMCSA's public safety records website to see inspections and crash history.

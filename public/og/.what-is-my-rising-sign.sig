@@ -1,1 +1,0 @@
-What Is My Rising Sign? How to Find Your Ascendant and What It Meansculture

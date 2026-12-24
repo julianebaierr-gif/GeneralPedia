@@ -2,10 +2,13 @@ title: Hawks vs Knicks: Rivalry History and Where to Find Box Scores
 h1: Atlanta Hawks vs New York Knicks: Rivalry History and Where to Find Stats
 desc: The Hawks vs Knicks matchup explained: the 2021 playoff series, notable moments, how to read a box score, and where to find official player stats for any game.
 category: culture
+icon: ball
 excerpt: The Atlanta Hawks and New York Knicks have met many times since the 1940s, and their 2021 playoff series renewed the rivalry. Here is the background, and where to find accurate box scores and player stats for any game.
 sources: NBA.com: Stats|https://www.nba.com/stats;; Basketball-Reference: Head-to-head records|https://www.basketball-reference.com/;; NBA.com: Schedule|https://www.nba.com/schedule
 related: 2026-winter-olympics-location-schedule-sports-updates
 ---
+<p>The Atlanta Hawks and the New York Knicks are both Eastern Conference teams, so they meet several times every regular season, and their games often turn into shootouts. Whether you want the box score from last night's game, the history behind the rivalry, or a quick way to read the numbers, this guide explains where to find reliable stats, what each column means, recent memorable games, and the background of both franchises.</p>
+
 <h2>Where to find stats for a specific game</h2>
 <p>Every NBA game has an official <strong>box score</strong> with each player's minutes, points, rebounds, assists and more. The most reliable places to find it are:</p>
 <ul>
@@ -14,6 +17,8 @@ related: 2026-winter-olympics-location-schedule-sports-updates
 <li>Major sports sites and apps such as ESPN, which publish box scores and recaps shortly after each game.</li>
 </ul>
 <p>Search for the date of the game (for example, "Hawks Knicks box score" plus the date) to get the right one, since the teams play several times a season.</p>
+
+<!--FIG steps | Finding the box score for any Hawks vs Knicks game | Note the date of the game you want;Open NBA.com or the NBA app and go to Games or Schedule for that date;Select the Hawks vs Knicks game and open the Box Score tab;For older games, use Basketball-Reference and search either team's season schedule;Check the Play-by-Play tab to see how the lead changed during the game | Official stats can be corrected after a game, so NBA.com is the most reliable final record.-->
 
 <h2>How to read a box score</h2>
 <table><thead><tr><th>Abbreviation</th><th>Meaning</th></tr></thead><tbody>
@@ -36,14 +41,41 @@ related: 2026-winter-olympics-location-schedule-sports-updates
 <h2>The 2021 playoff series</h2>
 <p>The rivalry gained new heat in the first round of the 2021 playoffs. The fifth-seeded Hawks, led by Trae Young, beat the fourth-seeded Knicks 4 games to 1. Young's performances at Madison Square Garden, and his exchanges with Knicks fans, made the series memorable. Atlanta went on to reach the Eastern Conference Finals that year.</p>
 
+<h2>Recent memorable games</h2>
+<ul>
+<li><strong>February 12, 2025:</strong> the Knicks won 149-148 in overtime at Madison Square Garden. Karl-Anthony Towns scored 44 points and Jalen Brunson hit the go-ahead jumper.</li>
+<li><strong>December 27, 2025:</strong> the Knicks held off a late Atlanta comeback to win 128-125 in Atlanta, with Towns scoring 36 points and 16 rebounds and Brunson adding 34.</li>
+<li><strong>January 2, 2026:</strong> the Hawks won 111-99 in New York behind a triple-double from Jalen Johnson (18 points, 11 assists and 10 rebounds); Brunson led the Knicks with 24.</li>
+</ul>
+<p>Player stats change from game to game and rosters change through trades and free agency, so for the latest numbers always check the official box score for the specific date.</p>
+
+<!--FIG facts | Hawks vs Knicks at a glance | Conference=Both play in the NBA Eastern Conference;Hawks division=Southeast;Knicks division=Atlantic;Hawks arena=State Farm Arena, Atlanta;Knicks arena=Madison Square Garden, New York;Famous playoff series=2021 first round, won 4-1 by Atlanta | Head-to-head records for every season are listed on Basketball-Reference.-->
+
 <h2>Other notable moments</h2>
 <ul>
 <li>The two teams met in the playoffs in earlier eras, including the 1990s, when the Knicks of Patrick Ewing were a regular Eastern Conference force.</li>
 <li>Regular-season games between them often draw large crowds at Madison Square Garden, one of the league's best-known arenas.</li>
 </ul>
 
+<h2>Advanced stats worth knowing</h2>
+<ul>
+<li><strong>True shooting percentage (TS%):</strong> measures scoring efficiency including three-pointers and free throws.</li>
+<li><strong>Usage rate:</strong> the share of a team's possessions a player uses while on the court.</li>
+<li><strong>Offensive and defensive rating:</strong> points scored or allowed per 100 possessions.</li>
+<li><strong>Pace:</strong> possessions per 48 minutes; fast-paced teams produce bigger box score numbers.</li>
+</ul>
+<p>NBA.com's stats section and Basketball-Reference both explain these terms, and they help you compare players fairly when one team plays faster than the other.</p>
+
+<h2>A short history of the matchup</h2>
+<p>The two franchises have met regularly since the early days of the NBA, when the Hawks were based in St. Louis. In the 1990s, games between Patrick Ewing's physical Knicks and Dominique Wilkins' and later Dikembe Mutombo's Hawks were tough Eastern Conference battles. The rivalry gained fresh energy after 2021, when Trae Young's playoff performances at Madison Square Garden made him a villain to Knicks fans and a hero in Atlanta. More recently, high-scoring games featuring Jalen Brunson, Karl-Anthony Towns and Atlanta's young core have kept the matchup entertaining. Rosters change frequently through trades and free agency, so check each team's official roster page for the current players.</p>
+<h2>Using stats for fantasy basketball and betting research</h2>
+<p>Fans often look up Hawks vs Knicks stats for fantasy lineups. Look at recent minutes, injury reports and pace, not just season averages, since a player's role can change quickly. Official injury reports are published before each game on NBA.com. If you bet on sports where it is legal, set limits and never bet more than you can afford to lose.</p>
+
 <h2>Upcoming games</h2>
 <p>Schedules are set each season. Check NBA.com or the teams' official sites for dates, times and how to watch in your region, as broadcast arrangements vary by market.</p>
+
+<h2>How to watch</h2>
+<p>Games are shown on national networks for selected matchups and on regional sports networks or team streaming services for local fans, while NBA League Pass streams out-of-market games, subject to blackouts. Broadcast arrangements changed in 2025 with the NBA's new media deals, so check the NBA app or each team's website for how to watch in your area.</p>
 ===FAQ===
 Q: Where can I find the Hawks vs Knicks box score?
 A: On NBA.com or the NBA app, Basketball-Reference, or major sports sites such as ESPN, searching by the game date.
@@ -53,3 +85,7 @@ Q: Where do the Knicks play home games?
 A: At Madison Square Garden in New York City.
 Q: Where do the Hawks play home games?
 A: At State Farm Arena in Atlanta.
+Q: Who won the last Hawks vs Knicks game?
+A: Results change during the season. Check NBA.com or the NBA app for the latest game and its official box score.
+Q: What was the highest-scoring recent Hawks vs Knicks game?
+A: The Knicks' 149-148 overtime win on February 12, 2025, when Karl-Anthony Towns scored 44 points.

@@ -7,7 +7,7 @@
   }
   var tools = {
     "mm-inches": function (el) {
-      el.innerHTML = "<h2>Millimetres to inches</h2><div class='row'>" + field("mm", "Millimetres", "12") + field("in", "Inches") +
+      el.innerHTML = "<h2>Millimeters to inches</h2><div class='row'>" + field("mm", "Millimeters", "12") + field("in", "Inches") +
         "</div><div class='hint'>1 inch = 25.4 mm exactly. Type in either box.</div>";
       var mm = el.querySelector("#mm"), inch = el.querySelector("#in");
       function a() { inch.value = fmt(num(mm.value) / 25.4); }

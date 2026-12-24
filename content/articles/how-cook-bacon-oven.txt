@@ -2,12 +2,15 @@ title: How to Cook Bacon in the Oven: Time, Temperature and Tips
 h1: How to Cook Bacon in the Oven: Time, Temperature and Tips
 desc: How to cook bacon in the oven: the best temperature, cooking times for regular and thick-cut bacon, foil or rack, getting it crispy, and safe grease disposal.
 category: lifestyle
+icon: bowl
 excerpt: Oven bacon cooks evenly, with less splatter and no turning. Bake at 200°C (400°F) for about 15 to 20 minutes for regular slices, a few minutes more for thick-cut.
 sources: USDA FSIS: Bacon and food safety|https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat/bacon-and-food-safety;; USDA FSIS: Safe minimum internal temperatures|https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart
 related: how-to-bake-sourdough-bread-practical-tips, oz-to-gallon-explanations-practical-facts-overview
 ---
+<p>Cooking bacon in the oven is the easiest way to make a whole batch at once. There is no standing over a spitting pan, the strips cook evenly and flat, and cleanup takes seconds if you line the pan. This guide covers the temperature, timing for different thicknesses, whether to use foil, parchment or a rack, food safety, what to do with the grease and how to store and reheat leftovers.</p>
+
 <div class="keyfacts"><h2>Quick method</h2><ul>
-<li><strong>Temperature:</strong> 200°C / 400°F (180°C fan).</li>
+<li><strong>Temperature:</strong> 400°F (200°C), or about 375°F with a convection fan.</li>
 <li><strong>Time:</strong> 15 to 20 minutes for regular bacon, 20 to 25 minutes for thick-cut.</li>
 <li><strong>Tray:</strong> a rimmed baking sheet lined with foil or parchment paper.</li>
 <li><strong>No turning needed.</strong></li>
@@ -38,17 +41,55 @@ related: how-to-bake-sourdough-bread-practical-tips, oz-to-gallon-explanations-p
 <tr><td>Turkey bacon</td><td>about 10 to 15 minutes</td></tr>
 </tbody></table>
 
+<!--FIG bars | Approximate oven times for bacon | Regular at 425°F=13;Regular at 400°F=17;Regular at 375°F=21;Thick-cut at 400°F=23;Turkey bacon at 400°F=12| | minutes | Starting points only. Ovens vary, so start checking a few minutes early.-->
+
 <h2>Foil, paper or rack?</h2>
 <ul>
 <li><strong>Directly on foil or paper:</strong> the bacon cooks in its fat, giving crisp edges and a slightly chewier center.</li>
 <li><strong>On a rack:</strong> fat drips away, so the bacon is flatter and evenly crispy, but the rack takes longer to wash.</li>
 </ul>
 
+<!--FIG compare | Bacon on the pan vs on a rack | Directly on the lined pan=Cooks in its own fat,Crisp edges with a little chew,Flip halfway for even cooking,Easiest to clean;On a wire rack=Fat drips away,Crispier and flatter strips,No flipping needed,Takes a few minutes longer | Both work well. Choose based on how crispy you like it.-->
+
 <h2>Food safety</h2>
 <p>Bacon is raw pork unless the packet says it is pre-cooked. Cook it until crisp or until it reaches the doneness the USDA recommends for pork products, and keep raw bacon away from ready-to-eat foods. Refrigerate leftovers within two hours and eat them within a few days.</p>
 
 <h2>Dealing with the grease</h2>
 <p>Let the fat cool and solidify on the tray, then scrape it into the bin or into a container. Do not pour bacon grease down the sink, where it hardens and blocks pipes. Some cooks strain and keep it in the fridge for cooking.</p>
+
+<h2>Choosing your bacon</h2>
+<ul>
+<li><strong>Regular sliced:</strong> the standard supermarket cut; crisps quickly and evenly in the oven.</li>
+<li><strong>Thick-cut:</strong> meatier and chewier; needs a few more minutes and benefits from a rack.</li>
+<li><strong>Center-cut:</strong> leaner, with less fat to render, so watch it closely near the end.</li>
+<li><strong>"Uncured" bacon:</strong> cured with celery powder or similar natural sources of nitrites instead of added sodium nitrite. It cooks the same way.</li>
+<li><strong>Turkey bacon:</strong> much leaner and cooks faster; a rack or a light spray of oil helps it crisp.</li>
+</ul>
+<h2>Common mistakes</h2>
+<ul>
+<li><strong>Overlapping strips:</strong> they stick together and cook unevenly. Leave a little space.</li>
+<li><strong>Using a flat sheet with no rim:</strong> fat can run off and smoke or catch fire on the oven floor.</li>
+<li><strong>Waiting until it looks perfect:</strong> bacon keeps cooking for a minute after it comes out, so remove it slightly early.</li>
+<li><strong>Pouring grease down the drain:</strong> it hardens in pipes and causes blockages.</li>
+<li><strong>Leaving the oven unattended at high heat:</strong> check regularly, especially with sweet glazes.</li>
+</ul>
+
+<h2>Storing and reheating</h2>
+<ul>
+<li><strong>Fridge:</strong> let cooked bacon cool, wrap it in paper towels and store in an airtight container for up to about 4 to 5 days.</li>
+<li><strong>Freezer:</strong> freeze strips flat on a tray, then move them to a freezer bag. They keep well for about a month.</li>
+<li><strong>Reheating:</strong> warm in a 350°F oven for a few minutes, in a skillet over medium heat, or briefly in the microwave between paper towels.</li>
+<li><strong>Meal prep:</strong> cook a full pan on the weekend and use it in breakfasts, sandwiches, salads and baked potatoes during the week.</li>
+</ul>
+
+<h2>Flavor ideas</h2>
+<ul>
+<li><strong>Maple pepper:</strong> brush with a little maple syrup and sprinkle with black pepper for the last 5 minutes.</li>
+<li><strong>Brown sugar:</strong> sprinkle lightly with brown sugar before baking; watch closely, as sugar burns quickly.</li>
+<li><strong>Spicy:</strong> dust with chili powder or cayenne before cooking.</li>
+<li><strong>Herby:</strong> add a sprinkle of dried thyme or rosemary.</li>
+</ul>
+<p>Sweet coatings can stick and burn on foil, so parchment paper is a better choice for these.</p>
 
 <h2>Tips</h2>
 <ul>
@@ -57,6 +98,9 @@ related: how-to-bake-sourdough-bread-practical-tips, oz-to-gallon-explanations-p
 <li>Cook a big batch, cool it, and reheat slices briefly in a hot oven or pan.</li>
 </ul>
 <p>Making breakfast for a crowd? Pair it with homemade <a href="/how-to-bake-sourdough-bread-practical-tips">sourdough bread</a>.</p>
+
+<h2>Cooking bacon for a crowd</h2>
+<p>Two sheet pans fit side by side in most standard ovens. Put them on racks in the upper and lower thirds of the oven and swap them halfway through cooking so both cook evenly. A full pan holds roughly 10 to 12 regular slices. If you are serving a brunch, cook the bacon first and keep it warm in a 200°F oven on a rack while you cook eggs or pancakes.</p>
 ===FAQ===
 Q: What temperature do you cook bacon in the oven?
 A: 200°C or 400°F works well for most bacon, or about 180°C in a convection oven.
@@ -66,3 +110,7 @@ Q: Do you need to flip bacon in the oven?
 A: No. Oven heat cooks both sides evenly.
 Q: Should I put bacon on foil or a rack?
 A: Foil gives crispy edges with a little chew; a rack lets fat drain for evenly crisp, flat bacon.
+Q: Can I cook bacon in the oven at 350°F?
+A: Yes. It just takes longer, often around 25 minutes or more for regular slices. Check it regularly.
+Q: How do I store leftover cooked bacon?
+A: Cool it, wrap in paper towels and keep it in an airtight container in the fridge for about 4 to 5 days, or freeze for about a month.

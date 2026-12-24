@@ -2,10 +2,13 @@ title: Professional Liability Insurance: What It Covers and Who Needs It
 h1: Professional Liability Insurance: What It Covers and Who Needs It
 desc: Professional liability (errors and omissions) insurance explained: what it covers, what it excludes, who needs it, claims-made policies, limits and typical costs.
 category: finance
+icon: shield
 excerpt: Professional liability insurance, also called errors and omissions (E&O) insurance, protects people and businesses who give advice or services if a client claims a mistake cost them money.
 sources: NAIC: Consumer insurance information|https://content.naic.org/consumer.htm;; Insurance Information Institute|https://www.iii.org/;; SBA: Get business insurance|https://www.sba.gov/business-guide/launch-your-business/get-business-insurance
 related: get-insurance-quotes-rates-financial-rules-key, whole-life-insurance-contribution-limits-rules-deadlines
 ---
+<p>If clients pay you for advice, designs, code, plans or any professional service, a single mistake, or even an accusation of one, can lead to a costly claim. Professional liability insurance exists for that risk. It is required by many contracts and some licensing bodies, and it is one of the most common policies for freelancers and small service businesses. This guide explains what it covers and excludes, who needs it, how claims-made policies and tail cover work, what affects the price, and how to buy it well.</p>
+
 <h2>What it is</h2>
 <p>Professional liability insurance covers claims that your professional work or advice was negligent, wrong or incomplete and caused a client financial loss. In different professions it goes by different names:</p>
 <ul>
@@ -39,8 +42,25 @@ related: get-insurance-quotes-rates-financial-rules-key, whole-life-insurance-co
 <h2>Limits and deductibles</h2>
 <p>Policies show two limits, for example $1 million per claim and $2 million in total per year. Check whether defense costs reduce the limit ("eroding" or "defense within limits") or are paid on top. A higher deductible lowers the premium.</p>
 
+<!--FIG timeline | How a claims-made policy works | Retroactive date=Work done on or after this date can be covered;Policy period=A claim must be made and reported while the policy is active;Renewal=Keep the same retroactive date when renewing or switching insurers;Policy ends=Without tail cover, claims made after this point are usually not covered;Extended reporting period=Tail cover lets you report claims for past work after the policy ends | Keeping continuous cover with the same retroactive date protects past work.-->
+
+<h2>Real-world examples of claims</h2>
+<ul>
+<li>A marketing consultant's campaign launches late and the client says it lost sales.</li>
+<li>A web developer's update breaks a client's online shop for several days.</li>
+<li>An accountant misses a filing deadline and the client is charged penalties.</li>
+<li>An architect's drawings contain an error that leads to costly rework on site.</li>
+<li>A real estate agent is accused of failing to disclose a known problem with a property.</li>
+</ul>
+<p>In each case, the policy can pay for a lawyer to respond and, if the claim is valid, a settlement, up to the limits and subject to the deductible.</p>
+
 <h2>What it costs</h2>
 <p>Premiums depend on your profession, revenue, claims history, location, the limits chosen and the deductible. Small, low-risk service businesses may pay relatively little; high-risk professions such as some medical specialties pay far more. Getting several quotes is the only reliable way to know. See our guide on <a href="/get-insurance-quotes-rates-financial-rules-key">how to compare insurance quotes</a>.</p>
+
+<h3>Typical price ranges</h3>
+<p>Insurance marketplace data for small businesses has put the median premium for professional liability at roughly $60 to $70 a month, or around $700 to $800 a year, for common limits of $1 million per claim. Real prices can be far lower for low-risk freelancers and far higher for professions with large claims, such as architects, engineers and medical professionals. Comparing quotes from insurers that specialize in your field is the best way to find a fair price.</p>
+
+<!--FIG compare | Professional vs general liability | Professional liability=Financial loss from mistakes or bad advice,Missed deadlines and work not delivered as promised,Claims-made policies are common,Often required in client contracts;General liability=Bodily injury to visitors or clients,Damage to other people's property,Usually occurrence-based policies,Often required by landlords | Many small businesses need both. Some insurers sell them together.-->
 
 <h2>Tips for buying</h2>
 <ul>
@@ -50,6 +70,27 @@ related: get-insurance-quotes-rates-financial-rules-key, whole-life-insurance-co
 <li>Report possible claims promptly, as policies require.</li>
 <li>Keep good records and written contracts, which also help defend a claim.</li>
 </ul>
+
+<h2>Questions to ask before you buy</h2>
+<ul>
+<li>Does the policy cover all the services I actually provide, as defined in the policy wording?</li>
+<li>Are defense costs inside or outside the limit?</li>
+<li>What is the retroactive date, and will it carry over from my previous policy?</li>
+<li>How much does tail cover cost, and how long can it last?</li>
+<li>Does the policy cover work done by subcontractors and work for clients in other states or countries?</li>
+<li>Is there a "consent to settle" clause, and what happens if I disagree with a settlement?</li>
+</ul>
+
+<h2>How to lower the risk of a claim</h2>
+<ul>
+<li><strong>Use written contracts</strong> that define the scope of work, deadlines, deliverables and what the client is responsible for. Have a lawyer review your standard contract.</li>
+<li><strong>Limit your liability</strong> in contracts where the law allows, for example capping damages at the fees paid.</li>
+<li><strong>Keep records</strong> of emails, approvals, change requests and meeting notes.</li>
+<li><strong>Manage expectations</strong>: put changes in writing and do not promise results you cannot control.</li>
+<li><strong>Stay within your expertise</strong> and keep your qualifications and training up to date.</li>
+<li><strong>Act quickly on complaints</strong>: tell your insurer about possible claims early, as the policy requires, and do not admit liability or offer payment without the insurer's agreement.</li>
+</ul>
+<p>Good habits like these protect your clients, reduce the chance of a dispute, and can help keep your premiums lower over time.</p>
 ===FAQ===
 Q: What is the difference between professional liability and general liability insurance?
 A: Professional liability covers financial loss from mistakes in your work or advice. General liability covers injuries to people and damage to property.
@@ -59,3 +100,7 @@ Q: What does claims-made mean?
 A: The policy covers claims made while it is active. If it lapses, claims made later may not be covered unless you buy tail cover.
 Q: Do freelancers need professional liability insurance?
 A: Many do, especially if clients rely on their advice or work and contracts require it.
+Q: How much does professional liability insurance cost?
+A: It depends on your profession, revenue, location, limits and claims history. Marketplace data has put the median for small businesses at roughly $60 to $70 a month.
+Q: What is tail coverage?
+A: An extended reporting period that lets you report claims about past work after a claims-made policy ends, for example when you retire or close the business.

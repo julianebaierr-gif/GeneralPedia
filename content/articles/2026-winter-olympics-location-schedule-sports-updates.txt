@@ -1,11 +1,14 @@
-title: 2026 Winter Olympics: Milan Cortina Venues, Dates and Sports
+title: 2026 Winter Olympics: Milan Cortina Results, Venues and Facts
 h1: 2026 Winter Olympics in Milan Cortina: Dates, Venues and Sports
 desc: The Milano Cortina 2026 Winter Olympics were held in northern Italy, February 6 to 22, 2026. Venues, sports, the new events, the Paralympics and what comes next.
 category: culture
+icon: snowflake
 excerpt: The 2026 Winter Olympics were held in Milan, Cortina d'Ampezzo and other Alpine venues in northern Italy from February 6 to 22, 2026, followed by the Paralympics in March. Here is how the Games were organized.
 sources: Milano Cortina 2026 (official site)|https://www.olympics.com/en/milano-cortina-2026;; International Olympic Committee|https://www.olympics.com/ioc;; International Paralympic Committee|https://www.paralympic.org/
 related: things-to-do-in-los-angeles, where-is-cape-verde-geography-country-map
 ---
+<p>The 2026 Winter Olympics, officially Milano Cortina 2026, brought winter sport back to Italy for the first time in 20 years. The Games were unusual because events were spread across a wide area of northern Italy instead of one main city. This guide covers the dates, the venue clusters and which sports were held where, the new sport added to the program, the final medal table and highlights, the Paralympics, and where the next Games will be held.</p>
+
 <h2>Key facts</h2>
 <ul>
 <li><strong>Official name:</strong> Milano Cortina 2026, the XXV Olympic Winter Games.</li>
@@ -26,12 +29,49 @@ related: things-to-do-in-los-angeles, where-is-cape-verde-geography-country-map
 <li><strong>Anterselva (South Tyrol):</strong> biathlon.</li>
 </ul>
 
+<!--FIG facts | Milano Cortina 2026 venue clusters | Milan=Ice hockey, figure skating and short-track speed skating;Cortina d'Ampezzo=Women's alpine skiing, curling, bobsleigh, luge and skeleton;Bormio and Livigno=Men's alpine skiing, ski mountaineering, freestyle skiing and snowboard;Val di Fiemme=Ski jumping, Nordic combined and cross-country skiing;Anterselva=Biathlon;Verona=Closing ceremony in the Roman arena | Events were spread across Lombardy, Veneto, Trentino and South Tyrol.-->
+
 <h2>The sports</h2>
 <p>The program covered the usual winter disciplines: alpine, cross-country and freestyle skiing, ski jumping, Nordic combined, snowboarding, biathlon, bobsleigh, luge, skeleton, curling, ice hockey, figure skating, and long- and short-track speed skating.</p>
 <p><strong>Ski mountaineering</strong> (skimo), where athletes race up and down mountains, made its Olympic debut in Milan Cortina.</p>
 
 <h2>Results and medals</h2>
-<p>For full results, medal tables and athlete profiles, use the official Olympics website, which keeps the authoritative record for every event.</p>
+<p>Norway finished top of the medal table for the third Winter Games in a row, with 18 gold medals and 41 in total. The United States came second with 12 golds, its most ever at a single Winter Olympics, and 33 medals overall. The host nation, Italy, had its best Winter Games, winning 10 golds and 30 medals in total.</p>
+
+<h2>The Paralympic Winter Games</h2>
+<p>The Milano Cortina 2026 Paralympic Winter Games followed from March 6 to 15, 2026, using many of the same venues, with the opening ceremony in Verona's Roman arena. The Paralympic program included para alpine skiing, para biathlon, para cross-country skiing, para ice hockey, para snowboard and wheelchair curling.</p>
+
+<h2>Why the Games were spread out</h2>
+<p>The organizers chose to reuse existing venues wherever possible, rather than build new ones in a single location, to cut costs and reduce environmental impact. That meant long distances between some clusters, which divided athletes and fans across several Alpine valleys and the city of Milan. Some new construction did take place, including the sliding track in Cortina and an ice arena in Milan.</p>
+
+<!--FIG bars | Gold medals at Milano Cortina 2026 (top five) | Norway=18;United States=12;Netherlands=10;Italy=10;Germany=8| | gold medals | Final medal table as reported after the closing ceremony on February 22, 2026. Check olympics.com for the official full table.-->
+<table><thead><tr><th>Country</th><th>Gold</th><th>Silver</th><th>Bronze</th><th>Total</th></tr></thead><tbody>
+<tr><td>Norway</td><td>18</td><td>12</td><td>11</td><td>41</td></tr>
+<tr><td>United States</td><td>12</td><td>12</td><td>9</td><td>33</td></tr>
+<tr><td>Netherlands</td><td>10</td><td>7</td><td>3</td><td>20</td></tr>
+<tr><td>Italy</td><td>10</td><td>6</td><td>14</td><td>30</td></tr>
+<tr><td>Germany</td><td>8</td><td>10</td><td>8</td><td>26</td></tr>
+</tbody></table>
+<h3>Highlights</h3>
+<ul>
+<li><strong>Johannes Hoesflot Klaebo</strong> of Norway won all six cross-country skiing events he entered, one of the outstanding achievements of the Games.</li>
+<li><strong>Men's ice hockey:</strong> the final medal event of the Games, won by the United States in overtime against Canada.</li>
+<li><strong>Team USA</strong> sent its largest-ever Winter Olympic team and set a record for gold medals at a single Winter Games.</li>
+<li><strong>Italy</strong> enjoyed home success, with strong results across alpine skiing, speed skating and other sports.</li>
+</ul>
+<p>For full results by event and athlete profiles, use the official Olympics website, which keeps the authoritative record.</p>
+
+<h2>Italy and the Winter Olympics</h2>
+<p>Milano Cortina 2026 was Italy's third Winter Olympics. Cortina d'Ampezzo first hosted in 1956, the first Winter Games to be broadcast on television across much of Europe, and Turin (Torino) hosted in 2006. Italy also hosted the Summer Olympics in Rome in 1960. Cortina, in the Dolomites, is a UNESCO World Heritage landscape and one of Europe's best-known ski resorts, while Milan brought large arenas for the indoor ice sports.</p>
+<h2>The mascots and the look of the Games</h2>
+<p>The official mascots were two stoats, Tina and Milo, a pair of siblings whose names referred to Cortina and Milano. Stoats live in the Alps and change the color of their fur with the seasons. The mascots were chosen with input from Italian schoolchildren.</p>
+<h2>Watching the Games again</h2>
+<p>In the United States, NBCUniversal held the broadcast rights, with coverage on NBC and streaming on Peacock. In many other countries, public broadcasters and Eurosport or other partners showed the Games. Replays of selected events and highlights are available on the official Olympics website and channels, though full event replays depend on your region and broadcaster.</p>
+<h2>New events at Milano Cortina</h2>
+<ul>
+<li><strong>Ski mountaineering (skimo):</strong> races that combine climbing uphill on skis with skins, sections on foot carrying skis, and fast descents. Events included sprints and a mixed relay.</li>
+<li>Several other sports adjusted their programs, with changes to the mix of men's, women's and mixed events to move closer to equal participation.</li>
+</ul>
 
 <h2>What comes next</h2>
 <ul>
@@ -49,3 +89,7 @@ Q: What new sport was added for 2026?
 A: Ski mountaineering made its Olympic debut.
 Q: Where are the next Winter Olympics?
 A: The 2030 Winter Olympics will be held in the French Alps, and 2034 in Salt Lake City, Utah.
+Q: Which country won the most medals at the 2026 Winter Olympics?
+A: Norway, with 41 medals including 18 golds. The United States was second with 12 golds and 33 medals.
+Q: How many gold medals did the USA win in 2026?
+A: 12, the most Team USA has won at a single Winter Olympics.

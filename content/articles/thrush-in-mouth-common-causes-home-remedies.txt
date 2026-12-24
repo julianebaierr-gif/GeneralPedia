@@ -2,12 +2,15 @@ title: Oral Thrush: Symptoms, Causes, Treatment and Prevention
 h1: Oral Thrush: Symptoms, Causes, Treatment and How to Prevent It
 desc: Oral thrush explained: white patches and other symptoms, who gets it, how it is treated in babies and adults, and how to stop it coming back.
 category: health
+icon: tooth
 excerpt: Oral thrush is a yeast infection that causes white patches and soreness in the mouth. It is common in babies, denture wearers and people using inhaled steroids or antibiotics, and it is usually easy to treat.
 sources: NHS: Oral thrush in adults|https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/;; NHS: Oral thrush in babies|https://www.nhs.uk/conditions/oral-thrush-in-babies/;; CDC: Candida infections of the mouth, throat and esophagus|https://www.cdc.gov/candidiasis/about/mouth-throat-esophagus.html
 related: wisdom-teeth-removal, what-is-doxycycline-used-for
 ---
 <h2>What oral thrush is</h2>
 <p>Oral thrush is an overgrowth of <em>Candida</em>, a yeast that normally lives in the mouth in small amounts. When the balance in the mouth changes, it can multiply and cause infection. It is not usually passed between healthy adults, though a breastfed baby and mother can pass it back and forth.</p>
+
+<p>Oral thrush is common in babies, older adults, people who wear dentures and anyone taking antibiotics or steroid inhalers. It is usually easy to treat, but in an otherwise healthy adult it can be a sign of something else going on, such as diabetes, so it is worth getting checked. This guide covers what it looks like, why it happens, how it is treated in babies and adults, and how to stop it coming back.</p>
 
 <h2>Symptoms</h2>
 <ul>
@@ -29,11 +32,20 @@ related: wisdom-teeth-removal, what-is-doxycycline-used-for
 <li>People with weakened immune systems, for example during chemotherapy or with HIV.</li>
 </ul>
 
+<!--FIG facts | Common triggers for oral thrush | Antibiotics=Kill helpful bacteria that normally keep yeast in check;Steroid inhalers=Leave steroid on the mouth lining if you do not rinse afterwards;Dentures=Especially if worn at night or not cleaned well;Dry mouth=From medicines, radiotherapy or conditions such as Sjogren's syndrome;Diabetes=High blood sugar feeds yeast, especially when poorly controlled;Weakened immunity=Chemotherapy, HIV or other conditions;Smoking=Damages the lining of the mouth | Treating the trigger is often as important as treating the thrush.-->
+
 <h2>Treatment</h2>
 <h3>Adults</h3>
 <p>Antifungal treatment is usually needed. In many countries a pharmacist can recommend an antifungal gel or liquid such as miconazole or nystatin, used for about a week, and continued for a short time after symptoms go. Miconazole is not suitable for everyone, for example people taking the blood thinner warfarin, so tell the pharmacist about other medicines. A doctor may prescribe antifungal tablets if the infection is severe or keeps returning.</p>
 <h3>Babies</h3>
 <p>Speak to a doctor, pharmacist or health visitor before treating a baby. Some treatments are not suitable for young infants. If breastfeeding, the mother may need treatment for her nipples at the same time to stop the infection passing back and forth.</p>
+
+<h3>Antifungal options in more detail</h3>
+<p>Treatment depends on how severe the thrush is, your age and your health. Mild thrush is usually treated with medicine that works on the surface of the mouth, such as a gel or liquid held in the mouth before swallowing, or a lozenge or tablet that dissolves slowly. More severe or stubborn thrush may need an antifungal tablet taken by mouth. Which products you can buy without a prescription differs between countries: in the United States most oral thrush treatments need a prescription, while in some other countries a pharmacist can supply an antifungal gel for adults. Always mention other medicines you take, because some antifungals interact with common drugs, including blood thinners such as warfarin and some cholesterol medicines.</p>
+<p>Keep using the treatment for as long as advised, often for a few days after the patches have gone, so the infection does not come straight back.</p>
+
+<h3>Diet, yogurt and probiotics</h3>
+<p>There is no special diet that cures thrush. Eating yogurt with live cultures or taking probiotics after a course of antibiotics may help some people restore the normal balance of microbes, though the evidence is limited and they are not a replacement for antifungal treatment when it is needed. While your mouth is sore, cool, soft foods and drinks are easier to manage, and cutting back on sugary foods and drinks is sensible, particularly if you have diabetes.</p>
 
 <h2>Things that help while it clears</h2>
 <ul>
@@ -45,6 +57,12 @@ related: wisdom-teeth-removal, what-is-doxycycline-used-for
 </ul>
 <p>Home remedies such as yogurt or coconut oil are not proven treatments and should not replace antifungal medicine.</p>
 
+<h2>Preventing it from coming back</h2>
+<!--FIG checklist | Ways to prevent oral thrush | Rinse your mouth with water and spit after using a steroid inhaler;Brush twice a day and clean between teeth;Take dentures out at night and clean and soak them daily;Keep diabetes well controlled;Treat dry mouth and sip water often;Stop smoking;Replace your toothbrush after an infection | Simple habits that lower the chance of thrush returning.-->
+
+<h2>Thrush in babies and breastfeeding</h2>
+<p>Thrush is common in babies in the first few months. It looks like white patches on the tongue, gums and inside the cheeks that do not wipe off easily (milk residue wipes away). Some babies feed normally, while others are fussy or pull away from the breast or bottle. If you are breastfeeding, thrush can pass between the baby's mouth and the nipples, causing sore, shiny or cracked nipples and sharp pain during or after feeds. Both baby and parent may need treatment at the same time. Sterilize pacifiers, bottle teats and breast pump parts, and speak to a doctor, pharmacist or midwife before using any treatment on a baby.</p>
+
 <h2>When to see a doctor</h2>
 <ul>
 <li>Thrush that does not improve after a week of treatment, or keeps coming back.</li>
@@ -52,6 +70,9 @@ related: wisdom-teeth-removal, what-is-doxycycline-used-for
 <li>Thrush in an adult with no obvious cause, as it can be a sign of an underlying problem such as diabetes.</li>
 <li>A baby who is not feeding well or seems unwell.</li>
 </ul>
+
+<h2>Conditions that can look like thrush</h2>
+<p>Not every white patch in the mouth is thrush. A coated white tongue can come from dry mouth or poor brushing. Lichen planus causes lacy white lines on the cheeks. Leukoplakia causes white patches that cannot be scraped off and are more common in smokers; these need to be examined by a doctor or dentist because some can become cancerous. If a white or red patch does not clear within two weeks of treatment, get it checked.</p>
 ===FAQ===
 Q: What does oral thrush look like?
 A: Creamy white patches on the tongue, cheeks or gums that may leave red, sore areas when wiped, often with redness and cracks at the corners of the mouth.
@@ -61,3 +82,9 @@ Q: Is oral thrush contagious?
 A: It is not usually spread between healthy adults, but it can pass between a baby and a breastfeeding mother.
 Q: Can antibiotics cause oral thrush?
 A: Yes. Antibiotics can upset the normal balance of microbes in the mouth and allow Candida to overgrow.
+Q: How long does oral thrush take to clear?
+A: With antifungal treatment, mild thrush usually improves within a few days and clears in about one to two weeks. See a doctor if it does not.
+Q: Can I use mouthwash for oral thrush?
+A: Ordinary mouthwash does not treat thrush and some can irritate a sore mouth. A pharmacist can recommend a proper antifungal treatment.
+Q: Should I see a doctor or a pharmacist for oral thrush?
+A: A pharmacist can advise on mild thrush in adults. See a doctor for thrush in a baby under 4 months, if you are otherwise healthy and keep getting it, if it is painful enough to stop you eating, or if treatment has not worked.

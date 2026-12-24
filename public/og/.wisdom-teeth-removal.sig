@@ -1,1 +1,0 @@
-Wisdom Teeth Removal: Why It Is Done, What to Expect and How to Recoverhealth

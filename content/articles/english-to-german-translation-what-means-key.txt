@@ -1,11 +1,14 @@
 title: English to German Translation: Tools, Tips and Common Mistakes
 h1: English to German Translation: Tools, Tips and Common Mistakes
-desc: How to translate English to German well: which free tools to use, du vs Sie, capitalised nouns, word order, false friends, and when you need a professional translator.
+desc: How to translate English to German well: which free tools to use, du vs Sie, capitalized nouns, word order, false friends, and when you need a professional translator.
 category: how-to
+icon: lang
 excerpt: Machine translation gets you most of the way for everyday English to German, but German has rules that trip tools up. Here is how to get better results and avoid the classic mistakes.
 sources: DeepL Translator|https://www.deepl.com/translator;; Google Translate|https://translate.google.com/;; Goethe-Institut: Learn German|https://www.goethe.de/en/spr.html;; Duden (German dictionary)|https://www.duden.de/
 related: what-does-pmo-mean-in-text
 ---
+<p>Machine translation has become very good at turning English into German, but German still trips up translators in predictable ways: formal and informal "you", genders and cases, word order and words that look English but mean something else. This guide covers which tools to use, the key differences between the languages, a list of false friends, how to get better results from machine translation, useful phrases, and when it is worth paying a professional.</p>
+
 <h2>Free translation tools</h2>
 <ul>
 <li><strong>DeepL</strong> is widely regarded as strong for German, with natural-sounding sentences and a formal/informal switch in many cases.</li>
@@ -17,7 +20,7 @@ related: what-does-pmo-mean-in-text
 <h2>Five things that make German different</h2>
 <h3>1. Formal and informal "you"</h3>
 <p>German has <strong>du</strong> (informal, for friends, family, children) and <strong>Sie</strong> (formal, for strangers, customers, older people and most business). Using the wrong one can sound rude or oddly stiff. In business writing, use Sie unless you know the other person prefers du.</p>
-<h3>2. All nouns are capitalised</h3>
+<h3>2. All nouns are capitalized</h3>
 <p>Every noun starts with a capital letter: <em>das Haus</em> (the house), <em>die Arbeit</em> (work).</p>
 <h3>3. Three genders and four cases</h3>
 <p>Nouns are masculine (der), feminine (die) or neuter (das), and articles and adjectives change with the grammatical case. Tools usually get this right in full sentences but often fail with single words or headings.</p>
@@ -25,6 +28,17 @@ related: what-does-pmo-mean-in-text
 <p>The conjugated verb usually comes second in a main clause, and goes to the end in many subordinate clauses: <em>Ich weiß, dass er heute kommt</em> (I know that he is coming today).</p>
 <h3>5. Long compound nouns</h3>
 <p>German joins words together: <em>Krankenversicherung</em> (health insurance) is <em>Kranken</em> (sick) + <em>Versicherung</em> (insurance).</p>
+
+<!--FIG compare | Du vs Sie | Du (informal)=Family, friends and children,Most people under about 30 among themselves,Many workplaces with a casual culture,Online forums, social media and most apps;Sie (formal)=Strangers, older people and officials,Business emails, customers and job applications,Shops, banks, doctors and hotels,Whenever you are unsure, start with Sie | Switching from Sie to du is usually offered by the older or more senior person.-->
+
+<h3>The four cases in brief</h3>
+<table><thead><tr><th>Case</th><th>Main job</th><th>Example</th></tr></thead><tbody>
+<tr><td>Nominative</td><td>The subject of the sentence</td><td><em>Der Hund</em> schläft. (The dog is sleeping.)</td></tr>
+<tr><td>Accusative</td><td>The direct object</td><td>Ich sehe <em>den Hund</em>. (I see the dog.)</td></tr>
+<tr><td>Dative</td><td>The indirect object; after some prepositions</td><td>Ich gebe <em>dem Hund</em> Wasser. (I give the dog water.)</td></tr>
+<tr><td>Genitive</td><td>Possession</td><td>Das Bett <em>des Hundes</em>. (The dog's bed.)</td></tr>
+</tbody></table>
+<p>Notice how "the" changes: der, den, dem, des. This is one of the main reasons word-for-word translation fails and why tools sometimes get articles wrong in long sentences.</p>
 
 <h2>False friends to watch</h2>
 <table><thead><tr><th>German word</th><th>Looks like</th><th>Actually means</th></tr></thead><tbody>
@@ -37,6 +51,19 @@ related: what-does-pmo-mean-in-text
 <tr><td>Rat</td><td>rat</td><td>advice, council</td></tr>
 </tbody></table>
 
+<table><thead><tr><th>German word</th><th>Looks like</th><th>Actually means</th></tr></thead><tbody>
+<tr><td>aktuell</td><td>actually</td><td>current, up to date</td></tr>
+<tr><td>eventuell</td><td>eventually</td><td>possibly</td></tr>
+<tr><td>bekommen</td><td>become</td><td>to get, to receive</td></tr>
+<tr><td>sympathisch</td><td>sympathetic</td><td>likeable, nice</td></tr>
+<tr><td>Chef</td><td>chef</td><td>boss</td></tr>
+<tr><td>Gift</td><td>gift</td><td>poison</td></tr>
+<tr><td>Handy</td><td>handy</td><td>cell phone</td></tr>
+<tr><td>Rat</td><td>rat</td><td>advice, or a council</td></tr>
+<tr><td>also</td><td>also</td><td>so, therefore</td></tr>
+<tr><td>Kritik</td><td>critic</td><td>criticism, a review</td></tr>
+</tbody></table>
+
 <h2>Getting better machine translations</h2>
 <ul>
 <li>Write clear, complete English sentences. Avoid slang and idioms such as "break a leg", which often translate literally. Text slang like <a href="/what-does-pmo-mean-in-text">PMO</a> does not translate at all.</li>
@@ -45,6 +72,11 @@ related: what-does-pmo-mean-in-text
 <li>Translate back into English with a different tool to spot meaning changes.</li>
 <li>Ask a native speaker to read anything important.</li>
 </ul>
+
+<!--FIG checklist | Checking a machine translation into German | Decide on du or Sie before you start and check it is used consistently;Use short, clear English sentences without idioms;Check numbers, dates and units: Germany writes 1.000,50 and 24.12.2026;Read the German aloud or ask a native speaker to look at important text;Translate it back into English with a different tool to spot meaning changes;Keep names, brand terms and technical words in a glossary | A few checks catch most of the mistakes machine translation makes.-->
+
+<h3>Numbers, dates and money</h3>
+<p>German uses a comma as the decimal separator and a period (or a space) for thousands, the opposite of US English: $1,234.50 becomes 1.234,50 $ or, more usually, 1.234,50 Euro. Dates are written day, month, year, as in 24.12.2026, and times use the 24-hour clock (15:30 Uhr). Addresses put the house number after the street name, and postal codes come before the city.</p>
 
 <h2>When to use a professional translator</h2>
 <p>Legal contracts, official documents, medical information, website content for German customers and anything published under your name deserve a professional. For official use, German authorities often require a <strong>certified (sworn) translation</strong> by a translator authorized by a German court. Check what the receiving office requires before ordering.</p>
@@ -56,12 +88,22 @@ related: what-does-pmo-mean-in-text
 <li>Excuse me: <em>Entschuldigung</em></li>
 <li>Do you speak English?: <em>Sprechen Sie Englisch?</em></li>
 </ul>
+
+<h2>Regional differences</h2>
+<p>German is spoken in Germany, Austria, Switzerland, Liechtenstein, Luxembourg and parts of Belgium and northern Italy. Standard German (Hochdeutsch) is understood everywhere, but vocabulary differs: for example, January is "Januar" in Germany and often "Jänner" in Austria, and Swiss German spelling does not use the letter ß, writing "ss" instead. If your text is aimed at one country, tell your translator or choose that variety in your translation tool if it offers one.</p>
+
+<h2>Learning more German</h2>
+<p>If you translate often, learning some German pays off quickly, because you will spot errors that tools miss. Free resources include the courses and podcasts from Deutsche Welle (DW), Germany's international broadcaster, and language apps for daily practice. Reading short German news articles alongside a translation tool is a good way to see how sentences are built. For official purposes, the Goethe-Institut runs internationally recognized German exams at levels A1 to C2.</p>
 ===FAQ===
 Q: What is the best free English to German translator?
 A: DeepL and Google Translate are both widely used. DeepL is often preferred for natural-sounding German; Google Translate offers more features such as camera and offline translation.
 Q: Should I use du or Sie?
 A: Use Sie with strangers, customers and in business. Use du with friends, family, children, or when someone invites you to.
-Q: Why are German nouns capitalised?
+Q: Why are German nouns capitalized?
 A: It is a rule of German spelling: every noun starts with a capital letter.
 Q: Do I need a certified translation for Germany?
 A: Often yes for official documents. German authorities usually require a translation by a court-authorized (sworn) translator.
+Q: Is Google Translate or DeepL better for German?
+A: Both are widely used for English to German and produce good everyday translations. Try both on your text and have important documents checked by a fluent speaker.
+Q: How do I write dates in German?
+A: Day, month, year with periods, for example 24.12.2026, or written out as 24. Dezember 2026.

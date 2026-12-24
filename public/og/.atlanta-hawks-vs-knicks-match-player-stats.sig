@@ -1,1 +1,0 @@
-Atlanta Hawks vs New York Knicks: Rivalry History and Where to Find Statsculture

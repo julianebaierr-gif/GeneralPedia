@@ -2,11 +2,14 @@ title: Skin Cancer on the Face: Early Signs, Types and When to Get Checked
 h1: Skin Cancer on the Face: Early Signs, Types and When to Get It Checked
 desc: What skin cancer on the face can look like, the main types (basal cell, squamous cell, melanoma), who is at risk, treatment, and sun protection.
 category: health
+icon: medical
 excerpt: The face gets more sun than almost any other part of the body, so it is a common place for skin cancer. Most facial skin cancers are very treatable when found early. Here is what to look for and when to see a doctor.
 sources: American Academy of Dermatology: Skin cancer types|https://www.aad.org/public/diseases/skin-cancer/types/common;; NHS: Non-melanoma skin cancer|https://www.nhs.uk/conditions/non-melanoma-skin-cancer/;; NHS: Melanoma skin cancer|https://www.nhs.uk/conditions/melanoma-skin-cancer/;; CDC: Skin cancer prevention|https://www.cdc.gov/skin-cancer/prevention/index.html
 related: wisdom-teeth-removal
 ---
 <aside class="keyfacts"><h2>Important</h2><p>Home remedies cannot treat skin cancer. If you have a spot or sore on your face that is new, changing, bleeding or not healing after about four weeks, see a doctor or dermatologist. Early treatment is simpler and more successful.</p></aside>
+
+<p>The face gets more sun than almost any other part of the body, so it is one of the most common places for skin cancer to appear. The good news is that most facial skin cancers grow slowly, are visible early, and are highly curable when treated promptly. This guide explains what the main types can look like, who is most at risk, how doctors confirm and treat it, and how to protect your skin. Pictures and descriptions can help you decide to get a spot checked, but they cannot tell you whether a spot is cancer. Only a clinician can do that.</p>
 
 <h2>The main types</h2>
 <h3>Basal cell carcinoma (BCC)</h3>
@@ -37,6 +40,22 @@ related: wisdom-teeth-removal
 <h3>Actinic keratoses</h3>
 <p>Rough, dry, scaly patches on sun-damaged skin. They are not cancer, but a small proportion can turn into squamous cell carcinoma, so doctors often treat them.</p>
 
+<!--FIG facts | What facial skin cancers can look like | Basal cell carcinoma=Pearly or shiny pink bump, sometimes with tiny blood vessels, a sore that bleeds, heals and comes back, on darker skin it can look brown, black or blue;Squamous cell carcinoma=Rough, scaly red patch or firm bump that may crust, bleed or grow quickly;Melanoma=New or changing mole with uneven shape, border or color, or a spot that looks different from your others;Actinic keratosis (precancer)=Dry, rough, sandpaper-like spot that can come and go | Descriptions based on dermatology guidance. A clinician must examine any worrying spot.-->
+
+<h3>The ABCDE guide for moles</h3>
+<p>For moles and dark spots, dermatologists use the ABCDE checklist to spot possible melanoma:</p>
+<ul>
+<li><strong>A for asymmetry:</strong> one half does not match the other.</li>
+<li><strong>B for border:</strong> edges are ragged, notched or blurred.</li>
+<li><strong>C for color:</strong> more than one color, or uneven shades of brown, black, red, white or blue.</li>
+<li><strong>D for diameter:</strong> larger than about 6 mm (a pencil eraser), though melanomas can be smaller.</li>
+<li><strong>E for evolving:</strong> any change in size, shape, color, height, or new bleeding, itching or crusting.</li>
+</ul>
+<p>Another useful rule is the "ugly duckling" sign: a spot that looks different from all your other moles is worth checking.</p>
+
+<h3>Where on the face it appears</h3>
+<p>Basal cell carcinoma most often appears on the nose, cheeks, forehead, the creases beside the nose and mouth, eyelids and ears. The lower lip is a common site for squamous cell carcinoma, especially in people who have spent years outdoors. The scalp, temples and the tops of the ears are easily missed, particularly in people with thinning hair.</p>
+
 <h2>Who is at higher risk</h2>
 <ul>
 <li>A lot of sun exposure over the years, or sunburns, especially in childhood.</li>
@@ -56,6 +75,9 @@ related: wisdom-teeth-removal
 <li>Melanoma that has spread is treated by specialist teams, often with immunotherapy or targeted medicines.</li>
 </ul>
 
+<h2>How to check your own skin</h2>
+<!--FIG steps | A monthly face and scalp check | Use good light, a large mirror and a hand mirror;Look at your forehead, nose, cheeks, lips, chin and the creases beside your nose;Check your eyelids, ears (front and back) and neck;Part your hair or ask someone to check your scalp;Take a dated photo of any spot you want to watch;Book a skin check for anything new, changing, bleeding or not healing after 4 weeks | Regular self-checks help you notice changes early.-->
+
 <h2>Protecting your face</h2>
 <ul>
 <li>Use a broad-spectrum sunscreen of at least SPF 30 every day on exposed skin, and reapply when outdoors for long periods.</li>
@@ -64,6 +86,18 @@ related: wisdom-teeth-removal
 <li>Avoid sunbeds.</li>
 <li>Check your skin, including your face, ears, scalp and lips, every month or so, and ask someone to help with areas you cannot see.</li>
 </ul>
+
+<h2>When to see a doctor</h2>
+<ul>
+<li>A spot, sore or bump on the face that has not healed within about four weeks.</li>
+<li>A sore that bleeds, scabs, heals and then comes back.</li>
+<li>A new mole in adulthood, or a mole that changes in size, shape or color.</li>
+<li>A rough patch that keeps returning, especially on the lips, nose or ears.</li>
+</ul>
+<p>Your family doctor can examine the spot and refer you to a dermatologist if needed. Do not try to remove or burn off a suspicious spot at home with creams, "black salve" or other products: these can scar the skin and leave cancer cells behind, delaying proper treatment.</p>
+
+<h2>Recovery after treatment on the face</h2>
+<p>Most facial skin cancers are removed with a small operation under local anesthetic, often as a day procedure. For basal and squamous cell cancers in sensitive areas such as the nose, eyelids and lips, many dermatologists use Mohs surgery, which removes the cancer layer by layer and checks each layer under a microscope during the procedure. This keeps as much healthy skin as possible while giving very high cure rates. Afterwards, the wound may be closed with stitches, a skin flap or a graft, and scars on the face often fade well over 12 to 18 months. Keep the area clean, follow your wound care instructions, and protect the scar from the sun, which can darken it. Once you have had one skin cancer, you are more likely to develop another, so regular skin checks are usually recommended.</p>
 ===FAQ===
 Q: What does skin cancer on the face look like at first?
 A: It can be a shiny pink or pearly bump, a scaly red patch, a sore that will not heal, or a new or changing mole. Anything new or changing that lasts more than a few weeks should be checked.
@@ -73,3 +107,9 @@ Q: Can home remedies remove skin cancer?
 A: No. Creams sold online to remove skin cancer can cause scarring and leave cancer behind. Diagnosis and treatment should come from a doctor.
 Q: Does sunscreen prevent skin cancer?
 A: Regular use of broad-spectrum sunscreen lowers the risk, especially alongside shade, hats and avoiding sunburn.
+Q: What is the most common skin cancer on the face?
+A: Basal cell carcinoma. It often looks like a shiny pink or pearly bump, or a sore that keeps bleeding and healing.
+Q: How fast does skin cancer on the face grow?
+A: Basal cell carcinoma usually grows slowly over months. Squamous cell carcinoma can grow faster, and melanoma can change quickly, so any changing spot should be checked promptly.
+Q: Is a pimple that will not heal skin cancer?
+A: Most are not, but a spot that bleeds easily, scabs over and keeps coming back for more than about four weeks should be checked, as basal cell carcinoma can look like this.

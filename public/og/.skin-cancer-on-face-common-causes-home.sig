@@ -1,1 +1,0 @@
-Skin Cancer on the Face: Early Signs, Types and When to Get It Checkedhealth

@@ -2,11 +2,14 @@ title: What Is Doxycycline Used For? Uses, Side Effects and How to Take It
 h1: What Is Doxycycline Used For? Uses, Side Effects and How to Take It
 desc: Doxycycline is a tetracycline antibiotic. What it treats, how to take it safely, common side effects such as sun sensitivity, and who should not take it.
 category: health
+icon: pill
 excerpt: Doxycycline is a widely used antibiotic for chest infections, acne, rosacea, Lyme disease, some sexually transmitted infections and malaria prevention. Here is what it is used for and how to take it safely.
 sources: NHS: Doxycycline|https://www.nhs.uk/medicines/doxycycline/;; MedlinePlus: Doxycycline|https://medlineplus.gov/druginfo/meds/a682063.html;; CDC: Malaria medicines for travelers|https://www.cdc.gov/malaria/hcp/clinical-guidance/travelers-prevention.html
 related: thrush-in-mouth-common-causes-home-remedies, sinus-infection-symptoms-main-causes-diagnosis-recovery
 ---
 <p>Doxycycline is a prescription antibiotic from the tetracycline family. It works by stopping bacteria from making the proteins they need to grow. Like all antibiotics, it does not work against viruses such as colds and flu. Only take it when it has been prescribed for you, and follow the instructions from your doctor or pharmacist, which take priority over anything here.</p>
+
+<p>Doxycycline is one of the most widely prescribed antibiotics in the world. It belongs to the tetracycline family and has been used since the 1960s. It treats many kinds of bacterial infection, and it is also used at lower doses for skin conditions and to prevent malaria when traveling. Like all antibiotics, it does not work against viruses such as colds and flu. This page explains what it is used for, how to take it properly, the side effects to know about, and important interactions. Always follow the instructions from your prescriber and the leaflet that comes with your medicine.</p>
 
 <h2>What doxycycline is used for</h2>
 <ul>
@@ -18,6 +21,8 @@ related: thrush-in-mouth-common-causes-home-remedies, sinus-infection-symptoms-m
 <li>Some skin, eye and urinary infections, and less common infections such as those caused by rickettsia.</li>
 </ul>
 
+<!--FIG facts | Doxycycline at a glance | Type=Tetracycline-class antibiotic (prescription only);Forms=Tablets, capsules, delayed-release tablets and liquid;Usual schedule=Once or twice a day, depending on the condition;Course length=From one day to several months, depending on the reason;Key rule=Swallow with a full glass of water and stay upright for at least 30 minutes;Main cautions=Sun sensitivity, pregnancy, young children, some interactions | General information only. Your prescription label is what counts.-->
+
 <h2>How to take it</h2>
 <ul>
 <li><strong>Swallow capsules or tablets whole with a full glass of water</strong> while sitting or standing upright.</li>
@@ -27,6 +32,8 @@ related: thrush-in-mouth-common-causes-home-remedies, sinus-infection-symptoms-m
 <li>Finish the course as prescribed, even if you feel better, unless your doctor tells you to stop.</li>
 <li>If you miss a dose, take it when you remember unless it is nearly time for the next one; do not take two doses together.</li>
 </ul>
+
+<!--FIG steps | Taking a dose of doxycycline | Check the label: some forms are taken with food, others on an empty stomach;Sit or stand up and swallow the dose with a full glass of water;Stay upright for at least 30 minutes; do not take it just before bed;Keep a gap from antacids, calcium, iron, zinc and magnesium products;Protect your skin from strong sunlight while taking it;Finish the course unless your prescriber tells you to stop | Following these steps reduces throat irritation and helps the medicine work.-->
 
 <h2>Common side effects</h2>
 <ul>
@@ -53,8 +60,23 @@ related: thrush-in-mouth-common-causes-home-remedies, sinus-infection-symptoms-m
 <li>People with certain liver problems, myasthenia gravis or lupus should tell their doctor.</li>
 </ul>
 
+<h2>Doxycycline for acne and rosacea</h2>
+<p>For acne, doxycycline reduces the bacteria involved and calms inflammation. It is usually prescribed for a set period, often up to about three months, alongside a cream or gel such as a retinoid or benzoyl peroxide, so the skin keeps improving after the antibiotic stops. Results take several weeks to show. For rosacea, a low-dose form is used mainly for its anti-inflammatory effect rather than to kill bacteria. Dermatologists try to keep antibiotic courses as short as possible to reduce the risk of resistance.</p>
+
+<h2>Doxycycline for malaria prevention</h2>
+<p>When used to prevent malaria, doxycycline is usually started a day or two before entering a malaria area, taken every day while there, and continued for four weeks after leaving. The exact plan depends on where you are going, so get advice from a travel clinic or doctor several weeks before your trip. No antimalarial is 100% effective, so mosquito bite prevention, such as repellent, long sleeves and bed nets, is still important.</p>
+
 <h2>Interactions</h2>
 <p>Tell your doctor or pharmacist about all medicines and supplements you take. Doxycycline can interact with blood thinners such as warfarin, some epilepsy medicines, retinoid acne medicines (isotretinoin) and others. Alcohol in moderation is not known to be dangerous with doxycycline, but heavy drinking can reduce how well it works.</p>
+
+<h2>Pregnancy, breastfeeding and children</h2>
+<p>Doxycycline is not usually recommended during pregnancy, particularly after the first few months, because tetracyclines can affect the development of a baby's bones and teeth. It is generally avoided while breastfeeding for long courses, and in children under 8 it is used only for specific serious infections where the benefits outweigh the risk of tooth staining. Tell your prescriber if you are pregnant, trying to become pregnant or breastfeeding.</p>
+
+<h2>Antibiotic resistance</h2>
+<p>Taking antibiotics only when they are needed, at the right dose and for the right length of time, helps keep them working. Never share antibiotics, never take leftover tablets from an old prescription, and take any unused medicine back to a pharmacy for safe disposal.</p>
+
+<h2>If you miss a dose</h2>
+<p>Take the missed dose as soon as you remember, unless it is nearly time for the next one. In that case, skip the missed dose and carry on as normal. Never take two doses at once to make up for a forgotten one. If you often forget, setting an alarm or linking the dose to a daily routine, such as breakfast, can help.</p>
 ===FAQ===
 Q: What infections does doxycycline treat?
 A: Chest infections, acne and rosacea, Lyme disease, chlamydia and some other infections, and it is used to prevent malaria in travelers.
@@ -64,3 +86,7 @@ Q: Can I go in the sun while taking doxycycline?
 A: Your skin may burn more easily. Use high-factor sunscreen, cover up and avoid sunbeds during the course.
 Q: Can I take doxycycline with milk or antacids?
 A: Calcium, antacids, iron and zinc can reduce how much doxycycline is absorbed. Ask your pharmacist how far apart to take them.
+Q: How long does doxycycline take to work?
+A: For many infections people start to feel better within a few days, but you should finish the course. For acne it can take several weeks to see a difference.
+Q: Can I drink alcohol while taking doxycycline?
+A: Moderate drinking is not known to cause a dangerous reaction for most people, but heavy or long-term drinking can make doxycycline less effective. Ask your pharmacist about your situation.

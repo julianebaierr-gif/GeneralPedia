@@ -1,11 +1,14 @@
 title: How to Stop Snoring: Causes, Self-Help and When to See a Doctor
 h1: How to Stop Snoring: Causes, Self-Help Steps and When to See a Doctor
-desc: Why people snore, practical changes that reduce snoring, which anti-snoring aids can help, and the signs of sleep apnoea that mean you should see a doctor.
+desc: Why people snore, practical changes that reduce snoring, which anti-snoring aids can help, and the signs of sleep apnea that mean you should see a doctor.
 category: health
+icon: chat
 excerpt: Snoring happens when relaxed tissue in the throat vibrates as you breathe. Simple changes such as sleeping on your side, cutting alcohol in the evening and losing weight help many people. Loud snoring with pauses in breathing needs a doctor.
 sources: NHS: Snoring|https://www.nhs.uk/conditions/snoring/;; Mayo Clinic: Snoring|https://www.mayoclinic.org/diseases-conditions/snoring/symptoms-causes/syc-20377694;; NHLBI: Sleep apnea|https://www.nhlbi.nih.gov/health/sleep-apnea
 related: sinus-infection-symptoms-main-causes-diagnosis-recovery, headache-in-back-of-head
 ---
+<p>Snoring is extremely common: surveys suggest that around 40% of adult men and 25% or more of adult women snore regularly, and many more do so now and then. For most people it is a nuisance rather than a health problem, but it can disturb a partner's sleep, and loud snoring can be a sign of obstructive sleep apnea. This guide covers why snoring happens, what you can try tonight, which devices are worth buying, and when to see a doctor.</p>
+
 <h2>Why people snore</h2>
 <p>When you sleep, the muscles in your throat, tongue and soft palate relax. If the airway narrows enough, the air you breathe makes these soft tissues vibrate, and that vibration is the sound of snoring. Things that make the airway narrower or the tissues floppier make snoring worse:</p>
 <ul>
@@ -18,6 +21,16 @@ related: sinus-infection-symptoms-main-causes-diagnosis-recovery, headache-in-ba
 <li>Getting older, as throat muscles lose some tone.</li>
 </ul>
 
+<h2>Find your snoring type</h2>
+<p>Working out where the noise comes from helps you choose the right fix. A partner, or a phone app that records sound overnight, can help.</p>
+<table><thead><tr><th>Clue</th><th>Likely source</th><th>What to try first</th></tr></thead><tbody>
+<tr><td>Worse on your back, quieter on your side</td><td>Tongue falling back</td><td>Side sleeping, a mouthguard that moves the jaw forward</td></tr>
+<tr><td>Snoring with mouth open</td><td>Mouth breathing, often from a blocked nose</td><td>Treat nasal congestion, chin strap</td></tr>
+<tr><td>Snoring with mouth closed</td><td>Tongue or nose</td><td>Side sleeping, nasal strips</td></tr>
+<tr><td>Worse with colds or hay fever</td><td>Nose</td><td>Saline rinses, allergy treatment, nasal strips</td></tr>
+<tr><td>Worse after alcohol</td><td>Relaxed throat muscles</td><td>No alcohol for 3 to 4 hours before bed</td></tr>
+</tbody></table>
+
 <h2>Self-help that works for many people</h2>
 <ol>
 <li><strong>Sleep on your side.</strong> Back sleeping is the most common trigger. A body pillow, or a tennis ball sewn into the back of a pajama top, can stop you rolling over.</li>
@@ -29,6 +42,8 @@ related: sinus-infection-symptoms-main-causes-diagnosis-recovery, headache-in-ba
 <li><strong>Raise the head of the bed slightly</strong> or use a supportive pillow, which helps some people.</li>
 </ol>
 
+<!--FIG checklist | Snoring self-help checklist | Sleep on your side and block rolling onto your back;No alcohol for 3 to 4 hours before bed;Raise the head of the bed by about 4 inches (10 cm) or use a wedge pillow;Clear a blocked nose with saline rinses or treat allergies;Lose weight if you are overweight;Stop smoking;Keep a regular bedtime and get enough sleep | Try these for two to four weeks before deciding they have not worked.-->
+
 <h2>Anti-snoring aids</h2>
 <ul>
 <li><strong>Mandibular advancement devices</strong> (mouthguards that hold the lower jaw slightly forward) can work well for snoring caused by the tongue. Devices fitted by a dentist are usually more comfortable and effective than boil-and-bite versions.</li>
@@ -37,15 +52,18 @@ related: sinus-infection-symptoms-main-causes-diagnosis-recovery, headache-in-ba
 <li>Sprays, pills and gadgets that claim to cure snoring generally have little evidence behind them.</li>
 </ul>
 
-<h2>Is it sleep apnoea?</h2>
-<p>Obstructive sleep apnoea (OSA) is a condition where the airway closes completely for short periods during sleep, so breathing stops and restarts many times a night. It is more than a noise problem: untreated, it raises the risk of high blood pressure, heart disease, stroke and accidents caused by sleepiness. Signs include:</p>
+<h2>Snoring in children</h2>
+<p>Occasional snoring with a cold is normal in children. Snoring most nights, especially with mouth breathing, restless sleep, pauses in breathing, bedwetting or daytime behavior and concentration problems, should be checked by a doctor. Enlarged tonsils and adenoids are the most common cause, and removing them often solves the problem.</p>
+
+<h2>Is it sleep apnea?</h2>
+<p>Obstructive sleep apnea (OSA) is a condition where the airway closes completely for short periods during sleep, so breathing stops and restarts many times a night. It is more than a noise problem: untreated, it raises the risk of high blood pressure, heart disease, stroke and accidents caused by sleepiness. Signs include:</p>
 <ul>
 <li>Pauses in breathing, gasping or choking noises during sleep, often noticed by a partner.</li>
 <li>Very loud, irregular snoring.</li>
 <li>Feeling very sleepy during the day or falling asleep while driving or at work.</li>
 <li>Morning headaches, poor concentration, or waking often to urinate at night.</li>
 </ul>
-<p>If these sound familiar, see a doctor. Sleep apnoea is diagnosed with a sleep study, often done at home, and is very treatable, most often with a CPAP machine that gently keeps the airway open with air pressure, or with a dental device for milder cases.</p>
+<p>If these sound familiar, see a doctor. Sleep apnea is diagnosed with a sleep study, often done at home, and is very treatable, most often with a CPAP machine that gently keeps the airway open with air pressure, or with a dental device for milder cases.</p>
 
 <h2>When to see a doctor</h2>
 <ul>
@@ -55,12 +73,33 @@ related: sinus-infection-symptoms-main-causes-diagnosis-recovery, headache-in-ba
 <li>Snoring with a constantly blocked nose on one side.</li>
 </ul>
 <p>Surgery on the soft palate or nose is an option only for selected people after assessment by an ear, nose and throat specialist.</p>
+
+<h2>Tips for partners</h2>
+<ul>
+<li>Earplugs or a white-noise machine can help while you work on the cause together.</li>
+<li>Going to sleep before the snorer can make it easier to fall asleep.</li>
+<li>Keep a short note of what you hear: whether breathing seems to stop, how often, and whether it is worse after alcohol. This is useful information for a doctor.</li>
+</ul>
+
+<h2>Snoring myths</h2>
+<ul>
+<li><strong>"Snoring means deep, good sleep."</strong> Not necessarily. Loud snoring can mean the airway is partly blocked, and with sleep apnea, sleep is broken up many times a night.</li>
+<li><strong>"Only overweight men snore."</strong> Anyone can snore, including slim people, women and children. Women snore more often after menopause and during pregnancy.</li>
+<li><strong>"Throat sprays cure snoring."</strong> There is little good evidence for sprays or pills. Position, alcohol, weight and the nose make a much bigger difference.</li>
+<li><strong>"Nothing can be done."</strong> Most people improve with the self-help steps above, and medical treatments help when they do not.</li>
+</ul>
+<h2>What a doctor or dentist can offer</h2>
+<p>A family doctor will ask about your sleep, daytime tiredness, alcohol, medicines and nose symptoms, and may look at your nose and throat. If sleep apnea is possible, they can arrange a sleep study. For simple snoring, a dentist can make a custom mouthguard, and an ear, nose and throat (ENT) specialist can treat problems such as a deviated septum, nasal polyps or large tonsils. Procedures on the soft palate are used less often today because results can fade over time, so they are considered only after a full assessment.</p>
 ===FAQ===
 Q: What is the fastest way to stop snoring tonight?
 A: Sleep on your side, skip alcohol in the evening and clear a blocked nose with a saline rinse. These help many people straight away.
 Q: Is snoring bad for your health?
-A: Simple snoring is mainly a nuisance. Snoring with pauses in breathing can be sleep apnoea, which affects health and should be checked by a doctor.
+A: Simple snoring is mainly a nuisance. Snoring with pauses in breathing can be sleep apnea, which affects health and should be checked by a doctor.
 Q: Do anti-snoring mouthguards work?
 A: Mandibular advancement devices help many people whose snoring comes from the tongue falling back. A dentist-fitted device usually works best.
 Q: Why do I snore more when I drink?
 A: Alcohol relaxes the throat muscles, which narrows the airway and makes the tissues vibrate more.
+Q: Does sleeping on your side stop snoring?
+A: For many people, yes. Snoring is often worst on the back because the tongue falls backward. Side sleeping is the simplest first step.
+Q: Do nasal strips work for snoring?
+A: They help when snoring comes from a blocked or narrow nose. They do little for snoring caused by the tongue or throat.
