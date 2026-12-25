@@ -34,13 +34,18 @@ PAGES = {
     "privacy-policy": ("Privacy Policy",
                        "What data GeneralPedia and its hosting provider process when you visit, what cookies are used, and how to contact us.",
                        f"""
-<p><em>Last updated: 24 December 2026</em></p>
-<p>This policy explains what happens to your data when you use www.generalpedia.com. In short: there are no accounts, no newsletter, no analytics, no advertising and no cookies set by this site.</p>
+<p><em>Last updated: 25 December 2026</em></p>
+<p>This policy explains what happens to your data when you use www.generalpedia.com. There are no accounts and no newsletter. The site uses Google Analytics to count visits and Google AdSense to show ads, and both use cookies as described below.</p>
 <h2>Hosting and server logs</h2>
 <p>The site is hosted by Vercel Inc. When your browser requests a page, Vercel's servers automatically process technical information such as your IP address, browser type, the page requested, the referring page and the time of the request, so the page can be delivered and the service kept secure. We do not use these logs to identify visitors. See the <a href="https://vercel.com/legal/privacy-policy" rel="noopener">Vercel privacy policy</a>.</p>
-<h2>Cookies, analytics and advertising</h2>
-<p>GeneralPedia does not set cookies and does not run analytics, tracking or advertising scripts. The search box works inside your browser; what you type is not sent to us. All images and files are served from our own domain.</p>
-<p>If we add analytics or advertising in the future (for example Google Analytics or Google AdSense), this page will be updated before they go live, explaining the cookies involved and how to opt out.</p>
+<h2>Analytics</h2>
+<p>We use Google Analytics 4 to see which pages are read, how visitors reach the site and roughly where they are located, so we can see what is useful and what needs fixing. Google Analytics sets cookies and collects information such as pages viewed, time on page, device and browser type, and an approximate location derived from your IP address. We do not send names, email addresses or other directly identifying information to Google Analytics. You can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out browser add-on</a>.</p>
+<h2>Advertising</h2>
+<p>We use Google AdSense to show ads. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet.</p>
+<p>You may opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" rel="noopener">Google Ads Settings</a>. You can also opt out of some third-party vendors' use of cookies for personalized advertising at <a href="https://www.aboutads.info/choices/" rel="noopener">www.aboutads.info</a>. To learn more, see <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from sites that use its services</a>.</p>
+<p>Visitors in the European Economic Area, the UK and Switzerland are asked for consent before personalized ads or analytics cookies are used, through a consent message provided by Google.</p>
+<h2>Search</h2>
+<p>The search box works inside your browser; what you type is not sent to us.</p>
 <h2>Email</h2>
 <p>If you email us, we keep your message and address only as long as we need to reply and to keep a record of corrections. We do not add you to a mailing list or share your address.</p>
 <h2>Your rights</h2>

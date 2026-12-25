@@ -164,6 +164,10 @@ def page(path, title, desc, content, *, og_type="website", image=None, schema=No
 <link rel="alternate" type="application/rss+xml" title="{NAME}" href="/feed.xml">
 <link rel="stylesheet" href="/assets/style.css?v={STYLE_VER}">
 <meta name="theme-color" content="#ffffff">
+<meta name="google-adsense-account" content="ca-pub-5220591099681567">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KTTVWX49PJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-KTTVWX49PJ');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5220591099681567" crossorigin="anonymous"></script>
 {meta_verify}
 {extra_head}
 {ld}</head>
@@ -609,6 +613,8 @@ def main():
     for f in ["favicon.ico", "favicon.svg", "favicon.png", "apple-touch-icon.png", "site.webmanifest",
               "wte-verify-6dYhvM10FomDpzzmxHSDl4jUF09eIlFoWunNboaV.txt"]:
         shutil.copy(os.path.join(ROOT, "gp", "brand", f), os.path.join(OUT, f))
+    with open(os.path.join(OUT, "ads.txt"), "w", encoding="utf-8") as fh:
+        fh.write("google.com, pub-5220591099681567, DIRECT, f08c47fec0942fa0\n")
     for a in arts:
         write(f"{a['slug']}.html", build_article(a, by_slug, arts))
     if not os.path.exists(os.path.join(OUT, "og", "default.png")):
